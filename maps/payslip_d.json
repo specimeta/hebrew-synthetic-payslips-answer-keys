@@ -1,0 +1,1822 @@
+{
+ "format": "specimeta-gov-map",
+ "names": "specimeta-labels 1.4",
+ "layout": "payslip_d",
+ "kind": "payslip",
+ "title": "Payslip D: one page",
+ "reference_page": "0147-m1",
+ "boxes": "[left, top, right, bottom] in pixels of the page picture inside the PDF",
+ "page_pixels": {
+  "1": [
+   1239,
+   1754
+  ]
+ },
+ "notes": [
+  "The marginal rate, the edition code, the cumulative calculation, the method of payment, the minimum wage and the line on the right edge are the same on every page read.",
+  "Beside the lines of the compulsory deductions stand small remains of strokes (right of the code, left of the description). They look like parts of characters that were wiped off; they are not transcribed.",
+  "Below one line of the year-to-date funds stand the tops of a further line of text, cut off; not transcribed.",
+  "From the box of the employee's address downwards everything moves by up to about 4 pixels from page to page.",
+  "A copyright line with a firm's name and a client number stands turned on the right edge, the same on every page read; it is not transcribed."
+ ],
+ "headings": [
+  {
+   "page": 1,
+   "label": "לכבוד",
+   "english": "To",
+   "label_box": [
+    1116,
+    281,
+    1159,
+    297
+   ]
+  },
+  {
+   "page": 1,
+   "label": "פרטים אישיים",
+   "english": "Personal Details",
+   "label_box": [
+    273,
+    220,
+    377,
+    232
+   ]
+  },
+  {
+   "page": 1,
+   "label": "נתונים נוספים",
+   "english": "Additional Data",
+   "label_box": [
+    912,
+    1064,
+    1013,
+    1077
+   ]
+  },
+  {
+   "page": 1,
+   "label": "נתונים מצטברים",
+   "english": "Year-to-date Data",
+   "label_box": [
+    596,
+    1064,
+    716,
+    1077
+   ]
+  },
+  {
+   "page": 1,
+   "label": "חשבון חופשה",
+   "english": "Vacation Account",
+   "label_box": [
+    396,
+    1064,
+    496,
+    1080
+   ]
+  },
+  {
+   "page": 1,
+   "label": "חשבון מחלה",
+   "english": "Sick Leave Account",
+   "label_box": [
+    401,
+    1202,
+    491,
+    1222
+   ]
+  }
+ ],
+ "tables": {
+  "payments": {
+   "english": "Payments",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "payslip.payment.code",
+    "payslip.payment.description",
+    "payslip.payment.quantity",
+    "payslip.payment.rate",
+    "payslip.payment.gross_up",
+    "payslip.payment.taxable_value",
+    "payslip.payment.amount"
+   ]
+  },
+  "compulsory_deductions": {
+   "english": "Compulsory deductions",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "payslip.tax.code",
+    "payslip.tax.description",
+    "payslip.tax.amount"
+   ]
+  },
+  "voluntary_deductions": {
+   "english": "Voluntary deductions",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "payslip.deduction.code",
+    "payslip.deduction.description",
+    "payslip.deduction.other"
+   ]
+  },
+  "year_to_date_funds": {
+   "english": "Year-to-date data, the lines of the funds below the six fixed lines",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "payslip.year_to_date.fund.name",
+    "payslip.year_to_date.fund.amount"
+   ]
+  }
+ },
+ "fields": [
+  {
+   "field": "payslip.employer.name",
+   "name": "payslip.employer.name",
+   "unit": "text",
+   "page": 1,
+   "label": "חברה :",
+   "english": "Company",
+   "label_box": [
+    1114,
+    114,
+    1165,
+    125
+   ],
+   "value_box": [
+    880,
+    108,
+    1110,
+    130
+   ]
+  },
+  {
+   "field": "payslip.employer.street",
+   "name": "payslip.employer.street",
+   "unit": "address",
+   "page": 1,
+   "label": "כתובת :",
+   "english": "Address",
+   "label_box": [
+    1114,
+    137,
+    1165,
+    149
+   ],
+   "value_box": [
+    880,
+    132,
+    1110,
+    154
+   ]
+  },
+  {
+   "field": "payslip.employer.city",
+   "name": "payslip.employer.city",
+   "unit": "address",
+   "page": 1,
+   "label": "ישוב :",
+   "english": "Town",
+   "label_box": [
+    1114,
+    161,
+    1165,
+    172
+   ],
+   "value_box": [
+    880,
+    156,
+    1110,
+    178
+   ]
+  },
+  {
+   "field": "payslip.employer.postcode",
+   "name": "payslip.employer.postcode",
+   "unit": "identifier",
+   "page": 1,
+   "label": "ישוב :",
+   "english": "Town (postal code)",
+   "label_box": [
+    1114,
+    161,
+    1165,
+    172
+   ],
+   "value_box": [
+    880,
+    156,
+    1110,
+    178
+   ]
+  },
+  {
+   "field": "payslip.employer.withholding_file",
+   "name": "payslip.employer.withholding_file",
+   "unit": "id",
+   "page": 1,
+   "label": "תיק ניכויים:",
+   "english": "Withholding File",
+   "label_box": [
+    618,
+    114,
+    701,
+    128
+   ],
+   "value_box": [
+    506,
+    108,
+    610,
+    130
+   ]
+  },
+  {
+   "field": "payslip.employer.company_number",
+   "name": "payslip.employer.company_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר תאגיד:",
+   "english": "Corporation No.",
+   "label_box": [
+    613,
+    137,
+    702,
+    149
+   ],
+   "value_box": [
+    506,
+    132,
+    608,
+    154
+   ]
+  },
+  {
+   "field": "payslip.employer.national_insurance_file",
+   "name": "payslip.employer.national_insurance_file",
+   "unit": "file11",
+   "page": 1,
+   "label": "תיק בי\"ל:",
+   "english": "National Insurance File",
+   "label_box": [
+    630,
+    157,
+    694,
+    175
+   ],
+   "value_box": [
+    506,
+    156,
+    630,
+    178
+   ]
+  },
+  {
+   "field": "payslip.period",
+   "name": "payslip.period",
+   "unit": "month",
+   "page": 1,
+   "label": "תלוש שכר לחודש",
+   "english": "Payslip for the Month of",
+   "label_box": [
+    214,
+    110,
+    338,
+    125
+   ],
+   "value_box": [
+    140,
+    108,
+    213,
+    130
+   ]
+  },
+  {
+   "field": "payslip.issued_on",
+   "name": "payslip.issued_on",
+   "unit": "date",
+   "page": 1,
+   "label": "הודפס בתאריך",
+   "english": "Printed On",
+   "label_box": [
+    236,
+    137,
+    338,
+    152
+   ],
+   "value_box": [
+    125,
+    132,
+    233,
+    154
+   ]
+  },
+  {
+   "field": "payslip.page.number",
+   "name": "payslip.page.number",
+   "unit": "count",
+   "page": 1,
+   "label": "דף",
+   "english": "Page",
+   "label_box": [
+    309,
+    159,
+    338,
+    176
+   ],
+   "value_box": [
+    292,
+    156,
+    308,
+    178
+   ]
+  },
+  {
+   "field": "payslip.page.count",
+   "name": "payslip.page.count",
+   "unit": "count",
+   "page": 1,
+   "label": "מתוך",
+   "english": "of",
+   "label_box": [
+    265,
+    162,
+    292,
+    176
+   ],
+   "value_box": [
+    243,
+    156,
+    259,
+    178
+   ]
+  },
+  {
+   "field": "payslip.employee.name",
+   "name": "payslip.employee.name",
+   "unit": "text",
+   "page": 1,
+   "label": "לכבוד",
+   "english": "To (first line of the box)",
+   "label_box": [
+    1116,
+    281,
+    1159,
+    297
+   ],
+   "value_box": [
+    715,
+    320,
+    1157,
+    343
+   ]
+  },
+  {
+   "field": "payslip.employee.street",
+   "name": "payslip.employee.street",
+   "unit": "address",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: second line of the box)",
+   "label_box": null,
+   "value_box": [
+    715,
+    345,
+    1157,
+    368
+   ]
+  },
+  {
+   "field": "payslip.employee.city",
+   "name": "payslip.employee.city",
+   "unit": "address",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: third line of the box)",
+   "label_box": null,
+   "value_box": [
+    715,
+    370,
+    1157,
+    394
+   ]
+  },
+  {
+   "field": "payslip.employee.postcode",
+   "name": "payslip.employee.postcode",
+   "unit": "identifier",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: end of the third line of the box)",
+   "label_box": null,
+   "value_box": [
+    715,
+    370,
+    1157,
+    394
+   ]
+  },
+  {
+   "field": "payslip.employee.id_number",
+   "name": "payslip.employee.id_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר זהות:",
+   "english": "ID No.",
+   "label_box": [
+    521,
+    252,
+    604,
+    264
+   ],
+   "value_box": [
+    412,
+    246,
+    517,
+    268
+   ]
+  },
+  {
+   "field": "payslip.employee.number",
+   "name": "payslip.employee.number",
+   "unit": "identifier",
+   "page": 1,
+   "label": "מספר העובד:",
+   "english": "Employee No.",
+   "label_box": [
+    102,
+    252,
+    198,
+    264
+   ],
+   "value_box": [
+    44,
+    246,
+    97,
+    268
+   ]
+  },
+  {
+   "field": "payslip.employment.primary",
+   "name": "payslip.employment.primary",
+   "unit": "text",
+   "page": 1,
+   "label": "ס.משרה:",
+   "english": "Type of Position",
+   "label_box": [
+    540,
+    275,
+    604,
+    288
+   ],
+   "value_box": [
+    460,
+    270,
+    533,
+    292
+   ]
+  },
+  {
+   "field": "payslip.employment.ni_position",
+   "name": "payslip.employment.ni_position",
+   "unit": "text",
+   "page": 1,
+   "label": "משרה בי\"ל:",
+   "english": "Position for National Insurance",
+   "label_box": [
+    292,
+    271,
+    380,
+    288
+   ],
+   "value_box": [
+    220,
+    270,
+    290,
+    292
+   ]
+  },
+  {
+   "field": "payslip.employment.resident",
+   "name": "payslip.employment.resident",
+   "unit": "text",
+   "page": 1,
+   "label": "תושב:",
+   "english": "Resident",
+   "label_box": [
+    74,
+    275,
+    118,
+    288
+   ],
+   "value_box": [
+    42,
+    270,
+    73,
+    292
+   ]
+  },
+  {
+   "field": "payslip.employment.salary_basis",
+   "name": "payslip.employment.salary_basis",
+   "unit": "text",
+   "page": 1,
+   "label": "בסיס השכר:",
+   "english": "Salary Basis",
+   "label_box": [
+    515,
+    299,
+    604,
+    311
+   ],
+   "value_box": [
+    455,
+    293,
+    514,
+    315
+   ]
+  },
+  {
+   "field": "payslip.employee.position_fraction",
+   "name": "payslip.employee.position_fraction",
+   "unit": "decimal",
+   "page": 1,
+   "label": "חלקיות המשרה:",
+   "english": "Position Fraction",
+   "label_box": [
+    262,
+    295,
+    379,
+    314
+   ],
+   "value_box": [
+    190,
+    293,
+    258,
+    316
+   ]
+  },
+  {
+   "field": "payslip.employee.seniority",
+   "name": "payslip.employee.seniority",
+   "unit": "text",
+   "page": 1,
+   "label": "וותק:",
+   "english": "Seniority (printed like a date, for example 17.04.02)",
+   "label_box": [
+    135,
+    299,
+    172,
+    314
+   ],
+   "value_box": [
+    46,
+    293,
+    130,
+    315
+   ]
+  },
+  {
+   "field": "payslip.employee.department",
+   "name": "payslip.employee.department",
+   "unit": "text",
+   "page": 1,
+   "label": "מחלקה:",
+   "english": "Department",
+   "label_box": [
+    549,
+    318,
+    604,
+    338
+   ],
+   "value_box": [
+    400,
+    317,
+    543,
+    339
+   ]
+  },
+  {
+   "field": "payslip.employee.start_date",
+   "name": "payslip.employee.start_date",
+   "unit": "date",
+   "page": 1,
+   "label": "תחילת עבודה:",
+   "english": "Employment Start Date",
+   "label_box": [
+    149,
+    318,
+    260,
+    335
+   ],
+   "value_box": [
+    46,
+    318,
+    149,
+    341
+   ]
+  },
+  {
+   "field": "payslip.employee.marital_status",
+   "name": "payslip.employee.marital_status",
+   "unit": "text",
+   "page": 1,
+   "label": "מצב משפחתי:",
+   "english": "Marital Status (letter and number of children)",
+   "label_box": [
+    503,
+    347,
+    604,
+    359
+   ],
+   "value_box": [
+    450,
+    341,
+    499,
+    363
+   ]
+  },
+  {
+   "field": "payslip.employment.scale",
+   "name": "payslip.employment.scale",
+   "unit": "identifier",
+   "page": 1,
+   "label": "דרוג:",
+   "english": "Pay Scale",
+   "label_box": [
+    568,
+    394,
+    604,
+    406
+   ],
+   "value_box": [
+    515,
+    388,
+    560,
+    410
+   ]
+  },
+  {
+   "field": "payslip.employment.grade",
+   "name": "payslip.employment.grade",
+   "unit": "identifier",
+   "page": 1,
+   "label": "דרגה:",
+   "english": "Grade",
+   "label_box": [
+    339,
+    394,
+    380,
+    406
+   ],
+   "value_box": [
+    280,
+    388,
+    325,
+    410
+   ]
+  },
+  {
+   "field": "payslip.employment.grade_seniority_since",
+   "name": "payslip.employment.grade_seniority_since",
+   "unit": "date",
+   "page": 1,
+   "label": "וותק מ-:",
+   "english": "Seniority Since",
+   "label_box": [
+    166,
+    393,
+    226,
+    409
+   ],
+   "value_box": [
+    56,
+    388,
+    162,
+    410
+   ]
+  },
+  {
+   "field": "payslip.bank.code_and_branch",
+   "name": "payslip.bank.code_and_branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "בנק:",
+   "english": "Bank (bank/branch)",
+   "label_box": [
+    574,
+    417,
+    604,
+    432
+   ],
+   "value_box": [
+    490,
+    412,
+    564,
+    434
+   ]
+  },
+  {
+   "field": "payslip.bank.account",
+   "name": "payslip.bank.account",
+   "unit": "account",
+   "page": 1,
+   "label": "חשבון:",
+   "english": "Account",
+   "label_box": [
+    330,
+    417,
+    380,
+    432
+   ],
+   "value_box": [
+    235,
+    412,
+    325,
+    434
+   ]
+  },
+  {
+   "field": "payslip.payment.code[n]",
+   "name": "payslip.payment.code",
+   "unit": "identifier",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no heading)",
+   "label_box": null,
+   "table": "payments",
+   "column_x": [
+    1131,
+    1165
+   ]
+  },
+  {
+   "field": "payslip.payment.description[n]",
+   "name": "payslip.payment.description",
+   "unit": "text",
+   "page": 1,
+   "label": "תאור התשלום",
+   "english": "Payment Description",
+   "label_box": [
+    1012,
+    505,
+    1115,
+    522
+   ],
+   "table": "payments",
+   "column_x": [
+    913,
+    1129
+   ]
+  },
+  {
+   "field": "payslip.payment.quantity[n]",
+   "name": "payslip.payment.quantity",
+   "unit": "decimal",
+   "page": 1,
+   "label": "כמות",
+   "english": "Quantity",
+   "label_box": [
+    853,
+    510,
+    889,
+    522
+   ],
+   "table": "payments",
+   "column_x": [
+    836,
+    911
+   ]
+  },
+  {
+   "field": "payslip.payment.rate[n]",
+   "name": "payslip.payment.rate",
+   "unit": "agorot",
+   "page": 1,
+   "label": "תעריף",
+   "english": "Rate",
+   "label_box": [
+    751,
+    509,
+    796,
+    525
+   ],
+   "table": "payments",
+   "column_x": [
+    724,
+    834
+   ]
+  },
+  {
+   "field": "payslip.payment.gross_up[n]",
+   "name": "payslip.payment.gross_up",
+   "unit": "agorot",
+   "page": 1,
+   "label": "גילום",
+   "english": "Gross-up",
+   "label_box": [
+    640,
+    505,
+    678,
+    522
+   ],
+   "table": "payments",
+   "column_x": [
+    606,
+    722
+   ]
+  },
+  {
+   "field": "payslip.payment.taxable_value[n]",
+   "name": "payslip.payment.taxable_value",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שווי למס",
+   "english": "Taxable Value",
+   "label_box": [
+    502,
+    505,
+    568,
+    522
+   ],
+   "table": "payments",
+   "column_x": [
+    477,
+    604
+   ]
+  },
+  {
+   "field": "payslip.payment.amount[n]",
+   "name": "payslip.payment.amount",
+   "unit": "agorot",
+   "page": 1,
+   "label": "התשלום",
+   "english": "Payment",
+   "label_box": [
+    375,
+    505,
+    435,
+    522
+   ],
+   "table": "payments",
+   "column_x": [
+    341,
+    474
+   ]
+  },
+  {
+   "field": "payslip.benefits.total",
+   "name": "payslip.benefits.total",
+   "unit": "agorot",
+   "page": 1,
+   "label": "סה\"כ תשלומים",
+   "english": "Total Payments (in the column taxable value)",
+   "label_box": [
+    1049,
+    972,
+    1159,
+    988
+   ],
+   "value_box": [
+    478,
+    966,
+    604,
+    993
+   ]
+  },
+  {
+   "field": "payslip.gross_pay",
+   "name": "payslip.gross_pay",
+   "unit": "agorot",
+   "page": 1,
+   "label": "סה\"כ תשלומים",
+   "english": "Total Payments",
+   "label_box": [
+    1049,
+    972,
+    1159,
+    988
+   ],
+   "value_box": [
+    341,
+    966,
+    474,
+    993
+   ]
+  },
+  {
+   "field": "payslip.tax.code[n]",
+   "name": "payslip.tax.code",
+   "unit": "identifier",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no heading)",
+   "label_box": null,
+   "table": "compulsory_deductions",
+   "column_x": [
+    297,
+    329
+   ]
+  },
+  {
+   "field": "payslip.tax.description[n]",
+   "name": "payslip.tax.description",
+   "unit": "text",
+   "page": 1,
+   "label": "נכויי חובה",
+   "english": "Compulsory Deductions",
+   "label_box": [
+    211,
+    509,
+    286,
+    522
+   ],
+   "table": "compulsory_deductions",
+   "column_x": [
+    157,
+    295
+   ]
+  },
+  {
+   "field": "payslip.tax.amount[n]",
+   "name": "payslip.tax.amount",
+   "unit": "agorot",
+   "page": 1,
+   "label": "הניכוי",
+   "english": "Deduction",
+   "label_box": [
+    82,
+    509,
+    125,
+    522
+   ],
+   "table": "compulsory_deductions",
+   "column_x": [
+    40,
+    155
+   ]
+  },
+  {
+   "field": "payslip.taxes.total",
+   "name": "payslip.taxes.total",
+   "unit": "agorot",
+   "page": 1,
+   "label": "ניכויי חובה",
+   "english": "Compulsory Deductions (total)",
+   "label_box": [
+    211,
+    976,
+    291,
+    988
+   ],
+   "value_box": [
+    40,
+    966,
+    155,
+    993
+   ]
+  },
+  {
+   "field": "payslip.net_pay",
+   "name": "payslip.net_pay",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר נטו",
+   "english": "Net Pay",
+   "label_box": [
+    231,
+    1088,
+    291,
+    1100
+   ],
+   "value_box": [
+    50,
+    1080,
+    160,
+    1106
+   ]
+  },
+  {
+   "field": "payslip.deductions.other_total",
+   "name": "payslip.deductions.other_total",
+   "unit": "agorot",
+   "page": 1,
+   "label": "נכויי רשות",
+   "english": "Voluntary Deductions (total)",
+   "label_box": [
+    212,
+    1407,
+    291,
+    1419
+   ],
+   "value_box": [
+    40,
+    1399,
+    155,
+    1426
+   ]
+  },
+  {
+   "field": "payslip.net_payable",
+   "name": "payslip.net_payable",
+   "unit": "agorot",
+   "page": 1,
+   "label": "לתשלום",
+   "english": "Payable",
+   "label_box": [
+    238,
+    1509,
+    297,
+    1525
+   ],
+   "value_box": [
+    50,
+    1504,
+    160,
+    1531
+   ]
+  },
+  {
+   "field": "payslip.deduction.code[n]",
+   "name": "payslip.deduction.code",
+   "unit": "identifier",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no heading)",
+   "label_box": null,
+   "table": "voluntary_deductions",
+   "column_x": [
+    299,
+    331
+   ]
+  },
+  {
+   "field": "payslip.deduction.description[n]",
+   "name": "payslip.deduction.description",
+   "unit": "text",
+   "page": 1,
+   "label": "נכויי רשות",
+   "english": "Voluntary Deductions",
+   "label_box": [
+    208,
+    1182,
+    288,
+    1195
+   ],
+   "table": "voluntary_deductions",
+   "column_x": [
+    157,
+    297
+   ]
+  },
+  {
+   "field": "payslip.deduction.other[n]",
+   "name": "payslip.deduction.other",
+   "unit": "agorot",
+   "page": 1,
+   "label": "הניכוי",
+   "english": "Deduction",
+   "label_box": [
+    82,
+    1183,
+    125,
+    1195
+   ],
+   "table": "voluntary_deductions",
+   "column_x": [
+    40,
+    155
+   ]
+  },
+  {
+   "field": "payslip.attendance.days",
+   "name": "payslip.attendance.days",
+   "unit": "decimal",
+   "page": 1,
+   "label": "ימי עבודה",
+   "english": "Work Days",
+   "label_box": [
+    1108,
+    1098,
+    1159,
+    1106
+   ],
+   "value_box": [
+    973,
+    1090,
+    1057,
+    1112
+   ]
+  },
+  {
+   "field": "payslip.attendance.hours",
+   "name": "payslip.attendance.hours",
+   "unit": "decimal",
+   "page": 1,
+   "label": "שעות עבודה",
+   "english": "Work Hours",
+   "label_box": [
+    1095,
+    1121,
+    1159,
+    1130
+   ],
+   "value_box": [
+    973,
+    1114,
+    1057,
+    1136
+   ]
+  },
+  {
+   "field": "payslip.attendance.absent_hours",
+   "name": "payslip.attendance.absent_hours",
+   "unit": "decimal",
+   "page": 1,
+   "label": "שעות העדרות",
+   "english": "Absence Hours",
+   "label_box": [
+    1087,
+    1145,
+    1159,
+    1154
+   ],
+   "value_box": [
+    973,
+    1138,
+    1057,
+    1160
+   ]
+  },
+  {
+   "field": "payslip.attendance.hours_per_day",
+   "name": "payslip.attendance.hours_per_day",
+   "unit": "decimal",
+   "page": 1,
+   "label": "שעות ליום",
+   "english": "Hours per Day",
+   "label_box": [
+    1105,
+    1166,
+    1159,
+    1177
+   ],
+   "value_box": [
+    973,
+    1161,
+    1057,
+    1183
+   ]
+  },
+  {
+   "field": "payslip.credit_points.total",
+   "name": "payslip.credit_points.total",
+   "unit": "decimal",
+   "page": 1,
+   "label": "נק. רגילות",
+   "english": "Regular Credit Points",
+   "label_box": [
+    1104,
+    1189,
+    1159,
+    1203
+   ],
+   "value_box": [
+    973,
+    1185,
+    1057,
+    1207
+   ]
+  },
+  {
+   "field": "payslip.marginal_tax_rate",
+   "name": "payslip.marginal_tax_rate",
+   "unit": "percent",
+   "page": 1,
+   "label": "אחוז מס שולי",
+   "english": "Marginal Tax Rate",
+   "label_box": [
+    1089,
+    1213,
+    1159,
+    1224
+   ],
+   "value_box": [
+    973,
+    1208,
+    1057,
+    1230
+   ]
+  },
+  {
+   "field": "payslip.software_edition",
+   "name": "payslip.software_edition",
+   "unit": "text",
+   "page": 1,
+   "label": "קוד מהדורה",
+   "english": "Edition Code",
+   "label_box": [
+    1098,
+    1239,
+    1159,
+    1250
+   ],
+   "value_box": [
+    973,
+    1232,
+    1057,
+    1254
+   ]
+  },
+  {
+   "field": "payslip.cumulative_tax",
+   "name": "payslip.cumulative_tax",
+   "unit": "text",
+   "page": 1,
+   "label": "חישוב מצטבר",
+   "english": "Cumulative Calculation",
+   "label_box": [
+    1087,
+    1263,
+    1159,
+    1271
+   ],
+   "value_box": [
+    973,
+    1256,
+    1057,
+    1278
+   ]
+  },
+  {
+   "field": "payslip.payment_method",
+   "name": "payslip.payment_method",
+   "unit": "text",
+   "page": 1,
+   "label": "אופן תשלום",
+   "english": "Method of Payment",
+   "label_box": [
+    1097,
+    1283,
+    1159,
+    1297
+   ],
+   "value_box": [
+    973,
+    1279,
+    1057,
+    1301
+   ]
+  },
+  {
+   "field": "payslip.company.work_days",
+   "name": "payslip.company.work_days",
+   "unit": "decimal",
+   "page": 1,
+   "label": "י\"ע בחברה",
+   "english": "Work Days in the Company",
+   "label_box": [
+    908,
+    1095,
+    964,
+    1106
+   ],
+   "value_box": [
+    761,
+    1090,
+    857,
+    1112
+   ]
+  },
+  {
+   "field": "payslip.company.work_hours",
+   "name": "payslip.company.work_hours",
+   "unit": "decimal",
+   "page": 1,
+   "label": "ש\"ע בחברה",
+   "english": "Work Hours in the Company",
+   "label_box": [
+    902,
+    1120,
+    964,
+    1130
+   ],
+   "value_box": [
+    761,
+    1114,
+    857,
+    1136
+   ]
+  },
+  {
+   "field": "payslip.taxable_income",
+   "name": "payslip.taxable_income",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר חייב מס",
+   "english": "Taxable Pay",
+   "label_box": [
+    896,
+    1145,
+    964,
+    1154
+   ],
+   "value_box": [
+    761,
+    1138,
+    857,
+    1160
+   ]
+  },
+  {
+   "field": "payslip.national_insurance_base",
+   "name": "payslip.national_insurance_base",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר ב.לאומי",
+   "english": "Pay for National Insurance",
+   "label_box": [
+    897,
+    1166,
+    964,
+    1177
+   ],
+   "value_box": [
+    761,
+    1161,
+    857,
+    1183
+   ]
+  },
+  {
+   "field": "payslip.insured_pay",
+   "name": "payslip.insured_pay",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר מבוטח",
+   "english": "Insured Pay",
+   "label_box": [
+    904,
+    1192,
+    964,
+    1201
+   ],
+   "value_box": [
+    761,
+    1185,
+    857,
+    1207
+   ]
+  },
+  {
+   "field": "payslip.study_fund.base",
+   "name": "payslip.study_fund.base",
+   "unit": "agorot",
+   "page": 1,
+   "label": "בסיס קרה\"ש",
+   "english": "Study Fund Base",
+   "label_box": [
+    898,
+    1213,
+    964,
+    1226
+   ],
+   "value_box": [
+    761,
+    1208,
+    857,
+    1230
+   ]
+  },
+  {
+   "field": "payslip.fund.employer_month",
+   "name": "payslip.fund.employer_month",
+   "unit": "agorot",
+   "page": 1,
+   "label": "גמל מעסיק",
+   "english": "Provident Fund, Employer",
+   "label_box": [
+    908,
+    1236,
+    965,
+    1249
+   ],
+   "value_box": [
+    761,
+    1232,
+    857,
+    1254
+   ]
+  },
+  {
+   "field": "payslip.study_fund.employer",
+   "name": "payslip.study_fund.employer",
+   "unit": "agorot",
+   "page": 1,
+   "label": "קרה\"ש מעסיק",
+   "english": "Study Fund, Employer",
+   "label_box": [
+    890,
+    1260,
+    964,
+    1273
+   ],
+   "value_box": [
+    761,
+    1256,
+    857,
+    1278
+   ]
+  },
+  {
+   "field": "payslip.severance.untaxed",
+   "name": "payslip.severance.untaxed",
+   "unit": "agorot",
+   "page": 1,
+   "label": "לפיצ. לא חויב מס",
+   "english": "For Severance Pay, Not Taxed",
+   "label_box": [
+    873,
+    1283,
+    964,
+    1295
+   ],
+   "value_box": [
+    761,
+    1279,
+    857,
+    1301
+   ]
+  },
+  {
+   "field": "payslip.employer_national_insurance",
+   "name": "payslip.employer_national_insurance",
+   "unit": "agorot",
+   "page": 1,
+   "label": "ב.לאומי מעסיק",
+   "english": "National Insurance, Employer",
+   "label_box": [
+    887,
+    1307,
+    964,
+    1320
+   ],
+   "value_box": [
+    761,
+    1303,
+    857,
+    1325
+   ]
+  },
+  {
+   "field": "payslip.minimum_wage.month",
+   "name": "payslip.minimum_wage.month",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר מינ.חודש",
+   "english": "Minimum Wage, Month",
+   "label_box": [
+    890,
+    1333,
+    964,
+    1342
+   ],
+   "value_box": [
+    761,
+    1326,
+    857,
+    1348
+   ]
+  },
+  {
+   "field": "payslip.minimum_wage.hour",
+   "name": "payslip.minimum_wage.hour",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר מינ.שעה",
+   "english": "Minimum Wage, Hour",
+   "label_box": [
+    894,
+    1356,
+    964,
+    1365
+   ],
+   "value_box": [
+    761,
+    1350,
+    857,
+    1372
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.taxable_income",
+   "name": "payslip.year_to_date.taxable_income",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכר חייב מס",
+   "english": "Taxable Pay",
+   "label_box": [
+    682,
+    1098,
+    753,
+    1107
+   ],
+   "value_box": [
+    554,
+    1090,
+    650,
+    1112
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.benefits.total",
+   "name": "payslip.year_to_date.benefits.total",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שווי למס",
+   "english": "Taxable Value",
+   "label_box": [
+    705,
+    1118,
+    753,
+    1130
+   ],
+   "value_box": [
+    554,
+    1114,
+    650,
+    1136
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.national_insurance_base",
+   "name": "payslip.year_to_date.national_insurance_base",
+   "unit": "agorot",
+   "page": 1,
+   "label": "שכ.ב.לאומי",
+   "english": "Pay for National Insurance",
+   "label_box": [
+    689,
+    1142,
+    753,
+    1154
+   ],
+   "value_box": [
+    554,
+    1138,
+    650,
+    1160
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.national_insurance",
+   "name": "payslip.year_to_date.national_insurance",
+   "unit": "agorot",
+   "page": 1,
+   "label": "בט.לאומי",
+   "english": "National Insurance",
+   "label_box": [
+    702,
+    1165,
+    752,
+    1177
+   ],
+   "value_box": [
+    554,
+    1161,
+    650,
+    1183
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.income_tax",
+   "name": "payslip.year_to_date.income_tax",
+   "unit": "agorot",
+   "page": 1,
+   "label": "מס הכנסה",
+   "english": "Income Tax",
+   "label_box": [
+    696,
+    1192,
+    752,
+    1201
+   ],
+   "value_box": [
+    554,
+    1185,
+    650,
+    1207
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.health_insurance",
+   "name": "payslip.year_to_date.health_insurance",
+   "unit": "agorot",
+   "page": 1,
+   "label": "מס בריאות",
+   "english": "Health Tax",
+   "label_box": [
+    694,
+    1216,
+    752,
+    1224
+   ],
+   "value_box": [
+    554,
+    1208,
+    650,
+    1230
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.fund.name[n]",
+   "name": "payslip.year_to_date.fund.name",
+   "unit": "text",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no heading: the fund's name)",
+   "label_box": null,
+   "table": "year_to_date_funds",
+   "column_x": [
+    653,
+    757
+   ]
+  },
+  {
+   "field": "payslip.year_to_date.fund.amount[n]",
+   "name": "payslip.year_to_date.fund.amount",
+   "unit": "agorot",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no heading)",
+   "label_box": null,
+   "table": "year_to_date_funds",
+   "column_x": [
+    554,
+    650
+   ]
+  },
+  {
+   "field": "payslip.leave.vacation.previous_balance",
+   "name": "payslip.leave.vacation.previous_balance",
+   "unit": "decimal",
+   "page": 1,
+   "label": "יתרה קודמת",
+   "english": "Previous Balance",
+   "label_box": [
+    470,
+    1098,
+    533,
+    1108
+   ],
+   "value_box": [
+    342,
+    1090,
+    437,
+    1112
+   ]
+  },
+  {
+   "field": "payslip.leave.vacation.accrued",
+   "name": "payslip.leave.vacation.accrued",
+   "unit": "decimal",
+   "page": 1,
+   "label": "צבירה ח.ז.",
+   "english": "Accrued This Month",
+   "label_box": [
+    478,
+    1121,
+    533,
+    1130
+   ],
+   "value_box": [
+    342,
+    1114,
+    437,
+    1136
+   ]
+  },
+  {
+   "field": "payslip.leave.vacation.used",
+   "name": "payslip.leave.vacation.used",
+   "unit": "decimal",
+   "page": 1,
+   "label": "ניצול ח.ז.",
+   "english": "Used This Month",
+   "label_box": [
+    484,
+    1142,
+    533,
+    1154
+   ],
+   "value_box": [
+    342,
+    1138,
+    437,
+    1160
+   ]
+  },
+  {
+   "field": "payslip.leave.vacation.balance",
+   "name": "payslip.leave.vacation.balance",
+   "unit": "decimal",
+   "page": 1,
+   "label": "יתרה חדשה",
+   "english": "New Balance",
+   "label_box": [
+    473,
+    1169,
+    533,
+    1177
+   ],
+   "value_box": [
+    342,
+    1161,
+    437,
+    1183
+   ]
+  },
+  {
+   "field": "payslip.leave.sick.previous_balance",
+   "name": "payslip.leave.sick.previous_balance",
+   "unit": "decimal",
+   "page": 1,
+   "label": "יתרה קודמת",
+   "english": "Previous Balance",
+   "label_box": [
+    470,
+    1228,
+    533,
+    1238
+   ],
+   "value_box": [
+    342,
+    1222,
+    437,
+    1244
+   ]
+  },
+  {
+   "field": "payslip.leave.sick.accrued",
+   "name": "payslip.leave.sick.accrued",
+   "unit": "decimal",
+   "page": 1,
+   "label": "צבירה ח.ז.",
+   "english": "Accrued This Month",
+   "label_box": [
+    478,
+    1252,
+    533,
+    1260
+   ],
+   "value_box": [
+    342,
+    1244,
+    437,
+    1266
+   ]
+  },
+  {
+   "field": "payslip.leave.sick.used",
+   "name": "payslip.leave.sick.used",
+   "unit": "decimal",
+   "page": 1,
+   "label": "ניצול ח.ז.",
+   "english": "Used This Month",
+   "label_box": [
+    484,
+    1272,
+    534,
+    1284
+   ],
+   "value_box": [
+    342,
+    1268,
+    437,
+    1290
+   ]
+  },
+  {
+   "field": "payslip.leave.sick.balance",
+   "name": "payslip.leave.sick.balance",
+   "unit": "decimal",
+   "page": 1,
+   "label": "יתרה חדשה",
+   "english": "New Balance",
+   "label_box": [
+    473,
+    1299,
+    533,
+    1307
+   ],
+   "value_box": [
+    342,
+    1291,
+    437,
+    1313
+   ]
+  }
+ ]
+}

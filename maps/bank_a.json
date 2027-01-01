@@ -1,0 +1,313 @@
+{
+ "format": "specimeta-gov-map",
+ "names": "specimeta-labels 1.4",
+ "layout": "bank_a",
+ "kind": "account_confirmation",
+ "title": "Bank letter A: confirmation of an account, invented bank \"Bank HaAdama\" (Earth Bank)",
+ "reference_page": "0071",
+ "boxes": "[left, top, right, bottom] in pixels of the page picture inside the PDF",
+ "page_pixels": {
+  "1": [
+   1770,
+   1754
+  ]
+ },
+ "notes": [
+  "The table of account holders has 1 to 5 rows; everything below it moves with it. Boxes below the table are those of page 0071."
+ ],
+ "headings": [
+  {
+   "page": 1,
+   "label": "אישור ניהול חשבון",
+   "english": "Account Confirmation",
+   "label_box": [
+    1487,
+    183,
+    1707,
+    205
+   ]
+  },
+  {
+   "page": 1,
+   "label": "בהתאם לבקשתך/בקשתכם, הרינו מאשרים בזה כי הנך/הנכם מנהל/מנהלים אצלנו חשבון",
+   "english": "At your request, we hereby confirm that you hold an account with us",
+   "label_box": [
+    937,
+    1016,
+    1706,
+    1038
+   ]
+  }
+ ],
+ "tables": {
+  "account_holders": {
+   "english": "Account holders",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "account_confirmation.holder.name",
+    "account_confirmation.holder.id_number"
+   ]
+  }
+ },
+ "fields": [
+  {
+   "field": "account_confirmation.account_full",
+   "name": "account_confirmation.account_full",
+   "unit": "account_full",
+   "page": 1,
+   "label": "חשבון",
+   "english": "Account (bank-branch-account)",
+   "label_box": [
+    1648,
+    238,
+    1706,
+    256
+   ],
+   "value_box": [
+    1340,
+    225,
+    1510,
+    255
+   ]
+  },
+  {
+   "field": "account_confirmation.issued_on",
+   "name": "account_confirmation.issued_on",
+   "unit": "date",
+   "page": 1,
+   "label": "מועד הפקת הדוח",
+   "english": "Report Issued On",
+   "label_box": [
+    1534,
+    296,
+    1706,
+    315
+   ],
+   "value_box": [
+    1320,
+    285,
+    1445,
+    312
+   ]
+  },
+  {
+   "field": "account_confirmation.issued_time",
+   "name": "account_confirmation.issued_time",
+   "unit": "text",
+   "page": 1,
+   "label": "מועד הפקת הדוח",
+   "english": "Report Issued On (time)",
+   "label_box": [
+    1534,
+    296,
+    1706,
+    315
+   ],
+   "value_box": [
+    1445,
+    285,
+    1510,
+    312
+   ]
+  },
+  {
+   "field": "account_confirmation.account_name",
+   "name": "account_confirmation.account_name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם החשבון",
+   "english": "Account Name",
+   "label_box": [
+    1593,
+    427,
+    1707,
+    446
+   ],
+   "value_box": [
+    1300,
+    415,
+    1510,
+    445
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.code",
+   "name": "account_confirmation.bank.code",
+   "unit": "identifier",
+   "page": 1,
+   "label": "בנק",
+   "english": "Bank",
+   "label_box": [
+    1671,
+    486,
+    1707,
+    504
+   ],
+   "value_box": [
+    1450,
+    478,
+    1510,
+    505
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.branch",
+   "name": "account_confirmation.bank.branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "סניף",
+   "english": "Branch",
+   "label_box": [
+    1663,
+    544,
+    1707,
+    562
+   ],
+   "value_box": [
+    1450,
+    534,
+    1510,
+    560
+   ]
+  },
+  {
+   "field": "account_confirmation.account",
+   "name": "account_confirmation.account",
+   "unit": "account",
+   "page": 1,
+   "label": "חשבון",
+   "english": "Account",
+   "label_box": [
+    1648,
+    602,
+    1706,
+    621
+   ],
+   "value_box": [
+    1410,
+    592,
+    1510,
+    618
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.name[n]",
+   "name": "account_confirmation.holder.name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם",
+   "english": "Name",
+   "label_box": [
+    1679,
+    666,
+    1707,
+    678
+   ],
+   "table": "account_holders",
+   "column_x": [
+    1160,
+    1716
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.id_number[n]",
+   "name": "account_confirmation.holder.id_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר מזהה",
+   "english": "ID No.",
+   "label_box": [
+    1037,
+    666,
+    1146,
+    678
+   ],
+   "table": "account_holders",
+   "column_x": [
+    55,
+    1156
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.branch#2",
+   "name": "account_confirmation.bank.branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "בסניף",
+   "english": "At Branch",
+   "label_box": [
+    1657,
+    1079,
+    1708,
+    1096
+   ],
+   "value_box": [
+    1600,
+    1125,
+    1716,
+    1155
+   ]
+  },
+  {
+   "field": "account_confirmation.account#2",
+   "name": "account_confirmation.account",
+   "unit": "account",
+   "page": 1,
+   "label": "מספר חשבון",
+   "english": "Account No.",
+   "label_box": [
+    1045,
+    1079,
+    1152,
+    1096
+   ],
+   "value_box": [
+    1050,
+    1125,
+    1160,
+    1155
+   ]
+  },
+  {
+   "field": "account_confirmation.opened_on",
+   "name": "account_confirmation.opened_on",
+   "unit": "date",
+   "page": 1,
+   "label": "מתאריך",
+   "english": "From Date",
+   "label_box": [
+    530,
+    1079,
+    598,
+    1096
+   ],
+   "value_box": [
+    480,
+    1125,
+    606,
+    1155
+   ]
+  },
+  {
+   "field": "account_confirmation.issuer.name",
+   "name": "account_confirmation.issuer.name",
+   "unit": "text",
+   "page": 1,
+   "label": "בכבוד רב,",
+   "english": "Sincerely,",
+   "label_box": [
+    387,
+    1248,
+    474,
+    1263
+   ],
+   "value_box": [
+    370,
+    1268,
+    480,
+    1295
+   ]
+  }
+ ]
+}

@@ -1,0 +1,86 @@
+{
+ "$schema": "https://json-schema.org/draft/2020-12/schema",
+ "title": "Specimeta labels, format 1.4",
+ "description": "One file per document, the same for every design. A box is [left, top, right, bottom] in PDF points (1/72 inch) from the top left corner of the page as it is shown, at most two decimals; on a page picture, pixel = point * dpi / 72. Money is a whole number of agorot (100 to the shekel). Percentages, rates and other numbers with decimals are exact decimal text. No binary fraction is ever written. names.json lists every name, CHANGES.md says what raises the version.",
+ "type": "object",
+ "additionalProperties": false,
+ "required": ["format", "version", "document", "kind", "design", "synthetic", "pages", "fields", "links", "tables", "relations", "figures_without_value"],
+ "properties": {
+  "format": {"const": "specimeta-labels"},
+  "version": {"description": "1.x: what is added raises x, a name that changes stays readable for one version, everything else raises the first number (CHANGES.md)", "type": "string", "pattern": "^1\\.[0-9]+$"},
+  "file": {"description": "the page file these labels describe, in the same folder", "type": "string", "minLength": 1},
+  "document": {"type": "string", "pattern": "^[^#/]+$"},
+  "kind": {"enum": ["payslip"]},
+  "design": {"type": "string", "minLength": 1},
+  "direction": {"description": "which way the lines and the columns of the pages are read: rtl = from right to left", "const": "rtl"},
+  "synthetic": {"const": true},
+  "pages": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/page"}},
+  "fields": {"type": "array", "minItems": 1, "items": {"$ref": "#/$defs/field"}},
+  "links": {"description": "[id of the printed label, id of the value it names]", "type": "array", "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "string"}}},
+  "tables": {"type": "object", "additionalProperties": {"type": "object", "additionalProperties": false, "required": ["rows", "cols", "cells"], "properties": {"rows": {"type": "integer"}, "cols": {"type": "integer"}, "cells": {"type": "integer"}}}},
+  "relations": {"type": "array", "items": {"$ref": "#/$defs/relation"}},
+  "figures_without_value": {"description": "printed figures that are wording, not data, each with the reason", "type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["field", "why"], "properties": {"field": {"type": "string"}, "why": {"type": "string", "minLength": 1}}}},
+  "about": {"description": "who made the pages and the answers, and what is left out", "type": "object"},
+  "arrival_channel": {"type": "string"}
+ },
+ "$defs": {
+  "box": {"type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "number"}},
+  "page": {
+   "type": "object", "additionalProperties": false, "required": ["page", "width", "height"],
+   "properties": {"page": {"type": "integer", "minimum": 1}, "width": {"type": "number"}, "height": {"type": "number"}, "image": {"type": "string"}, "dpi": {"type": "integer"}}
+  },
+  "field": {
+   "type": "object", "additionalProperties": false,
+   "required": ["id", "role", "page", "text", "english", "meaning", "box", "words"],
+   "properties": {
+    "id": {"description": "f0, f1, f2 ... in the order of the file", "type": "string", "minLength": 1},
+    "role": {"description": "header: a title, the head of a section. question: a label that names a value, the head of a column, the printed name of an empty box. answer: a value. other: page number, notice, sign, wording", "enum": ["header", "question", "answer", "other"]},
+    "page": {"description": "null only when the page is missing from the copy (state page_missing)", "type": ["integer", "null"]},
+    "text": {"description": "as printed, in reading order", "type": "string"},
+    "english": {"type": ["string", "null"]},
+    "meaning": {"type": ["string", "null"]},
+    "box": {"anyOf": [{"$ref": "#/$defs/box"}, {"type": "null"}]},
+    "words": {"description": "null: this design has no box per word", "anyOf": [{"type": "null"}, {"type": "array", "items": {"type": "object", "additionalProperties": false, "required": ["text", "box"], "properties": {"text": {"type": "string"}, "box": {"$ref": "#/$defs/box"}}}}]},
+    "name": {"description": "answers: the common name, the same in every design and explained in names.json; a value printed twice, on page 2 for example, has the same name both times", "type": "string", "pattern": "^[a-z][a-z0-9_]*(\\.[a-z0-9_]+)+$"},
+    "path": {"description": "answers: the exact place of the value in this design, unique in the document", "type": "string", "pattern": "^[^#]+$"},
+    "as_printed": {"type": "string", "minLength": 1},
+    "value": {"description": "what the print says, with its sign: a design with one signed column prints a debit as -120.00, one with two columns as 120.00; the name (debit) is the same", "type": ["string", "integer", "boolean"]},
+    "unit": {"enum": ["agorot", "usd_cents", "eur_cents", "gbp_cents", "date", "month", "year", "date_range", "percent", "decimal", "count", "shekels_per_unit", "identifier", "address", "text", "tick"]},
+    "money_print": {"description": "money only: with_point 10,950.00 | whole_units 10,950 | without_point 1095000 for 10,950.00", "enum": ["with_point", "whole_units", "without_point"]},
+    "number": {"description": "a figure the page prints as a fraction or in words, beside its text: 10/3% is 10/3 percent, a heading 'discount 20%' is 20 percent, 'two months' is 2 months, a length of service 05.10.00 is 70 months; value = a whole or decimal number, or a fraction top/bottom", "type": "object", "additionalProperties": false, "required": ["value", "unit"], "properties": {"value": {"type": "string", "pattern": "^-?[0-9]+(\\.[0-9]+|/[1-9][0-9]*)?$"}, "unit": {"enum": ["percent", "months"]}}},
+    "part": {"description": "this field is one piece of a text printed on several lines or cut by the values inside it: 1, 2, 3 ... of of_parts, first_part is the id of piece 1; english and meaning are those of the whole text", "type": "integer", "minimum": 1},
+    "of_parts": {"type": "integer", "minimum": 2},
+    "first_part": {"type": "string", "minLength": 1},
+    "in_picture": {"description": "true: these words are part of a picture on the page (a logo, a stamp, a chart), no text of the page and no value; leave them out by this key", "const": true},
+    "printed_time": {"description": "the time of day printed beside a date, as printed: 09:09", "type": "string", "pattern": "^[0-9]{1,2}:[0-9]{2}(:[0-9]{2})?$"},
+    "table": {"description": "the table a cell stands in; every cell of a printed table has table, row and col", "type": "string"},
+    "row": {"type": "integer"},
+    "col": {"description": "0 = the first column in reading order: the rightmost", "type": "integer"},
+    "col_span": {"type": "integer"},
+    "table_header": {"type": "boolean"},
+    "state": {"enum": ["visible", "covered", "cut", "faded", "page_missing"]},
+    "covered_by": {"type": "array", "items": {"type": "string"}},
+    "corners": {"description": "the four corners on a page that arrived tilted", "type": "array", "minItems": 4, "maxItems": 4, "items": {"type": "array", "minItems": 2, "maxItems": 2, "items": {"type": "number"}}},
+    "clean_box": {"description": "the box on the page as issued, where the copy moved it", "$ref": "#/$defs/box"}
+   }
+  },
+  "relation": {
+   "description": "A sum that holds on the page: target = the terms, each with its sign. Target and terms are paths of this file. factor and divisor are 1, constant is null, tolerance is 0.",
+   "type": "object", "additionalProperties": false,
+   "required": ["id", "kind", "target", "terms", "sign", "factor", "divisor", "constant", "tolerance", "why"],
+   "properties": {
+    "id": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["sum"]},
+    "target": {"type": ["string", "null"]},
+    "terms": {"type": "array", "items": {"type": "string"}},
+    "sign": {"type": "array", "items": {"enum": [1, -1]}},
+    "factor": {"$ref": "#/$defs/decimal"},
+    "divisor": {"$ref": "#/$defs/decimal"},
+    "constant": {"anyOf": [{"type": "null"}, {"$ref": "#/$defs/decimal"}]},
+    "tolerance": {"$ref": "#/$defs/decimal"},
+    "why": {"type": ["string", "null"]}
+   }
+  },
+  "decimal": {"type": "string", "pattern": "^-?[0-9]+(\\.[0-9]+)?$"}
+ }
+}

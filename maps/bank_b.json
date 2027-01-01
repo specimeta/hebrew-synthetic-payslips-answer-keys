@@ -1,0 +1,366 @@
+{
+ "format": "specimeta-gov-map",
+ "names": "specimeta-labels 1.4",
+ "layout": "bank_b",
+ "kind": "account_confirmation",
+ "title": "Bank letter B: confirmation of accounts, invented bank \"Bank HaYareach\" (Moon Bank)",
+ "reference_page": "0250",
+ "boxes": "[left, top, right, bottom] in pixels of the page picture inside the PDF",
+ "page_pixels": {
+  "1": [
+   1275,
+   1650
+  ]
+ },
+ "notes": [
+  "The table of customers has 1 to 5 rows; everything below it moves with it. Boxes below the table are those of page 0250.",
+  "The customer table prints the given name and the family name in two cells under one heading.",
+  "\"דרכון\" (passport) stands in the heading; every number seen has nine digits and passes the ID check digit."
+ ],
+ "headings": [
+  {
+   "page": 1,
+   "label": "אישור ניהול חשבונות בבנק",
+   "english": "Confirmation of Accounts at the Bank",
+   "label_box": [
+    657,
+    250,
+    1123,
+    292
+   ]
+  },
+  {
+   "page": 1,
+   "label": "אנו מאשרים כי החשבונות הבאים מנוהלים בבנק הירח:",
+   "english": "We confirm that the following accounts are held at Bank HaYareach:",
+   "label_box": [
+    648,
+    333,
+    1121,
+    355
+   ]
+  },
+  {
+   "page": 1,
+   "label": "מסמך זה חתום דיגיטלית",
+   "english": "This document is digitally signed (inside the seal)",
+   "label_box": [
+    150,
+    112,
+    242,
+    199
+   ]
+  }
+ ],
+ "tables": {
+  "customers": {
+   "english": "Customers",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "account_confirmation.holder.given_name",
+    "account_confirmation.holder.family_name",
+    "account_confirmation.holder.id_number"
+   ]
+  }
+ },
+ "fields": [
+  {
+   "field": "account_confirmation.issued_on",
+   "name": "account_confirmation.issued_on",
+   "unit": "date",
+   "page": 1,
+   "label": "הדפסה בוצעה בתאריך",
+   "english": "Printed On",
+   "label_box": [
+    930,
+    158,
+    1112,
+    173
+   ],
+   "value_box": [
+    815,
+    150,
+    928,
+    175
+   ]
+  },
+  {
+   "field": "account_confirmation.issued_time",
+   "name": "account_confirmation.issued_time",
+   "unit": "text",
+   "page": 1,
+   "label": "בשעה",
+   "english": "At",
+   "label_box": [
+    766,
+    158,
+    814,
+    170
+   ],
+   "value_box": [
+    700,
+    150,
+    764,
+    175
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.given_name[n]",
+   "name": "account_confirmation.holder.given_name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם לקוח",
+   "english": "Customer Name (given name)",
+   "label_box": [
+    840,
+    377,
+    915,
+    399
+   ],
+   "table": "customers",
+   "column_x": [
+    932,
+    1122
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.family_name[n]",
+   "name": "account_confirmation.holder.family_name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם לקוח",
+   "english": "Customer Name (family name)",
+   "label_box": [
+    840,
+    377,
+    915,
+    399
+   ],
+   "table": "customers",
+   "column_x": [
+    633,
+    928
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.id_number[n]",
+   "name": "account_confirmation.holder.id_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר ת.ז \\ דרכון",
+   "english": "ID / Passport No.",
+   "label_box": [
+    410,
+    377,
+    559,
+    399
+   ],
+   "table": "customers",
+   "column_x": [
+    342,
+    628
+   ]
+  },
+  {
+   "field": "account_confirmation.opened_on",
+   "name": "account_confirmation.opened_on",
+   "unit": "date",
+   "page": 1,
+   "label": "תאריך פתיחת חשבון",
+   "english": "Account Opened On",
+   "label_box": [
+    967,
+    614,
+    1089,
+    631
+   ],
+   "value_box": [
+    940,
+    665,
+    1120,
+    715
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.branch",
+   "name": "account_confirmation.bank.branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "מס' סניף",
+   "english": "Branch No.",
+   "label_box": [
+    831,
+    623,
+    906,
+    644
+   ],
+   "value_box": [
+    810,
+    665,
+    934,
+    715
+   ]
+  },
+  {
+   "field": "account_confirmation.account",
+   "name": "account_confirmation.account",
+   "unit": "account",
+   "page": 1,
+   "label": "מס' חשבון",
+   "english": "Account No.",
+   "label_box": [
+    680,
+    623,
+    768,
+    644
+   ],
+   "value_box": [
+    652,
+    665,
+    804,
+    715
+   ]
+  },
+  {
+   "field": "account_confirmation.account_name",
+   "name": "account_confirmation.account_name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם בעל החשבון",
+   "english": "Account Holder's Name",
+   "label_box": [
+    467,
+    623,
+    609,
+    644
+   ],
+   "value_box": [
+    438,
+    665,
+    646,
+    715
+   ]
+  },
+  {
+   "field": "account_confirmation.iban",
+   "name": "account_confirmation.iban",
+   "unit": "iban",
+   "page": 1,
+   "label": "מספר זה\"ב (IBAN)",
+   "english": "IBAN",
+   "label_box": [
+    203,
+    622,
+    376,
+    645
+   ],
+   "value_box": [
+    154,
+    665,
+    432,
+    715
+   ]
+  },
+  {
+   "field": "account_confirmation.swift",
+   "name": "account_confirmation.swift",
+   "unit": "identifier",
+   "page": 1,
+   "label": "קוד SWIFT של בנק הירח:",
+   "english": "SWIFT Code of Bank HaYareach",
+   "label_box": [
+    889,
+    834,
+    1120,
+    856
+   ],
+   "value_box": [
+    755,
+    830,
+    884,
+    858
+   ]
+  },
+  {
+   "field": "account_confirmation.valid_on",
+   "name": "account_confirmation.valid_on",
+   "unit": "date",
+   "page": 1,
+   "label": "המסמך נכון לתאריך -",
+   "english": "The document is correct as of",
+   "label_box": [
+    933,
+    909,
+    1120,
+    931
+   ],
+   "value_box": [
+    798,
+    905,
+    924,
+    932
+   ]
+  },
+  {
+   "field": "account_confirmation.issuer.name",
+   "name": "account_confirmation.issuer.name",
+   "unit": "text",
+   "page": 1,
+   "label": "בכבוד רב,",
+   "english": "Sincerely,",
+   "label_box": [
+    321,
+    1013,
+    416,
+    1029
+   ],
+   "value_box": [
+    275,
+    1035,
+    425,
+    1062
+   ]
+  },
+  {
+   "field": "account_confirmation.page.number",
+   "name": "account_confirmation.page.number",
+   "unit": "count",
+   "page": 1,
+   "label": "דף",
+   "english": "Page",
+   "label_box": [
+    262,
+    1474,
+    286,
+    1491
+   ],
+   "value_box": [
+    238,
+    1466,
+    254,
+    1490
+   ]
+  },
+  {
+   "field": "account_confirmation.page.count",
+   "name": "account_confirmation.page.count",
+   "unit": "count",
+   "page": 1,
+   "label": "מתוך",
+   "english": "of",
+   "label_box": [
+    188,
+    1474,
+    234,
+    1490
+   ],
+   "value_box": [
+    166,
+    1466,
+    182,
+    1490
+   ]
+  }
+ ]
+}

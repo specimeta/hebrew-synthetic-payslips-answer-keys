@@ -1,0 +1,1021 @@
+{
+ "about": "The names used in the label files of these pages. means: what the value is. unit: what it is given in. per: document = one value in a document, however often it is printed; line = one value for each line of a list.",
+ "version": "1.4",
+ "names": {
+  "payslip.attendance.absent_hours": {
+   "means": "attendance, absent hours",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.attendance.days": {
+   "means": "attendance, days",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.attendance.hours": {
+   "means": "attendance, hours",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.attendance.hours_per_day": {
+   "means": "attendance, hours per day",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.attendance.scheduled_days": {
+   "means": "attendance, scheduled days",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.attendance.scheduled_hours": {
+   "means": "attendance, scheduled hours",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.account": {
+   "means": "bank, account",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.branch": {
+   "means": "bank, branch",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.branch_name": {
+   "means": "bank, branch name",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.code": {
+   "means": "bank, code",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.code_and_branch": {
+   "means": "bank and branch in one text, where the design does not print bank.code and bank.branch apart",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.bank.name": {
+   "means": "bank, name",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.benefit.code": {
+   "means": "benefit, code",
+   "unit": [
+    "identifier"
+   ],
+   "per": "line"
+  },
+  "payslip.benefit.description": {
+   "means": "benefit, description",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.benefit.gross_up": {
+   "means": "benefit, gross up",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.benefit.quantity": {
+   "means": "benefit, quantity",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.benefit.value": {
+   "means": "benefit, value",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.benefits.total": {
+   "means": "benefits, total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.credit_points.description": {
+   "means": "credit points, description",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.credit_points.part": {
+   "means": "credit points, part",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.credit_points.total": {
+   "means": "credit points, total",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.cumulative_tax": {
+   "means": "cumulative tax",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.deduction.code": {
+   "means": "deduction, code",
+   "unit": [
+    "identifier"
+   ],
+   "per": "line"
+  },
+  "payslip.deduction.description": {
+   "means": "deduction, description",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.deduction.from": {
+   "means": "deduction, from",
+   "unit": [
+    "month"
+   ],
+   "per": "line"
+  },
+  "payslip.deduction.other": {
+   "means": "deduction, other",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.deduction.until": {
+   "means": "deduction, until",
+   "unit": [
+    "month"
+   ],
+   "per": "line"
+  },
+  "payslip.deductions.other_total": {
+   "means": "deductions, other total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.birth_date": {
+   "means": "employee, birth date",
+   "unit": [
+    "date"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.children": {
+   "means": "employee, children",
+   "unit": [
+    "count"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.city": {
+   "means": "employee, city",
+   "unit": [
+    "address"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.department": {
+   "means": "employee, department",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.health_fund": {
+   "means": "employee, health fund",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.id_number": {
+   "means": "employee, id number",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.income_tax_status": {
+   "means": "employee, income tax status",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.marital_status": {
+   "means": "employee, marital status",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.name": {
+   "means": "employee, name",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.national_insurance_status": {
+   "means": "employee, national insurance status",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.number": {
+   "means": "employee, number",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.pay_status": {
+   "means": "employee, pay status",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.position_fraction": {
+   "means": "the share of a full position as a fraction, 1.0000; other designs print employee.position_share in percent",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.position_share": {
+   "means": "employee, position share",
+   "unit": [
+    "percent"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.postcode": {
+   "means": "employee, postcode",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.seniority": {
+   "means": "seniority; on these pages printed like a date, for example 17.04.02",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.seniority_months": {
+   "means": "employee, seniority months",
+   "unit": [
+    "count"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.spouse_income": {
+   "means": "employee, spouse income",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.start_date": {
+   "means": "employee, start date",
+   "unit": [
+    "date"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.street": {
+   "means": "employee, street",
+   "unit": [
+    "address"
+   ],
+   "per": "document"
+  },
+  "payslip.employee.workers_organization": {
+   "means": "employee, workers organization",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.city": {
+   "means": "employer, city",
+   "unit": [
+    "address"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.company_number": {
+   "means": "employer, company number",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.name": {
+   "means": "employer, name",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.national_insurance_file": {
+   "means": "employer, national insurance file",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.number": {
+   "means": "employer, number",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.postcode": {
+   "means": "employer, postcode",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.street": {
+   "means": "employer, street",
+   "unit": [
+    "address"
+   ],
+   "per": "document"
+  },
+  "payslip.employer.withholding_file": {
+   "means": "employer, withholding file",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employer_national_insurance": {
+   "means": "employer national insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.grade": {
+   "means": "employment, grade",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.ni_position": {
+   "means": "employment, ni position",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.primary": {
+   "means": "employment, primary",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.resident": {
+   "means": "employment, resident",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.salary_basis": {
+   "means": "employment, salary basis",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.employment.scale": {
+   "means": "employment, scale",
+   "unit": [
+    "identifier"
+   ],
+   "per": "document"
+  },
+  "payslip.fixed_salary.amount": {
+   "means": "fixed salary, amount",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.fixed_salary.total": {
+   "means": "fixed salary, total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.fund.code": {
+   "means": "fund, code",
+   "unit": [
+    "identifier"
+   ],
+   "per": "line"
+  },
+  "payslip.fund.name": {
+   "means": "fund, name",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.funds.employee_total": {
+   "means": "funds, employee total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.funds.employer_total": {
+   "means": "funds, employer total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.gross_pay": {
+   "means": "cash payments of the month before any deduction",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.health_insurance": {
+   "means": "health insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.income_tax": {
+   "means": "income tax",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.issued_on": {
+   "means": "issued on",
+   "unit": [
+    "date"
+   ],
+   "per": "document"
+  },
+  "payslip.leave.accrued": {
+   "means": "leave, accrued",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.accrued_year": {
+   "means": "leave, accrued year",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.annual_quota": {
+   "means": "leave, annual quota",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.balance": {
+   "means": "leave, balance",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.previous_balance": {
+   "means": "leave, previous balance",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.type": {
+   "means": "leave, type",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.used": {
+   "means": "leave, used",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.leave.used_year": {
+   "means": "leave, used year",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.marginal_tax_rate": {
+   "means": "marginal tax rate",
+   "unit": [
+    "percent"
+   ],
+   "per": "document"
+  },
+  "payslip.minimum_wage.hour": {
+   "means": "minimum wage, hour",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.minimum_wage.month": {
+   "means": "minimum wage, month",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.national_insurance": {
+   "means": "national insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.national_insurance_base": {
+   "means": "the month's income for National Insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.net_pay": {
+   "means": "gross pay less the compulsory deductions (tax, insurance, pension, study fund, union dues); what is to be paid out is payslip.net_payable",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.net_payable": {
+   "means": "the amount the payslip says is to be paid out: net pay less charges after net pay (advances, meals)",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.payment.amount": {
+   "means": "payment, amount",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.code": {
+   "means": "payment, code",
+   "unit": [
+    "identifier"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.description": {
+   "means": "payment, description",
+   "unit": [
+    "text"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.gross_up": {
+   "means": "payment, gross up",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.quantity": {
+   "means": "payment, quantity",
+   "unit": [
+    "decimal"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.rate": {
+   "means": "payment, rate",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.payment.subtotal": {
+   "means": "payment, subtotal",
+   "unit": [
+    "agorot"
+   ],
+   "per": "line"
+  },
+  "payslip.payment_method": {
+   "means": "payment method",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.period": {
+   "means": "period",
+   "unit": [
+    "month"
+   ],
+   "per": "document"
+  },
+  "payslip.period_year": {
+   "means": "the year, where the design prints the month's name and the year apart",
+   "unit": [
+    "year"
+   ],
+   "per": "document"
+  },
+  "payslip.salary_rate.base": {
+   "means": "salary rate, base",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.salary_rate.day": {
+   "means": "salary rate, day",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.salary_rate.hour": {
+   "means": "salary rate, hour",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.software_edition": {
+   "means": "software edition",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.study_fund.base": {
+   "means": "study fund, base",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.study_fund.employer": {
+   "means": "study fund, employer",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.summary.funds": {
+   "means": "summary, funds",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.summary.gross_pay": {
+   "means": "summary, gross pay",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.summary.other_deductions": {
+   "means": "summary, other deductions",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.summary.taxes": {
+   "means": "summary, taxes",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.tax_approval.description": {
+   "means": "tax approval, description",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.tax_approval.from": {
+   "means": "tax approval, from",
+   "unit": [
+    "text"
+   ],
+   "per": "document"
+  },
+  "payslip.tax_units.total": {
+   "means": "tax units, total",
+   "unit": [
+    "count"
+   ],
+   "per": "document"
+  },
+  "payslip.taxable_income": {
+   "means": "the month's income for tax: cash pay and the value of benefits",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.taxes.total": {
+   "means": "taxes, total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.attendance_to": {
+   "means": "wage law notice, attendance to",
+   "unit": [
+    "date"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.days": {
+   "means": "wage law notice, days",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.deductions_total": {
+   "means": "wage law notice, deductions total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.hours": {
+   "means": "wage law notice, hours",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.pension_salary": {
+   "means": "wage law notice, pension salary",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.scheduled_days": {
+   "means": "wage law notice, scheduled days",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.scheduled_hours": {
+   "means": "wage law notice, scheduled hours",
+   "unit": [
+    "decimal"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.seniority_months": {
+   "means": "wage law notice, seniority months",
+   "unit": [
+    "count"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.seniority_years": {
+   "means": "wage law notice, seniority years",
+   "unit": [
+    "count"
+   ],
+   "per": "document"
+  },
+  "payslip.wage_law_notice.study_fund_salary": {
+   "means": "wage law notice, study fund salary",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.withheld_total": {
+   "means": "all that is deducted from gross pay to give net pay",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.benefits.gross_up_national_insurance": {
+   "means": "year to date, benefits, gross up national insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.benefits.gross_up_tax": {
+   "means": "year to date, benefits, gross up tax",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.benefits.total": {
+   "means": "year to date, benefits, total",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.credit_points.value": {
+   "means": "year to date, credit points, value",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.earlier_years.gross_pay": {
+   "means": "year to date, earlier years, gross pay",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.earlier_years.income_tax": {
+   "means": "year to date, earlier years, income tax",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.employer_national_insurance": {
+   "means": "year to date, employer national insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.gross_pay": {
+   "means": "year to date, gross pay",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.health_insurance": {
+   "means": "year to date, health insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.income_tax": {
+   "means": "year to date, income tax",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.national_insurance": {
+   "means": "year to date, national insurance",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.national_insurance_base": {
+   "means": "year to date, national insurance base",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.pension.employer": {
+   "means": "year to date, pension, employer",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.regular_gross": {
+   "means": "year to date, regular gross",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.study_fund.base": {
+   "means": "year to date, study fund, base",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.study_fund.employee": {
+   "means": "year to date, study fund, employee",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.study_fund.employer": {
+   "means": "year to date, study fund, employer",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.taxable_income": {
+   "means": "year to date, taxable income",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.uninsured_income": {
+   "means": "year to date, uninsured income",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  },
+  "payslip.year_to_date.union_dues": {
+   "means": "year to date, union dues",
+   "unit": [
+    "agorot"
+   ],
+   "per": "document"
+  }
+ }
+}

@@ -1,0 +1,399 @@
+{
+ "format": "specimeta-gov-map",
+ "names": "specimeta-labels 1.4",
+ "layout": "bank_e",
+ "kind": "account_confirmation",
+ "title": "Bank letter E: confirmation of an account and its owners, invented bank \"Bank HaShemesh\" (Sun Bank)",
+ "reference_page": "0270",
+ "boxes": "[left, top, right, bottom] in pixels of the page picture inside the PDF",
+ "page_pixels": {
+  "1": [
+   1239,
+   1754
+  ]
+ },
+ "notes": [
+  "The table of account holders has 1 to 5 rows, that of the powers of attorney 0 to 3; everything below moves. Boxes below the first table are those of page 0270.",
+  "The sheet number at the foot ends with a hyphen as printed."
+ ],
+ "headings": [
+  {
+   "page": 1,
+   "label": "אישור ניהול חשבון - אישור בעלות",
+   "english": "Account Confirmation - Confirmation of Ownership",
+   "label_box": [
+    454,
+    139,
+    789,
+    161
+   ]
+  },
+  {
+   "page": 1,
+   "label": "לכבוד:",
+   "english": "To:",
+   "label_box": [
+    1115,
+    336,
+    1165,
+    351
+   ]
+  },
+  {
+   "page": 1,
+   "label": "בהתאם לבקשתך/בקשתכם הרינו מאשרים בזה כי הנך/הנכם מנהל/מנהלים אצלנו חשבון עובר ושב מספר ... בסניף ... מתאריך ...",
+   "english": "At your request, we hereby confirm that you hold a checking account with us, number ... at branch ... since ...",
+   "label_box": null
+  },
+  {
+   "page": 1,
+   "label": "***הופק בערוצים ישירים***",
+   "english": "***Issued through Direct Channels***",
+   "label_box": [
+    150,
+    734,
+    376,
+    753
+   ]
+  },
+  {
+   "page": 1,
+   "label": "בחשבון זה קיימים מיופי כח אשר פרטיהם כלהלן:",
+   "english": "The following hold power of attorney in this account:",
+   "label_box": null
+  }
+ ],
+ "tables": {
+  "account_holders": {
+   "english": "Account holders",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "account_confirmation.holder.id_number",
+    "account_confirmation.holder.name"
+   ]
+  },
+  "proxies": {
+   "english": "Holders of a power of attorney (only on some pages)",
+   "hebrew": "",
+   "page": 1,
+   "columns": [
+    "account_confirmation.proxy.id_number",
+    "account_confirmation.proxy.name"
+   ]
+  }
+ },
+ "fields": [
+  {
+   "field": "account_confirmation.issued_on",
+   "name": "account_confirmation.issued_on",
+   "unit": "date",
+   "page": 1,
+   "label": "תאריך:",
+   "english": "Date",
+   "label_box": [
+    187,
+    77,
+    241,
+    92
+   ],
+   "value_box": [
+    52,
+    70,
+    168,
+    95
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.code",
+   "name": "account_confirmation.bank.code",
+   "unit": "identifier",
+   "page": 1,
+   "label": "בנק:",
+   "english": "Bank",
+   "label_box": [
+    1159,
+    218,
+    1195,
+    233
+   ],
+   "value_box": [
+    1110,
+    208,
+    1145,
+    235
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.branch",
+   "name": "account_confirmation.bank.branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "סניף:",
+   "english": "Branch",
+   "label_box": [
+    997,
+    217,
+    1040,
+    233
+   ],
+   "value_box": [
+    935,
+    208,
+    985,
+    235
+   ]
+  },
+  {
+   "field": "account_confirmation.account",
+   "name": "account_confirmation.account",
+   "unit": "account",
+   "page": 1,
+   "label": "חשבון:",
+   "english": "Account",
+   "label_box": [
+    823,
+    218,
+    878,
+    233
+   ],
+   "value_box": [
+    725,
+    208,
+    810,
+    235
+   ]
+  },
+  {
+   "field": "account_confirmation.account_name",
+   "name": "account_confirmation.account_name",
+   "unit": "text",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: the name stands to the left of the account)",
+   "label_box": null,
+   "value_box": [
+    480,
+    208,
+    680,
+    235
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.id_number[n]",
+   "name": "account_confirmation.holder.id_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר מזהה",
+   "english": "ID No.",
+   "label_box": [
+    987,
+    383,
+    1085,
+    394
+   ],
+   "table": "account_holders",
+   "column_x": [
+    910,
+    1162
+   ]
+  },
+  {
+   "field": "account_confirmation.holder.name[n]",
+   "name": "account_confirmation.holder.name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם",
+   "english": "Name",
+   "label_box": [
+    487,
+    383,
+    513,
+    394
+   ],
+   "table": "account_holders",
+   "column_x": [
+    92,
+    907
+   ]
+  },
+  {
+   "field": "account_confirmation.account#2",
+   "name": "account_confirmation.account",
+   "unit": "account",
+   "page": 1,
+   "label": "מספר",
+   "english": "Number",
+   "label_box": [
+    340,
+    543,
+    1165,
+    561
+   ],
+   "value_box": [
+    262,
+    538,
+    338,
+    564
+   ]
+  },
+  {
+   "field": "account_confirmation.bank.branch#2",
+   "name": "account_confirmation.bank.branch",
+   "unit": "identifier",
+   "page": 1,
+   "label": "בסניף",
+   "english": "at Branch",
+   "label_box": [
+    213,
+    547,
+    258,
+    561
+   ],
+   "value_box": [
+    165,
+    538,
+    210,
+    564
+   ]
+  },
+  {
+   "field": "account_confirmation.opened_on",
+   "name": "account_confirmation.opened_on",
+   "unit": "date",
+   "page": 1,
+   "label": "מתאריך",
+   "english": "From Date",
+   "label_box": [
+    1102,
+    576,
+    1164,
+    590
+   ],
+   "value_box": [
+    984,
+    568,
+    1100,
+    594
+   ]
+  },
+  {
+   "field": "account_confirmation.issuer.name",
+   "name": "account_confirmation.issuer.name",
+   "unit": "text",
+   "page": 1,
+   "label": "בכבוד רב,",
+   "english": "Sincerely,",
+   "label_box": [
+    224,
+    667,
+    303,
+    680
+   ],
+   "value_box": [
+    210,
+    700,
+    312,
+    725
+   ]
+  },
+  {
+   "field": "account_confirmation.proxy.id_number[n]",
+   "name": "account_confirmation.proxy.id_number",
+   "unit": "id",
+   "page": 1,
+   "label": "מספר מזהה",
+   "english": "ID No.",
+   "label_box": null,
+   "table": "proxies",
+   "column_x": [
+    910,
+    1162
+   ]
+  },
+  {
+   "field": "account_confirmation.proxy.name[n]",
+   "name": "account_confirmation.proxy.name",
+   "unit": "text",
+   "page": 1,
+   "label": "שם",
+   "english": "Name",
+   "label_box": null,
+   "table": "proxies",
+   "column_x": [
+    92,
+    907
+   ]
+  },
+  {
+   "field": "account_confirmation.document_number",
+   "name": "account_confirmation.document_number",
+   "unit": "identifier",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: number at the foot, right)",
+   "label_box": null,
+   "value_box": [
+    960,
+    1660,
+    1185,
+    1686
+   ]
+  },
+  {
+   "field": "account_confirmation.page.number",
+   "name": "account_confirmation.page.number",
+   "unit": "count",
+   "page": 1,
+   "label": "עמוד",
+   "english": "Page",
+   "label_box": [
+    709,
+    1670,
+    743,
+    1680
+   ],
+   "value_box": [
+    665,
+    1662,
+    682,
+    1685
+   ]
+  },
+  {
+   "field": "account_confirmation.page.count",
+   "name": "account_confirmation.page.count",
+   "unit": "count",
+   "page": 1,
+   "label": "מתוך",
+   "english": "of",
+   "label_box": [
+    604,
+    1670,
+    640,
+    1683
+   ],
+   "value_box": [
+    582,
+    1662,
+    598,
+    1685
+   ]
+  },
+  {
+   "field": "account_confirmation.issuer.name_ltd",
+   "name": "account_confirmation.issuer.name_ltd",
+   "unit": "text",
+   "page": 1,
+   "label": "(אין תווית)",
+   "english": "(no label: the bank's name at the foot, left)",
+   "label_box": null,
+   "value_box": [
+    80,
+    1655,
+    268,
+    1685
+   ]
+  }
+ ]
+}

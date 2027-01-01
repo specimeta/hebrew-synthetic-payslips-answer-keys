@@ -1,0 +1,18 @@
+Fingerprints (SHA-256) of 48 further pages and of their answer files. Neither the list of the pages nor the answers
+are published yet. Once they are, anyone can see that they were not changed after this file came out.
+
+6a3db874cc813b42e354bd907384de4d0fa9582867a83f59f9f3aa73f2bf3a73  the list of the 48 pages: the SHA-256 of each PDF, sorted, one on a line
+
+d9725258b98e3aca62ffa8ddbd08496257a42214450037a9a2088471054d0133  bank_a.json
+395a79c7ea236edc137dd3634e2dcc1e97576111d4f0e16c90a2a1ee88ad2971  bank_b.json
+94510f2fca9749cf913d7c6afdb09c09a0325d5512a9f7d6a3c9ef134466ad26  bank_e.json
+68e9bde6ec7dc036c803a2debc5d76231137c55c2fd5d4afd23be3e41f5a2e76  payslip_a.json
+f03f68f2a264840fc5fac5aa052ff32ea4445054182a93aece6bb6ad8fe56efa  payslip_b.json
+34a41515886d26c940a0aacf138a2b2ab2ee593bb4a981967b908860d795283e  payslip_d.json
+699eebefe8382162df55873e5f0aa0c2dba091ccafca95e538d7f27d4c823080  payslip_e.json
+accdb18f7eb3abbd0ad7b9449463fdad3cff199f885a4154ac25ab5a66843a13  payslip_g.json
+84b33f193fdbcdd16a92dd593214440cf5dc873601b8e225142217cae76f0716  sums.json
+
+9c592eb3e21e0dc05aaef5598f4b9bddfb54c9a4e4e3cfeb507000f7ace8e570  the nine lines above
+
+In both lists the lines are joined by a line feed, with none after the last.

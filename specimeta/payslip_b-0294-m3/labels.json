@@ -1,0 +1,730 @@
+{
+ "format": "specimeta-labels",
+ "version": "1.4",
+ "file": "document.pdf",
+ "document": "il_gov_2024_payslip_b-0294-m3",
+ "kind": "payslip",
+ "design": "il_gov_2024_payslip_b",
+ "direction": "rtl",
+ "synthetic": true,
+ "pages": [
+  {
+   "page": 1,
+   "width": 1239,
+   "height": 1752,
+   "dpi": 72
+  }
+ ],
+ "fields": [
+  {"id": "f0", "role": "question", "page": 1, "words": null, "text": "תיק ניכויים", "english": "Withholding File (first line, eleven digits)", "meaning": "Withholding File (first line, eleven digits)", "box": [97, 207, 165, 219]},
+  {"id": "f1", "role": "question", "page": 1, "words": null, "text": "שם החברה", "english": "Company Name", "meaning": "Company Name", "box": [1139, 214, 1212, 223]},
+  {"id": "f2", "role": "answer", "page": 1, "words": null, "text": "25873483300", "english": null, "meaning": "Withholding File (first line, eleven digits)", "box": [67, 228, 185, 242], "name": "payslip.employer.withholding_file", "path": "payslip.employer.withholding_file", "as_printed": "25873483300", "value": "25873483300", "unit": "identifier"},
+  {"id": "f3", "role": "answer", "page": 1, "words": null, "text": "אברמוביץ, צור וכהן", "english": null, "meaning": "Company Name", "box": [1078, 232, 1228, 248], "name": "payslip.employer.name", "path": "payslip.employer.name", "as_printed": "אברמוביץ, צור וכהן", "value": "אברמוביץ, צור וכהן", "unit": "text"},
+  {"id": "f4", "role": "question", "page": 1, "words": null, "text": "כתובת:", "english": "Address", "meaning": "Address", "box": [788, 238, 844, 249]},
+  {"id": "f5", "role": "answer", "page": 1, "words": null, "text": "גן שורק", "english": null, "meaning": "Address (town)", "box": [569, 236, 628, 252], "name": "payslip.employee.city", "path": "payslip.employee.city", "as_printed": "גן שורק", "value": "גן שורק", "unit": "address"},
+  {"id": "f6", "role": "answer", "page": 1, "words": null, "text": "9032241", "english": null, "meaning": "Address (postal code)", "box": [476, 233, 552, 248], "name": "payslip.employee.postcode", "path": "payslip.employee.postcode", "as_printed": "9032241", "value": "9032241", "unit": "identifier"},
+  {"id": "f7", "role": "answer", "page": 1, "words": null, "text": "ברוריה 85", "english": null, "meaning": "employer, street", "box": [1149, 252, 1232, 268], "name": "payslip.employer.street", "path": "payslip.employer.street", "as_printed": "ברוריה 85", "value": "ברוריה 85", "unit": "address"},
+  {"id": "f8", "role": "answer", "page": 1, "words": null, "text": "8858443", "english": null, "meaning": "employer, postcode", "box": [955, 252, 1034, 268], "name": "payslip.employer.postcode", "path": "payslip.employer.postcode", "as_printed": "8858443", "value": "8858443", "unit": "identifier"},
+  {"id": "f9", "role": "question", "page": 1, "words": null, "text": "מספר תאגיד -", "english": "Corporation No.", "meaning": "Corporation No.", "box": [133, 263, 203, 271]},
+  {"id": "f10", "role": "answer", "page": 1, "words": null, "text": "586708865", "english": null, "meaning": "Corporation No.", "box": [71, 263, 128, 271], "name": "payslip.employer.company_number", "path": "payslip.employer.company_number", "as_printed": "586708865", "value": "586708865", "unit": "identifier"},
+  {"id": "f11", "role": "question", "page": 1, "words": null, "text": "מס' עובד", "english": "Employee No.", "meaning": "Employee No.", "box": [1149, 280, 1207, 293]},
+  {"id": "f12", "role": "question", "page": 1, "words": null, "text": "מחלקה", "english": "Department", "meaning": "Department", "box": [1046, 284, 1091, 296]},
+  {"id": "f13", "role": "question", "page": 1, "words": null, "text": "שם עובד", "english": "Employee Name (family name)", "meaning": "Employee Name (family name)", "box": [829, 284, 885, 293]},
+  {"id": "f14", "role": "question", "page": 1, "words": null, "text": "תעודת זהות", "english": "ID Card", "meaning": "ID Card", "box": [589, 284, 667, 293]},
+  {"id": "f15", "role": "question", "page": 1, "words": null, "text": "תת מחלקה", "english": "Sub-department", "meaning": "Sub-department", "box": [462, 283, 534, 296]},
+  {"id": "f16", "role": "question", "page": 1, "words": null, "text": "דרוג", "english": "Pay Scale", "meaning": "Pay Scale", "box": [387, 284, 415, 293]},
+  {"id": "f17", "role": "question", "page": 1, "words": null, "text": "דרגה", "english": "Grade", "meaning": "Grade", "box": [283, 284, 316, 293]},
+  {"id": "f18", "role": "question", "page": 1, "words": null, "text": "תחילת עבודה", "english": "Employment Start Date", "meaning": "Employment Start Date", "box": [64, 280, 151, 293]},
+  {"id": "f19", "role": "answer", "page": 1, "words": null, "text": "1532", "english": null, "meaning": "Employee No.", "box": [1188, 308, 1226, 321], "name": "payslip.employee.number", "path": "payslip.employee.number", "as_printed": "1532", "value": "1532", "unit": "identifier"},
+  {"id": "f20", "role": "answer", "page": 1, "words": null, "text": "6529", "english": null, "meaning": "Department", "box": [1049, 310, 1089, 323], "name": "payslip.employee.department", "path": "payslip.employee.department", "as_printed": "6529", "value": "6529", "unit": "text"},
+  {"id": "f21", "role": "answer", "page": 1, "words": null, "text": "100115963", "english": null, "meaning": "ID Card", "box": [595, 308, 690, 323], "name": "payslip.employee.id_number", "path": "payslip.employee.id_number", "as_printed": "100115963", "value": "100115963", "unit": "identifier"},
+  {"id": "f22", "role": "answer", "page": 1, "words": null, "text": "10/12/16", "english": null, "meaning": "Employment Start Date", "box": [85, 307, 162, 325], "name": "payslip.employee.start_date", "path": "payslip.employee.start_date", "as_printed": "10/12/16", "value": "2016-12-10", "unit": "date"},
+  {"id": "f23", "role": "answer", "page": 1, "words": null, "text": "2", "english": null, "meaning": "Seniority, months (the letter for months); here only the months beside the years", "box": [217, 316, 223, 326], "name": "payslip.employee.seniority_months", "path": "payslip.employee.seniority_months", "as_printed": "2", "value": 2, "unit": "count"},
+  {"id": "f24", "role": "question", "page": 1, "words": null, "text": "תעריף", "english": "Rate", "meaning": "Rate", "box": [1164, 336, 1205, 348]},
+  {"id": "f25", "role": "question", "page": 1, "words": null, "text": "תעריף יום", "english": "Rate per Day", "meaning": "Rate per Day", "box": [1038, 336, 1101, 348]},
+  {"id": "f26", "role": "question", "page": 1, "words": null, "text": "תעריף שעה", "english": "Rate per Hour", "meaning": "Rate per Hour", "box": [905, 336, 980, 348]},
+  {"id": "f27", "role": "question", "page": 1, "words": null, "text": "שעות עבודה", "english": "Work Hours", "meaning": "Work Hours", "box": [693, 336, 773, 346]},
+  {"id": "f28", "role": "question", "page": 1, "words": null, "text": "בנק", "english": "Bank", "meaning": "Bank", "box": [639, 336, 661, 348]},
+  {"id": "f29", "role": "question", "page": 1, "words": null, "text": "סניף", "english": "Branch", "meaning": "Branch", "box": [559, 336, 586, 348]},
+  {"id": "f30", "role": "question", "page": 1, "words": null, "text": "חשבון", "english": "Account", "meaning": "Account", "box": [420, 336, 457, 348]},
+  {"id": "f31", "role": "question", "page": 1, "words": null, "text": "פיצויים חודשי", "english": "Severance Pay, Monthly", "meaning": "Severance Pay, Monthly", "box": [229, 338, 315, 347]},
+  {"id": "f32", "role": "answer", "page": 1, "words": null, "text": "1717", "english": null, "meaning": "Rate", "box": [1162, 356, 1200, 368], "name": "payslip.salary_rate.base", "path": "payslip.salary_rate.base", "as_printed": "1717", "value": 171700, "unit": "agorot", "money_print": "whole_units"},
+  {"id": "f33", "role": "answer", "page": 1, "words": null, "text": "4850", "english": null, "meaning": "Rate per Day", "box": [1044, 356, 1085, 369], "name": "payslip.salary_rate.day", "path": "payslip.salary_rate.day", "as_printed": "4850", "value": 485000, "unit": "agorot", "money_print": "whole_units"},
+  {"id": "f34", "role": "answer", "page": 1, "words": null, "text": "187", "english": null, "meaning": "Rate per Hour", "box": [928, 356, 956, 369], "name": "payslip.salary_rate.hour", "path": "payslip.salary_rate.hour", "as_printed": "187", "value": 18700, "unit": "agorot", "money_print": "whole_units"},
+  {"id": "f35", "role": "answer", "page": 1, "words": null, "text": "260", "english": null, "meaning": "Work Hours", "box": [719, 354, 745, 366], "name": "payslip.attendance.hours", "path": "payslip.attendance.hours", "as_printed": "260", "value": "260", "unit": "decimal"},
+  {"id": "f36", "role": "answer", "page": 1, "words": null, "text": "618", "english": null, "meaning": "Branch", "box": [548, 356, 577, 369], "name": "payslip.bank.branch", "path": "payslip.bank.branch", "as_printed": "618", "value": "618", "unit": "identifier"},
+  {"id": "f37", "role": "answer", "page": 1, "words": null, "text": "משולם לעובד", "english": null, "meaning": "Account (\"משולם לעובד\" = paid to the employee, printed in place of a number)", "box": [404, 366, 469, 376], "name": "payslip.payment_method", "path": "payslip.payment_method", "as_printed": "משולם לעובד", "value": "משולם לעובד", "unit": "text"},
+  {"id": "f38", "role": "question", "page": 1, "words": null, "text": "פיצויים פטור", "english": "Severance Pay, Exempt", "meaning": "Severance Pay, Exempt", "box": [238, 360, 318, 369]},
+  {"id": "f39", "role": "question", "page": 1, "words": null, "text": "פיצויים ותיקה", "english": "Severance Pay, Seniority", "meaning": "Severance Pay, Seniority", "box": [233, 378, 318, 391]},
+  {"id": "f40", "role": "question", "page": 1, "words": null, "text": "תאור התשלום", "english": "Payment Description", "meaning": "Payment Description", "box": [1086, 387, 1177, 399], "table": "payments", "row": 0, "col": 0, "table_header": true},
+  {"id": "f41", "role": "question", "page": 1, "words": null, "text": "כמות", "english": "Quantity", "meaning": "Quantity", "box": [937, 390, 969, 399], "table": "payments", "row": 0, "col": 1, "table_header": true},
+  {"id": "f42", "role": "question", "page": 1, "words": null, "text": "תעריף", "english": "Rate", "meaning": "Rate", "box": [787, 390, 826, 402], "table": "payments", "row": 0, "col": 2, "table_header": true},
+  {"id": "f43", "role": "question", "page": 1, "words": null, "text": "אחוז", "english": "Percent", "meaning": "Percent", "box": [676, 390, 704, 399], "table": "payments", "row": 0, "col": 3, "table_header": true},
+  {"id": "f44", "role": "question", "page": 1, "words": null, "text": "נטו לגילום", "english": "Net to Be Grossed Up", "meaning": "Net to Be Grossed Up", "box": [531, 387, 594, 399], "table": "payments", "row": 0, "col": 4, "table_header": true},
+  {"id": "f45", "role": "question", "page": 1, "words": null, "text": "סכום התשלום", "english": "Payment Amount", "meaning": "Payment Amount", "box": [365, 387, 454, 399], "table": "payments", "row": 0, "col": 5, "table_header": true},
+  {"id": "f46", "role": "question", "page": 1, "words": null, "text": "שכר לפיצויים", "english": "Salary for Severance Pay", "meaning": "Salary for Severance Pay", "box": [234, 401, 317, 413]},
+  {"id": "f47", "role": "answer", "page": 1, "words": null, "text": "מקדמות שכר", "english": null, "meaning": "Payment Description", "box": [1109, 415, 1222, 431], "name": "payslip.payment.description", "path": "payslip.payment.description[1]", "as_printed": "מקדמות שכר", "value": "מקדמות שכר", "unit": "text", "table": "payments", "row": 1, "col": 0},
+  {"id": "f48", "role": "answer", "page": 1, "words": null, "text": "השתלמות", "english": null, "meaning": "Payment Description", "box": [1136, 442, 1223, 458], "name": "payslip.payment.description", "path": "payslip.payment.description[2]", "as_printed": "השתלמות", "value": "השתלמות", "unit": "text", "table": "payments", "row": 2, "col": 0},
+  {"id": "f49", "role": "answer", "page": 1, "words": null, "text": "3,209.39", "english": null, "meaning": "Rate", "box": [792, 444, 869, 459], "name": "payslip.payment.rate", "path": "payslip.payment.rate[2]", "as_printed": "3,209.39", "value": 320939, "unit": "agorot", "money_print": "with_point", "table": "payments", "row": 2, "col": 2},
+  {"id": "f50", "role": "answer", "page": 1, "words": null, "text": "ביגוד", "english": null, "meaning": "Payment Description", "box": [1176, 474, 1224, 488], "name": "payslip.payment.description", "path": "payslip.payment.description[3]", "as_printed": "ביגוד", "value": "ביגוד", "unit": "text", "table": "payments", "row": 3, "col": 0},
+  {"id": "f51", "role": "answer", "page": 1, "words": null, "text": "2,097.32", "english": null, "meaning": "Study Fund, Employer, Monthly", "box": [96, 473, 168, 487], "name": "payslip.study_fund.employer", "path": "payslip.study_fund.employer", "as_printed": "2,097.32", "value": 209732, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f52", "role": "answer", "page": 1, "words": null, "text": "שכר חודשי", "english": null, "meaning": "Payment Description", "box": [1126, 503, 1223, 517], "name": "payslip.payment.description", "path": "payslip.payment.description[4]", "as_printed": "שכר חודשי", "value": "שכר חודשי", "unit": "text", "table": "payments", "row": 4, "col": 0},
+  {"id": "f53", "role": "answer", "page": 1, "words": null, "text": "2,455.01", "english": null, "meaning": "Payment Amount", "box": [390, 503, 463, 518], "name": "payslip.payment.amount", "path": "payslip.payment.amount[4]", "as_printed": "2,455.01", "value": 245501, "unit": "agorot", "money_print": "with_point", "table": "payments", "row": 4, "col": 5},
+  {"id": "f54", "role": "question", "page": 1, "words": null, "text": "נ. זיכוי", "english": "Credit Points", "meaning": "Credit Points", "box": [176, 515, 206, 522]},
+  {"id": "f55", "role": "question", "page": 1, "words": null, "text": "אחוז משרה", "english": "Position Percentage", "meaning": "Position Percentage", "box": [67, 515, 122, 522]},
+  {"id": "f56", "role": "answer", "page": 1, "words": null, "text": "תשלום שיחות טלפון", "english": null, "meaning": "Payment Description", "box": [1040, 531, 1223, 549], "name": "payslip.payment.description", "path": "payslip.payment.description[5]", "as_printed": "תשלום שיחות טלפון", "value": "תשלום שיחות טלפון", "unit": "text", "table": "payments", "row": 5, "col": 0},
+  {"id": "f57", "role": "answer", "page": 1, "words": null, "text": "ר+6", "english": null, "meaning": "Marital Status (letter and number of children)", "box": [296, 537, 328, 552], "name": "payslip.employee.marital_status", "path": "payslip.employee.marital_status", "as_printed": "ר+6", "value": "ר+6", "unit": "text"},
+  {"id": "f58", "role": "answer", "page": 1, "words": null, "text": "3.25", "english": null, "meaning": "Credit Points", "box": [194, 536, 233, 552], "name": "payslip.credit_points.total", "path": "payslip.credit_points.total", "as_printed": "3.25", "value": "3.25", "unit": "decimal"},
+  {"id": "f59", "role": "question", "page": 1, "words": null, "text": "מס שולי", "english": "Marginal Tax Rate", "meaning": "Marginal Tax Rate", "box": [273, 563, 311, 573]},
+  {"id": "f60", "role": "question", "page": 1, "words": null, "text": "% מס קבוע", "english": "Fixed Tax %", "meaning": "Fixed Tax %", "box": [182, 563, 238, 575]},
+  {"id": "f61", "role": "question", "page": 1, "words": null, "text": "זיכוי אישי", "english": "Personal Tax Credit", "meaning": "Personal Tax Credit", "box": [88, 566, 133, 573]},
+  {"id": "f62", "role": "answer", "page": 1, "words": null, "text": "20.00", "english": null, "meaning": "Marginal Tax Rate", "box": [275, 587, 323, 601], "name": "payslip.marginal_tax_rate", "path": "payslip.marginal_tax_rate", "as_printed": "20.00", "value": "20", "unit": "percent"},
+  {"id": "f63", "role": "answer", "page": 1, "words": null, "text": "500.08", "english": null, "meaning": "Quantity", "box": [935, 592, 994, 606], "name": "payslip.payment.quantity", "path": "payslip.payment.quantity[7]", "as_printed": "500.08", "value": "500.08", "unit": "decimal", "table": "payments", "row": 7, "col": 1},
+  {"id": "f64", "role": "answer", "page": 1, "words": null, "text": "7,001.60", "english": null, "meaning": "Rate", "box": [793, 592, 870, 606], "name": "payslip.payment.rate", "path": "payslip.payment.rate[7]", "as_printed": "7,001.60", "value": 700160, "unit": "agorot", "money_print": "with_point", "table": "payments", "row": 7, "col": 2},
+  {"id": "f65", "role": "question", "page": 1, "words": null, "text": "זיכוי גמל", "english": "Provident Fund Tax Credit", "meaning": "Provident Fund Tax Credit", "box": [160, 615, 201, 624]},
+  {"id": "f66", "role": "question", "page": 1, "words": null, "text": "זיכוי נוסף", "english": "Additional Tax Credit", "meaning": "Additional Tax Credit", "box": [255, 617, 300, 626]},
+  {"id": "f67", "role": "question", "page": 1, "words": null, "text": "זיכוי משמרות", "english": "Shift Work Tax Credit", "meaning": "Shift Work Tax Credit", "box": [69, 617, 125, 624]},
+  {"id": "f68", "role": "question", "page": 1, "words": null, "text": "פטור חודשי", "english": "Monthly Exemption", "meaning": "Monthly Exemption", "box": [250, 710, 306, 717]},
+  {"id": "f69", "role": "question", "page": 1, "words": null, "text": "פטור ס' 47", "english": "Exemption under Section 47", "meaning": "Exemption under Section 47", "box": [154, 708, 208, 717]},
+  {"id": "f70", "role": "question", "page": 1, "words": null, "text": "תאום מס", "english": "Tax Coordination", "meaning": "Tax Coordination", "box": [299, 763, 323, 770]},
+  {"id": "f71", "role": "question", "page": 1, "words": null, "text": "שכר לתאום", "english": "Salary for Coordination", "meaning": "Salary for Coordination", "box": [192, 764, 248, 773]},
+  {"id": "f72", "role": "question", "page": 1, "words": null, "text": "מ.ה. לתאום", "english": "Income Tax for Coordination", "meaning": "Income Tax for Coordination", "box": [73, 764, 129, 773]},
+  {"id": "f73", "role": "answer", "page": 1, "words": null, "text": "402.15", "english": null, "meaning": "Subject to Income Tax", "box": [121, 867, 180, 881], "name": "payslip.taxable_income", "path": "payslip.taxable_income", "as_printed": "402.15", "value": 40215, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f74", "role": "question", "page": 1, "words": null, "text": "חייב מ.ה.", "english": "Subject to Income Tax", "meaning": "Subject to Income Tax", "box": [209, 877, 261, 885]},
+  {"id": "f75", "role": "answer", "page": 1, "words": null, "text": "5,199.24", "english": null, "meaning": "Subject to National Insurance", "box": [104, 942, 181, 957], "name": "payslip.national_insurance_base", "path": "payslip.national_insurance_base", "as_printed": "5,199.24", "value": 519924, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f76", "role": "question", "page": 1, "words": null, "text": "חייב ב.ל.", "english": "Subject to National Insurance", "meaning": "Subject to National Insurance", "box": [209, 950, 258, 961]},
+  {"id": "f77", "role": "question", "page": 1, "words": null, "text": "אינפורמטיבי - שכר מינימום לחודש", "english": "For Information - Minimum Wage per Month", "meaning": "For Information - Minimum Wage per Month", "box": [1043, 999, 1209, 1008]},
+  {"id": "f78", "role": "answer", "page": 1, "words": null, "text": "5571.75", "english": null, "meaning": "For Information - Minimum Wage per Month", "box": [934, 1002, 982, 1012], "name": "payslip.minimum_wage.month", "path": "payslip.minimum_wage.month", "as_printed": "5571.75", "value": 557175, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f79", "role": "question", "page": 1, "words": null, "text": "ימי תקן", "english": "Standard Days", "meaning": "Standard Days", "box": [853, 1003, 899, 1016]},
+  {"id": "f80", "role": "answer", "page": 1, "words": null, "text": "21.67", "english": null, "meaning": "Standard Days", "box": [769, 1004, 808, 1015], "name": "payslip.attendance.scheduled_days", "path": "payslip.attendance.scheduled_days", "as_printed": "21.67", "value": "21.67", "unit": "decimal"},
+  {"id": "f81", "role": "question", "page": 1, "words": null, "text": "אינפורמטיבי - שכר מינימום לשעה", "english": "For Information - Minimum Wage per Hour", "meaning": "For Information - Minimum Wage per Hour", "box": [1049, 1021, 1211, 1030]},
+  {"id": "f82", "role": "question", "page": 1, "words": null, "text": "סה\"כ תשלומים", "english": "Total Payments", "meaning": "Total Payments", "box": [208, 1023, 292, 1034]},
+  {"id": "f83", "role": "answer", "page": 1, "words": null, "text": "8,980.99", "english": null, "meaning": "Total Payments", "box": [104, 1019, 181, 1033], "name": "payslip.gross_pay", "path": "payslip.gross_pay", "as_printed": "8,980.99", "value": 898099, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f84", "role": "answer", "page": 1, "words": null, "text": "30.61", "english": null, "meaning": "For Information - Minimum Wage per Hour", "box": [951, 1024, 982, 1035], "name": "payslip.minimum_wage.hour", "path": "payslip.minimum_wage.hour", "as_printed": "30.61", "value": 3061, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f85", "role": "question", "page": 1, "words": null, "text": "שעות תקן", "english": "Standard Hours", "meaning": "Standard Hours", "box": [836, 1026, 899, 1038]},
+  {"id": "f86", "role": "answer", "page": 1, "words": null, "text": "182.00", "english": null, "meaning": "Standard Hours", "box": [760, 1025, 808, 1037], "name": "payslip.attendance.scheduled_hours", "path": "payslip.attendance.scheduled_hours", "as_printed": "182.00", "value": "182", "unit": "decimal"},
+  {"id": "f87", "role": "question", "page": 1, "words": null, "text": "ניכויי חובה", "english": "Compulsory Deductions", "meaning": "Compulsory Deductions", "box": [1104, 1051, 1171, 1060], "table": "compulsory_deductions", "row": 0, "col": 0, "table_header": true},
+  {"id": "f88", "role": "question", "page": 1, "words": null, "text": "הסכום", "english": "Amount", "meaning": "Amount", "box": [938, 1051, 978, 1060], "table": "compulsory_deductions", "row": 0, "col": 1, "table_header": true},
+  {"id": "f89", "role": "question", "page": 1, "words": null, "text": "ניכויי רשות", "english": "Voluntary Deductions", "meaning": "Voluntary Deductions", "box": [727, 1051, 796, 1060], "table": "voluntary_deductions", "row": 0, "col": 0, "table_header": true},
+  {"id": "f90", "role": "question", "page": 1, "words": null, "text": "יתרה", "english": "Balance", "meaning": "Balance", "box": [562, 1051, 593, 1060], "table": "voluntary_deductions", "row": 0, "col": 1, "table_header": true},
+  {"id": "f91", "role": "question", "page": 1, "words": null, "text": "כמות", "english": "Quantity", "meaning": "Quantity", "box": [470, 1051, 502, 1060], "table": "voluntary_deductions", "row": 0, "col": 2, "table_header": true},
+  {"id": "f92", "role": "question", "page": 1, "words": null, "text": "סכום", "english": "Amount", "meaning": "Amount", "box": [380, 1051, 410, 1060], "table": "voluntary_deductions", "row": 0, "col": 3, "table_header": true},
+  {"id": "f93", "role": "answer", "page": 1, "words": null, "text": "קו הבריאות", "english": null, "meaning": "Voluntary Deductions", "box": [742, 1076, 847, 1092], "name": "payslip.deduction.description", "path": "payslip.deduction.description[1]", "as_printed": "קו הבריאות", "value": "קו הבריאות", "unit": "text", "table": "voluntary_deductions", "row": 1, "col": 0},
+  {"id": "f94", "role": "answer", "page": 1, "words": null, "text": "ביטוח שיניים", "english": null, "meaning": "Voluntary Deductions", "box": [728, 1102, 848, 1116], "name": "payslip.deduction.description", "path": "payslip.deduction.description[2]", "as_printed": "ביטוח שיניים", "value": "ביטוח שיניים", "unit": "text", "table": "voluntary_deductions", "row": 2, "col": 0},
+  {"id": "f95", "role": "answer", "page": 1, "words": null, "text": "2,656.82", "english": null, "meaning": "Total Deductions", "box": [104, 1124, 180, 1138], "name": "payslip.withheld_total", "path": "payslip.withheld_total", "as_printed": "2,656.82", "value": 265682, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f96", "role": "answer", "page": 1, "words": null, "text": "השתתפות בקורס", "english": null, "meaning": "Voluntary Deductions", "box": [697, 1128, 847, 1144], "name": "payslip.deduction.description", "path": "payslip.deduction.description[3]", "as_printed": "השתתפות בקורס", "value": "השתתפות בקורס", "unit": "text", "table": "voluntary_deductions", "row": 3, "col": 0},
+  {"id": "f97", "role": "question", "page": 1, "words": null, "text": "סה\"כ ניכויים", "english": "Total Deductions", "meaning": "Total Deductions", "box": [208, 1128, 276, 1139]},
+  {"id": "f98", "role": "answer", "page": 1, "words": null, "text": "437.24", "english": null, "meaning": "Net Pay", "box": [121, 1224, 181, 1238], "name": "payslip.net_pay", "path": "payslip.net_pay", "as_printed": "437.24", "value": 43724, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f99", "role": "question", "page": 1, "words": null, "text": "שכר נטו", "english": "Net Pay", "meaning": "Net Pay", "box": [208, 1239, 253, 1247]},
+  {"id": "f100", "role": "answer", "page": 1, "words": null, "text": "29,352.73", "english": null, "meaning": "Total (compulsory deductions)", "box": [911, 1284, 998, 1299], "name": "payslip.taxes.total", "path": "payslip.taxes.total", "as_printed": "29,352.73", "value": 2935273, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f101", "role": "header", "page": 1, "words": null, "text": "הערות:", "english": "Remarks (always empty here)", "meaning": "Remarks (always empty here)", "box": [1124, 1333, 1177, 1347]},
+  {"id": "f102", "role": "question", "page": 1, "words": null, "text": "נטו לתשלום", "english": "Net Payable", "meaning": "Net Payable", "box": [208, 1332, 288, 1345]},
+  {"id": "f103", "role": "answer", "page": 1, "words": null, "text": "1,592.09", "english": null, "meaning": "Net Payable", "box": [105, 1331, 181, 1346], "name": "payslip.net_payable", "path": "payslip.net_payable", "as_printed": "1,592.09", "value": 159209, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f104", "role": "header", "page": 1, "words": null, "text": "נתונים מצטברים", "english": "Year-to-date Data", "meaning": "Year-to-date Data", "box": [394, 1379, 511, 1390]},
+  {"id": "f105", "role": "question", "page": 1, "words": null, "text": "ניצול", "english": "Used", "meaning": "Used", "box": [974, 1406, 999, 1417], "table": "leave", "row": 0, "col": 2, "table_header": true},
+  {"id": "f106", "role": "question", "page": 1, "words": null, "text": "תשלומים", "english": "Payments", "meaning": "Payments", "box": [752, 1403, 794, 1412]},
+  {"id": "f107", "role": "question", "page": 1, "words": null, "text": "ניכוי ס' 47", "english": "Deduction under Section 47", "meaning": "Deduction under Section 47", "box": [531, 1402, 581, 1412]},
+  {"id": "f108", "role": "question", "page": 1, "words": null, "text": "דמי חבר/טיפול", "english": "Membership / Service Dues", "meaning": "Membership / Service Dues", "box": [293, 1403, 364, 1412]},
+  {"id": "f109", "role": "question", "page": 1, "words": null, "text": "סוג העדרות", "english": "Type of Absence", "meaning": "Type of Absence", "box": [1163, 1409, 1228, 1418], "table": "leave", "row": 0, "col": 0, "table_header": true},
+  {"id": "f110", "role": "question", "page": 1, "words": null, "text": "יתרה קודמת", "english": "Previous Balance", "meaning": "Previous Balance", "box": [1067, 1409, 1137, 1420], "table": "leave", "row": 0, "col": 1, "table_header": true},
+  {"id": "f111", "role": "question", "page": 1, "words": null, "text": "יתרה", "english": "Balance", "meaning": "Balance", "box": [858, 1409, 886, 1417], "table": "leave", "row": 0, "col": 3, "table_header": true},
+  {"id": "f112", "role": "question", "page": 1, "words": null, "text": "שכר שווה כסף", "english": "Pay in Kind", "meaning": "Pay in Kind", "box": [723, 1430, 792, 1439]},
+  {"id": "f113", "role": "answer", "page": 1, "words": null, "text": "73,902.31", "english": null, "meaning": "Pay in Kind", "box": [614, 1428, 698, 1443], "name": "payslip.year_to_date.benefits.total", "path": "payslip.year_to_date.benefits.total", "as_printed": "73,902.31", "value": 7390231, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f114", "role": "question", "page": 1, "words": null, "text": "זיכוי אישי", "english": "Personal Tax Credit", "meaning": "Personal Tax Credit", "box": [532, 1430, 576, 1437]},
+  {"id": "f115", "role": "question", "page": 1, "words": null, "text": "חייב ב.ל.", "english": "Subject to National Insurance", "meaning": "Subject to National Insurance", "box": [324, 1428, 367, 1437]},
+  {"id": "f116", "role": "answer", "page": 1, "words": null, "text": "חופש", "english": null, "meaning": "Type of Absence", "box": [1185, 1436, 1227, 1447], "name": "payslip.leave.type", "path": "payslip.leave.type[1]", "as_printed": "חופש", "value": "חופש", "unit": "text", "table": "leave", "row": 1, "col": 0},
+  {"id": "f117", "role": "answer", "page": 1, "words": null, "text": "8.36", "english": null, "meaning": "Previous Balance", "box": [1073, 1434, 1110, 1448], "name": "payslip.leave.previous_balance", "path": "payslip.leave.previous_balance[1]", "as_printed": "8.36", "value": "8.36", "unit": "decimal", "table": "leave", "row": 1, "col": 1},
+  {"id": "f118", "role": "answer", "page": 1, "words": null, "text": "2", "english": null, "meaning": "Used", "box": [997, 1434, 1005, 1448], "name": "payslip.leave.used", "path": "payslip.leave.used[1]", "as_printed": "2", "value": "2", "unit": "decimal", "table": "leave", "row": 1, "col": 2},
+  {"id": "f119", "role": "answer", "page": 1, "words": null, "text": "2.59", "english": null, "meaning": "Balance", "box": [842, 1434, 879, 1448], "name": "payslip.leave.balance", "path": "payslip.leave.balance[1]", "as_printed": "2.59", "value": "2.59", "unit": "decimal", "table": "leave", "row": 1, "col": 3},
+  {"id": "f120", "role": "answer", "page": 1, "words": null, "text": "13,665.62", "english": null, "meaning": "Subject to Income Tax", "box": [615, 1453, 701, 1468], "name": "payslip.year_to_date.taxable_income", "path": "payslip.year_to_date.taxable_income", "as_printed": "13,665.62", "value": 1366562, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f121", "role": "question", "page": 1, "words": null, "text": "קופ\"ג מעסיק", "english": "Provident Fund, Employer", "meaning": "Provident Fund, Employer", "box": [307, 1453, 367, 1465]},
+  {"id": "f122", "role": "answer", "page": 1, "words": null, "text": "הבראה", "english": null, "meaning": "Type of Absence", "box": [1170, 1460, 1226, 1471], "name": "payslip.leave.type", "path": "payslip.leave.type[2]", "as_printed": "הבראה", "value": "הבראה", "unit": "text", "table": "leave", "row": 2, "col": 0},
+  {"id": "f123", "role": "answer", "page": 1, "words": null, "text": "5.09", "english": null, "meaning": "Previous Balance", "box": [1073, 1460, 1110, 1474], "name": "payslip.leave.previous_balance", "path": "payslip.leave.previous_balance[2]", "as_printed": "5.09", "value": "5.09", "unit": "decimal", "table": "leave", "row": 2, "col": 1},
+  {"id": "f124", "role": "answer", "page": 1, "words": null, "text": "8", "english": null, "meaning": "Used", "box": [997, 1460, 1005, 1474], "name": "payslip.leave.used", "path": "payslip.leave.used[2]", "as_printed": "8", "value": "8", "unit": "decimal", "table": "leave", "row": 2, "col": 2},
+  {"id": "f125", "role": "answer", "page": 1, "words": null, "text": "8.55", "english": null, "meaning": "Balance", "box": [842, 1460, 879, 1474], "name": "payslip.leave.balance", "path": "payslip.leave.balance[2]", "as_printed": "8.55", "value": "8.55", "unit": "decimal", "table": "leave", "row": 2, "col": 3},
+  {"id": "f126", "role": "question", "page": 1, "words": null, "text": "חייב מ.ה.", "english": "Subject to Income Tax", "meaning": "Subject to Income Tax", "box": [752, 1456, 797, 1463]},
+  {"id": "f127", "role": "question", "page": 1, "words": null, "text": "זיכוי נוסף", "english": "Additional Tax Credit", "meaning": "Additional Tax Credit", "box": [533, 1456, 578, 1465]},
+  {"id": "f128", "role": "question", "page": 1, "words": null, "text": "זיכוי גמל", "english": "Provident Fund Tax Credit", "meaning": "Provident Fund Tax Credit", "box": [539, 1479, 581, 1488]},
+  {"id": "f129", "role": "question", "page": 1, "words": null, "text": "קה\"ל מעסיק", "english": "Study Fund, Employer", "meaning": "Study Fund, Employer", "box": [308, 1479, 367, 1491]},
+  {"id": "f130", "role": "question", "page": 1, "words": null, "text": "מס הכנסה", "english": "Income Tax", "meaning": "Income Tax", "box": [747, 1481, 797, 1488]},
+  {"id": "f131", "role": "answer", "page": 1, "words": null, "text": "מחלה", "english": null, "meaning": "Type of Absence", "box": [1181, 1503, 1226, 1519], "name": "payslip.leave.type", "path": "payslip.leave.type[3]", "as_printed": "מחלה", "value": "מחלה", "unit": "text", "table": "leave", "row": 3, "col": 0},
+  {"id": "f132", "role": "question", "page": 1, "words": null, "text": "פיצויים מעסיק", "english": "Severance Pay, Employer", "meaning": "Severance Pay, Employer", "box": [294, 1503, 361, 1512]},
+  {"id": "f133", "role": "answer", "page": 1, "words": null, "text": "2.13", "english": null, "meaning": "Previous Balance", "box": [1073, 1506, 1110, 1520], "name": "payslip.leave.previous_balance", "path": "payslip.leave.previous_balance[3]", "as_printed": "2.13", "value": "2.13", "unit": "decimal", "table": "leave", "row": 3, "col": 1},
+  {"id": "f134", "role": "answer", "page": 1, "words": null, "text": "0", "english": null, "meaning": "Used", "box": [997, 1506, 1006, 1520], "name": "payslip.leave.used", "path": "payslip.leave.used[3]", "as_printed": "0", "value": "0", "unit": "decimal", "table": "leave", "row": 3, "col": 2},
+  {"id": "f135", "role": "answer", "page": 1, "words": null, "text": "1.76", "english": null, "meaning": "Balance", "box": [843, 1506, 879, 1520], "name": "payslip.leave.balance", "path": "payslip.leave.balance[3]", "as_printed": "1.76", "value": "1.76", "unit": "decimal", "table": "leave", "row": 3, "col": 3},
+  {"id": "f136", "role": "question", "page": 1, "words": null, "text": "ביטוח לאומי", "english": "National Insurance", "meaning": "National Insurance", "box": [734, 1506, 791, 1515]},
+  {"id": "f137", "role": "answer", "page": 1, "words": null, "text": "34,119.21", "english": null, "meaning": "National Insurance", "box": [613, 1504, 698, 1519], "name": "payslip.year_to_date.national_insurance", "path": "payslip.year_to_date.national_insurance", "as_printed": "34,119.21", "value": 3411921, "unit": "agorot", "money_print": "with_point"},
+  {"id": "f138", "role": "question", "page": 1, "words": null, "text": "זיכוי משמרות", "english": "Shift Work Tax Credit", "meaning": "Shift Work Tax Credit", "box": [514, 1508, 578, 1515]},
+  {"id": "f139", "role": "question", "page": 1, "words": null, "text": "צבירת חופש", "english": "Vacation Accrual", "meaning": "Vacation Accrual", "box": [1133, 1553, 1232, 1565]},
+  {"id": "f140", "role": "question", "page": 1, "words": null, "text": "גמל 35%", "english": "Provident Fund 35%", "meaning": "Provident Fund 35%", "box": [754, 1556, 801, 1566]},
+  {"id": "f141", "role": "question", "page": 1, "words": null, "text": "פטור", "english": "Exemption", "meaning": "Exemption", "box": [562, 1559, 585, 1566]},
+  {"id": "f142", "role": "question", "page": 1, "words": null, "text": "8", "english": "Work Months: August", "meaning": "Work Months: August", "box": [939, 1564, 945, 1574]},
+  {"id": "f143", "role": "question", "page": 1, "words": null, "text": "7", "english": "Work Months: July", "meaning": "Work Months: July", "box": [923, 1564, 928, 1573]},
+  {"id": "f144", "role": "question", "page": 1, "words": null, "text": "4", "english": "Work Months: April", "meaning": "Work Months: April", "box": [876, 1564, 882, 1573]},
+  {"id": "f145", "role": "question", "page": 1, "words": null, "text": "3", "english": "Work Months: March", "meaning": "Work Months: March", "box": [861, 1564, 867, 1574]},
+  {"id": "f146", "role": "question", "page": 1, "words": null, "text": "2", "english": "Work Months: February", "meaning": "Work Months: February", "box": [845, 1564, 851, 1574]},
+  {"id": "f147", "role": "question", "page": 1, "words": null, "text": "12", "english": "Work Months: December", "meaning": "Work Months: December", "box": [830, 1564, 851, 1574]},
+  {"id": "f148", "role": "question", "page": 1, "words": null, "text": "ק. השתלמות", "english": "Study Fund", "meaning": "Study Fund", "box": [735, 1579, 798, 1590]},
+  {"id": "f149", "role": "question", "page": 1, "words": null, "text": "פטור ס' 47", "english": "Exemption under Section 47", "meaning": "Exemption under Section 47", "box": [531, 1579, 586, 1588]},
+  {"id": "f150", "role": "question", "page": 1, "words": null, "text": "צבירת הבראה", "english": "Convalescence Accrual", "meaning": "Convalescence Accrual", "box": [1119, 1593, 1233, 1605]},
+  {"id": "f151", "role": "question", "page": 1, "words": null, "text": "בתאריך", "english": "On Date", "meaning": "On Date", "box": [513, 1629, 563, 1641]},
+  {"id": "f152", "role": "answer", "page": 1, "words": null, "text": "08/06/2012", "english": null, "meaning": "On Date", "box": [407, 1630, 494, 1643], "name": "payslip.issued_on", "path": "payslip.issued_on", "as_printed": "08/06/2012", "value": "2012-06-08", "unit": "date"}
+ ],
+ "links": [
+  [
+   "f1",
+   "f3"
+  ],
+  [
+   "f4",
+   "f5"
+  ],
+  [
+   "f4",
+   "f6"
+  ],
+  [
+   "f0",
+   "f2"
+  ],
+  [
+   "f9",
+   "f10"
+  ],
+  [
+   "f11",
+   "f19"
+  ],
+  [
+   "f12",
+   "f20"
+  ],
+  [
+   "f14",
+   "f21"
+  ],
+  [
+   "f18",
+   "f22"
+  ],
+  [
+   "f24",
+   "f32"
+  ],
+  [
+   "f25",
+   "f33"
+  ],
+  [
+   "f26",
+   "f34"
+  ],
+  [
+   "f27",
+   "f35"
+  ],
+  [
+   "f29",
+   "f36"
+  ],
+  [
+   "f30",
+   "f37"
+  ],
+  [
+   "f40",
+   "f47"
+  ],
+  [
+   "f40",
+   "f48"
+  ],
+  [
+   "f42",
+   "f49"
+  ],
+  [
+   "f40",
+   "f50"
+  ],
+  [
+   "f40",
+   "f52"
+  ],
+  [
+   "f45",
+   "f53"
+  ],
+  [
+   "f40",
+   "f56"
+  ],
+  [
+   "f41",
+   "f63"
+  ],
+  [
+   "f42",
+   "f64"
+  ],
+  [
+   "f54",
+   "f58"
+  ],
+  [
+   "f59",
+   "f62"
+  ],
+  [
+   "f74",
+   "f73"
+  ],
+  [
+   "f76",
+   "f75"
+  ],
+  [
+   "f82",
+   "f83"
+  ],
+  [
+   "f97",
+   "f95"
+  ],
+  [
+   "f99",
+   "f98"
+  ],
+  [
+   "f102",
+   "f103"
+  ],
+  [
+   "f77",
+   "f78"
+  ],
+  [
+   "f81",
+   "f84"
+  ],
+  [
+   "f79",
+   "f80"
+  ],
+  [
+   "f85",
+   "f86"
+  ],
+  [
+   "f89",
+   "f93"
+  ],
+  [
+   "f89",
+   "f94"
+  ],
+  [
+   "f89",
+   "f96"
+  ],
+  [
+   "f109",
+   "f116"
+  ],
+  [
+   "f110",
+   "f117"
+  ],
+  [
+   "f105",
+   "f118"
+  ],
+  [
+   "f111",
+   "f119"
+  ],
+  [
+   "f109",
+   "f122"
+  ],
+  [
+   "f110",
+   "f123"
+  ],
+  [
+   "f105",
+   "f124"
+  ],
+  [
+   "f111",
+   "f125"
+  ],
+  [
+   "f109",
+   "f131"
+  ],
+  [
+   "f110",
+   "f133"
+  ],
+  [
+   "f105",
+   "f134"
+  ],
+  [
+   "f111",
+   "f135"
+  ],
+  [
+   "f112",
+   "f113"
+  ],
+  [
+   "f126",
+   "f120"
+  ],
+  [
+   "f136",
+   "f137"
+  ],
+  [
+   "f151",
+   "f152"
+  ]
+ ],
+ "tables": {
+  "payments": {
+   "rows": 8,
+   "cols": 6,
+   "cells": 15
+  },
+  "compulsory_deductions": {
+   "rows": 1,
+   "cols": 2,
+   "cells": 2
+  },
+  "voluntary_deductions": {
+   "rows": 4,
+   "cols": 4,
+   "cells": 7
+  },
+  "leave": {
+   "rows": 4,
+   "cols": 4,
+   "cells": 16
+  }
+ },
+ "relations": [],
+ "figures_without_value": [],
+ "about": {
+  "made_by": "Israel's National Digital Agency, 2024. Not by Specimeta.",
+  "answers_by": "Specimeta, https://specimeta.com",
+  "source": "National Digital Agency (Israel), data.gov.il",
+  "source_page": "https://data.gov.il/he/datasets/synthetic/paycheck",
+  "package": "syntheticdata_payrollslip_typeb_package-1_pdf",
+  "name_in_package": "0294-m3.pdf",
+  "sha256_original": "2e3a03b5bef41a058f7aab7ebac3e80308205bb656663db9e6d4282d823be455",
+  "document_of_the_publisher": "0294-m3",
+  "page_of_that_document": 1,
+  "pages_of_that_document": 1,
+  "boxes": "measured on this page; the page is a picture, one point is one pixel. No box is estimated: what was not found stands in not_in_fields",
+  "sums": "open/sums.json tells which printed sums agree; only a sum that agrees on the page is a relation here",
+  "not_listed": "standing notices, ruled lines and empty boxes; the full key, empty boxes too, is in open/",
+  "not_in_fields": [
+   {
+    "name": "payslip.employer.city",
+    "path": "payslip.employer.city",
+    "as_printed": "עין אל-אסד",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.period",
+    "path": "payslip.period",
+    "as_printed": "5/2012",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.employee.street",
+    "path": "payslip.employee.street",
+    "as_printed": "קישון אפרים 08",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.employer.withholding_file_2",
+    "path": "payslip.employer.withholding_file_2",
+    "as_printed": "343110208",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.employee.family_name",
+    "path": "payslip.employee.family_name",
+    "as_printed": "שני",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.employee.given_name",
+    "path": "payslip.employee.given_name",
+    "as_printed": "אלימלך",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.employee.seniority_days",
+    "path": "payslip.employee.seniority_days",
+    "as_printed": "31",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.employee.seniority_years",
+    "path": "payslip.employee.seniority_years",
+    "as_printed": "17",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.attendance.days_paid_and_worked",
+    "path": "payslip.attendance.days_paid_and_worked",
+    "as_printed": "11/31",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.net_for_gross_up",
+    "path": "payslip.payment.net_for_gross_up[2]",
+    "as_printed": "29,484.85",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.percent",
+    "path": "payslip.payment.percent[3]",
+    "as_printed": "76.87",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.net_for_gross_up",
+    "path": "payslip.payment.net_for_gross_up[3]",
+    "as_printed": "26,805.70",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.net_for_gross_up",
+    "path": "payslip.payment.net_for_gross_up[4]",
+    "as_printed": "42,305.52",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.net_for_gross_up",
+    "path": "payslip.payment.net_for_gross_up[5]",
+    "as_printed": "31,995.84",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.description",
+    "path": "payslip.payment.description[6]",
+    "as_printed": "החזר נסיעות דלק",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.payment.percent",
+    "path": "payslip.payment.percent[6]",
+    "as_printed": "40.54",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.net_for_gross_up",
+    "path": "payslip.payment.net_for_gross_up[6]",
+    "as_printed": "9,640.21",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.payment.description",
+    "path": "payslip.payment.description[7]",
+    "as_printed": "טלפון",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.severance.month",
+    "path": "payslip.severance.month",
+    "as_printed": "6,003.09",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.severance.exempt",
+    "path": "payslip.severance.exempt",
+    "as_printed": "5,289.76",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.severance.seniority",
+    "path": "payslip.severance.seniority",
+    "as_printed": "2,504.67",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.severance.base",
+    "path": "payslip.severance.base",
+    "as_printed": "5,690.24",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.fund.employer_month",
+    "path": "payslip.fund.employer_month",
+    "as_printed": "9,948.47",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.fund.base",
+    "path": "payslip.fund.base",
+    "as_printed": "2,577.59",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.study_fund.base",
+    "path": "payslip.study_fund.base",
+    "as_printed": "5,167.03",
+    "why": "its place was not found on the page beyond doubt, and the map is only approximate here"
+   },
+   {
+    "name": "payslip.employee.spouse_works",
+    "path": "payslip.employee.spouse_works",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax_credit.personal",
+    "path": "payslip.tax_credit.personal",
+    "as_printed": "199",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax_coordination.applies",
+    "path": "payslip.tax_coordination.applies",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax.description",
+    "path": "payslip.tax.description[1]",
+    "as_printed": "מס הכנסה",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax.amount",
+    "path": "payslip.tax.amount[1]",
+    "as_printed": "1,706.49",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax.description",
+    "path": "payslip.tax.description[2]",
+    "as_printed": "דמי בריאות",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.tax.amount",
+    "path": "payslip.tax.amount[2]",
+    "as_printed": "282.01",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.deduction.quantity",
+    "path": "payslip.deduction.quantity[1]",
+    "as_printed": "695",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.leave.vacation_accrual",
+    "path": "payslip.leave.vacation_accrual",
+    "as_printed": "0.15",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.leave.sick_accrual",
+    "path": "payslip.leave.sick_accrual",
+    "as_printed": "6.64",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.leave.convalescence_accrual",
+    "path": "payslip.leave.convalescence_accrual",
+    "as_printed": "0.59",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.01",
+    "path": "payslip.work_months.01",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.02",
+    "path": "payslip.work_months.02",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.03",
+    "path": "payslip.work_months.03",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.04",
+    "path": "payslip.work_months.04",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.05",
+    "path": "payslip.work_months.05",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.06",
+    "path": "payslip.work_months.06",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.07",
+    "path": "payslip.work_months.07",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.08",
+    "path": "payslip.work_months.08",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.09",
+    "path": "payslip.work_months.09",
+    "as_printed": "כ",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.work_months.10",
+    "path": "payslip.work_months.10",
+    "as_printed": "ל",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.year_to_date.tax_credit.shifts",
+    "path": "payslip.year_to_date.tax_credit.shifts",
+    "as_printed": "32,341.75",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.year_to_date.severance",
+    "path": "payslip.year_to_date.severance",
+    "as_printed": "95,464.40",
+    "why": "the list of names of format 1.4 has no name for this field"
+   },
+   {
+    "name": "payslip.year_to_date.unlabeled_1",
+    "path": "payslip.year_to_date.unlabeled_1",
+    "as_printed": "58,466.38",
+    "why": "the list of names of format 1.4 has no name for this field"
+   }
+  ]
+ }
+}
