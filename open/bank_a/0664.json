@@ -1,0 +1,142 @@
+{
+ "format": "specimeta-gov-answers",
+ "version": "1.0",
+ "half": "open",
+ "layout": "bank_a",
+ "kind": "account_confirmation",
+ "source": "National Digital Agency (Israel), data.gov.il",
+ "source_page": "https://data.gov.il/he/datasets/synthetic/bankconfirmation",
+ "pages": [
+  {
+   "package": "syntheticdata_bankaccountmanagementconfirmation_typea_package-1_pdf",
+   "file": "pdf/0664.pdf",
+   "document": "bank_a/0664",
+   "page": 1,
+   "tables": {
+    "account_holders": {
+     "account_confirmation.holder.name": "text",
+     "account_confirmation.holder.id_number": "id"
+    }
+   },
+   "sha256_original": "d5bf98c065ca73ab38cb02160dede563658700e310fa75a25851a604ff9611df",
+   "fields": [
+    {
+     "field": "account_confirmation.account_full",
+     "name": "account_confirmation.account_full",
+     "unit": "account_full",
+     "printed": "25-246-920167"
+    },
+    {
+     "field": "account_confirmation.issued_on",
+     "name": "account_confirmation.issued_on",
+     "unit": "date",
+     "printed": "07/01/2024",
+     "value": "2024-01-07"
+    },
+    {
+     "field": "account_confirmation.issued_time",
+     "name": "account_confirmation.issued_time",
+     "unit": "text",
+     "printed": "10:27"
+    },
+    {
+     "field": "account_confirmation.account_name",
+     "name": "account_confirmation.account_name",
+     "unit": "text",
+     "printed": "חביבאללה נעמה"
+    },
+    {
+     "field": "account_confirmation.bank.code",
+     "name": "account_confirmation.bank.code",
+     "unit": "identifier",
+     "printed": "25"
+    },
+    {
+     "field": "account_confirmation.bank.branch",
+     "name": "account_confirmation.bank.branch",
+     "unit": "identifier",
+     "printed": "246"
+    },
+    {
+     "field": "account_confirmation.account",
+     "name": "account_confirmation.account",
+     "unit": "account",
+     "printed": "920167"
+    },
+    {
+     "field": "account_confirmation.holder.name[1]",
+     "name": "account_confirmation.holder.name",
+     "unit": "text",
+     "printed": "חביבאללה נעמה",
+     "table": "account_holders",
+     "row": 1
+    },
+    {
+     "field": "account_confirmation.holder.id_number[1]",
+     "name": "account_confirmation.holder.id_number",
+     "unit": "id",
+     "table": "account_holders",
+     "row": 1,
+     "printed": "059955047"
+    },
+    {
+     "field": "account_confirmation.holder.name[2]",
+     "name": "account_confirmation.holder.name",
+     "unit": "text",
+     "printed": "צדוק אבישג",
+     "table": "account_holders",
+     "row": 2
+    },
+    {
+     "field": "account_confirmation.holder.id_number[2]",
+     "name": "account_confirmation.holder.id_number",
+     "unit": "id",
+     "table": "account_holders",
+     "row": 2,
+     "printed": "751385592"
+    },
+    {
+     "field": "account_confirmation.holder.name[3]",
+     "name": "account_confirmation.holder.name",
+     "unit": "text",
+     "printed": "דהן רפאל",
+     "table": "account_holders",
+     "row": 3
+    },
+    {
+     "field": "account_confirmation.holder.id_number[3]",
+     "name": "account_confirmation.holder.id_number",
+     "unit": "id",
+     "table": "account_holders",
+     "row": 3,
+     "printed": "696708254"
+    },
+    {
+     "field": "account_confirmation.bank.branch#2",
+     "name": "account_confirmation.bank.branch",
+     "unit": "identifier",
+     "printed": "246"
+    },
+    {
+     "field": "account_confirmation.account#2",
+     "name": "account_confirmation.account",
+     "unit": "account",
+     "printed": "920167"
+    },
+    {
+     "field": "account_confirmation.opened_on",
+     "name": "account_confirmation.opened_on",
+     "unit": "date",
+     "printed": "21/04/2013",
+     "value": "2013-04-21"
+    },
+    {
+     "field": "account_confirmation.issuer.name",
+     "name": "account_confirmation.issuer.name",
+     "unit": "text",
+     "printed": "בנק האדמה"
+    }
+   ]
+  }
+ ]
+}

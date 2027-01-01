@@ -1,0 +1,1715 @@
+{
+ "format": "specimeta-gov-sums",
+ "half": "open",
+ "pages": [
+  {
+   "file": "payslip_a/0432-m1-p1.pdf",
+   "facts": [
+    {
+     "rule": "pay less deductions = net payable",
+     "total": "payslip.net_payable",
+     "printed": "6,213.75",
+     "computed": "6,213.75",
+     "difference": "0.00",
+     "agrees": true
+    },
+    {
+     "rule": "lines of the pensionable supplements = their total",
+     "total": "payslip.payments.pensionable_total",
+     "printed": "13,494.79",
+     "computed": "2,372.88",
+     "difference": "11,121.91",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the reimbursed expenses = their total",
+     "total": "payslip.payments.expenses_total",
+     "printed": "5,673.82",
+     "computed": "17,224.20",
+     "difference": "-11,550.38",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional payments = their total",
+     "total": "payslip.payments.additional_total",
+     "printed": "14,107.69",
+     "computed": "14,674.30",
+     "difference": "-566.61",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional work = their total",
+     "total": "payslip.payments.overtime_total",
+     "printed": "12,041.36",
+     "computed": "3,300.54",
+     "difference": "8,740.82",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "-5,045.48",
+     "computed": "-6,877.01",
+     "difference": "1,831.53",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 13/10/2011, month 2013-08",
+     "agrees": true
+    },
+    {
+     "rule": "months marked = number of work months",
+     "total": "payslip.work_months.count",
+     "printed": "1",
+     "computed": "1",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_a/0432-m1-p2.pdf",
+   "facts": [
+    {
+     "rule": "lines of the differences = their total",
+     "total": "payslip.differences.total",
+     "printed": "-9,300.51",
+     "computed": "1,153.25",
+     "difference": "-10,453.76",
+     "agrees": false
+    },
+    {
+     "rule": "employee's deductions for funds = their total",
+     "total": "payslip.funds.employee_total",
+     "printed": "3,235.21",
+     "computed": "594.18",
+     "difference": "2,641.03",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "3,318.43",
+     "computed": "7,537.90",
+     "difference": "-4,219.47",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "337.23",
+     "computed": "26,775.00",
+     "difference": "-26,437.77",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_a/0564-m3-p1.pdf",
+   "facts": [
+    {
+     "rule": "pay less deductions = net payable",
+     "total": "payslip.net_payable",
+     "printed": "9,135.57",
+     "computed": "9,135.57",
+     "difference": "0.00",
+     "agrees": true
+    },
+    {
+     "rule": "lines of the pensionable supplements = their total",
+     "total": "payslip.payments.pensionable_total",
+     "printed": "14,887.96",
+     "computed": "1,123.43",
+     "difference": "13,764.53",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the reimbursed expenses = their total",
+     "total": "payslip.payments.expenses_total",
+     "printed": "9,310.66",
+     "computed": "9,021.24",
+     "difference": "289.42",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional payments = their total",
+     "total": "payslip.payments.additional_total",
+     "printed": "1,062.62",
+     "computed": "5,526.23",
+     "difference": "-4,463.61",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional work = their total",
+     "total": "payslip.payments.overtime_total",
+     "printed": "6,649.73",
+     "computed": "3,712.68",
+     "difference": "2,937.05",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "-3,117.32",
+     "computed": "13,106.39",
+     "difference": "-16,223.71",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 14/05/2006, month 2014-06",
+     "agrees": true
+    },
+    {
+     "rule": "months marked = number of work months",
+     "total": "payslip.work_months.count",
+     "printed": "9",
+     "computed": "9",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_a/0564-m3-p2.pdf",
+   "facts": [
+    {
+     "rule": "lines of the differences = their total",
+     "total": "payslip.differences.total",
+     "printed": "5,257.95",
+     "computed": "1,408.58",
+     "difference": "3,849.37",
+     "agrees": false
+    },
+    {
+     "rule": "employee's deductions for funds = their total",
+     "total": "payslip.funds.employee_total",
+     "printed": "7,339.56",
+     "computed": "728.11",
+     "difference": "6,611.45",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "1,843.17",
+     "computed": "7,429.50",
+     "difference": "-5,586.33",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "243.69",
+     "computed": "36,484.00",
+     "difference": "-36,240.31",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_a/0580-m3-p1.pdf",
+   "facts": [
+    {
+     "rule": "pay less deductions = net payable",
+     "total": "payslip.net_payable",
+     "printed": "17,922.06",
+     "computed": "17,922.06",
+     "difference": "0.00",
+     "agrees": true
+    },
+    {
+     "rule": "lines of the pensionable supplements = their total",
+     "total": "payslip.payments.pensionable_total",
+     "printed": "9,010.63",
+     "computed": "2,996.17",
+     "difference": "6,014.46",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the reimbursed expenses = their total",
+     "total": "payslip.payments.expenses_total",
+     "printed": "12,538.25",
+     "computed": "9,339.66",
+     "difference": "3,198.59",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional payments = their total",
+     "total": "payslip.payments.additional_total",
+     "printed": "9,746.43",
+     "computed": "8,959.49",
+     "difference": "786.94",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the additional work = their total",
+     "total": "payslip.payments.overtime_total",
+     "printed": "6,231.86",
+     "computed": "3,900.13",
+     "difference": "2,331.73",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "-7,530.60",
+     "computed": "2,718.21",
+     "difference": "-10,248.81",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 03/08/2011, month 2017-08",
+     "agrees": true
+    },
+    {
+     "rule": "months marked = number of work months",
+     "total": "payslip.work_months.count",
+     "printed": "7",
+     "computed": "7",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_a/0580-m3-p2.pdf",
+   "facts": [
+    {
+     "rule": "lines of the differences = their total",
+     "total": "payslip.differences.total",
+     "printed": "7,056.31",
+     "computed": "-9,216.56",
+     "difference": "16,272.87",
+     "agrees": false
+    },
+    {
+     "rule": "employee's deductions for funds = their total",
+     "total": "payslip.funds.employee_total",
+     "printed": "4,100.91",
+     "computed": "660.23",
+     "difference": "3,440.68",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "4,935.32",
+     "computed": "4,395.32",
+     "difference": "540.00",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,149.00",
+     "computed": "16,019.00",
+     "difference": "-14,870.00",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0267-m2.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "3,521.82",
+     "computed": "465.84",
+     "difference": "3,055.98",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "2,115.89",
+     "computed": "4,866.20",
+     "difference": "-2,750.31",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "28,350.45",
+     "computed": "10,862.29",
+     "difference": "17,488.16",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 20/11/04, month 2015-10",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0114-m3.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "4,544.40",
+     "computed": "-6,520.44",
+     "difference": "11,064.84",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "2,127.71",
+     "computed": "3,905.09",
+     "difference": "-1,777.38",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "2,356.43",
+     "computed": "14,601.09",
+     "difference": "-12,244.66",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "2,179.26",
+     "computed": "1,379.36",
+     "difference": "799.90",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 10/12/18, month 2021-06",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0023-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "1,499.66",
+     "computed": "-3,167.19",
+     "difference": "4,666.85",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "4,052.74",
+     "computed": "4,728.10",
+     "difference": "-675.36",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "21,278.19",
+     "computed": "4,682.74",
+     "difference": "16,595.45",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 13/02/05, month 2021-08",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0294-m3.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "437.24",
+     "computed": "6,324.17",
+     "difference": "-5,886.93",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "8,980.99",
+     "computed": "2,455.01",
+     "difference": "6,525.98",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "29,352.73",
+     "computed": "1,988.50",
+     "difference": "27,364.23",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 10/12/16, month 2012-05",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0263-m3.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "2,733.87",
+     "computed": "6,525.72",
+     "difference": "-3,791.85",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "8,641.27",
+     "computed": "6,474.58",
+     "difference": "2,166.69",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "8,450.24",
+     "computed": "6,600.56",
+     "difference": "1,849.68",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 17/12/15, month 2012-10",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_b/0177-m3.pdf",
+   "facts": [
+    {
+     "rule": "total payments less total deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "2,410.40",
+     "computed": "-536.15",
+     "difference": "2,946.55",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "8,734.61",
+     "computed": "6,455.69",
+     "difference": "2,278.92",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "2,024.76",
+     "computed": "6,898.87",
+     "difference": "-4,874.11",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "5,083.71",
+     "computed": "-4,580.55",
+     "difference": "9,664.26",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 17/08/17, month 2013-10",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0147-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "1,376.01",
+     "computed": "8,179.40",
+     "difference": "-6,803.39",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "18,543.27",
+     "computed": "1,301.51",
+     "difference": "17,241.76",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "9,542.02",
+     "computed": "6,497.89",
+     "difference": "3,044.13",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "996.10",
+     "computed": "7.37",
+     "difference": "988.73",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,362.62",
+     "computed": "10,914.96",
+     "difference": "-9,552.34",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "74.50",
+     "computed": "2,654.77",
+     "difference": "-2,580.27",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "14.30",
+     "computed": "27.17",
+     "difference": "-12.87",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "75.95",
+     "computed": "98.93",
+     "difference": "-22.98",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 03/02/2013, month 2013-09",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0598-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "6,576.81",
+     "computed": "6,348.83",
+     "difference": "227.98",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "15,242.80",
+     "computed": "6,576.81",
+     "difference": "8,665.99",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "7,986.11",
+     "computed": "35,051.41",
+     "difference": "-27,065.30",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "1,281.19",
+     "computed": "3,345.60",
+     "difference": "-2,064.41",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,637.28",
+     "computed": "6,602.11",
+     "difference": "-4,964.83",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "90.81",
+     "computed": "69.60",
+     "difference": "21.21",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "42.22",
+     "computed": "103.49",
+     "difference": "-61.27",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 13/01/2000, month 2020-09",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0287-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "19,207.25",
+     "computed": "19,077.81",
+     "difference": "129.44",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "27,995.49",
+     "computed": "17,416.37",
+     "difference": "10,579.12",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "20,130.70",
+     "computed": "18,508.76",
+     "difference": "1,621.94",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "890.41",
+     "computed": "936.62",
+     "difference": "-46.21",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,052.89",
+     "computed": "6,521.21",
+     "difference": "-5,468.32",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "1,790.88",
+     "computed": "2,496.50",
+     "difference": "-705.62",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "95.35",
+     "computed": "-8.24",
+     "difference": "103.59",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "87.67",
+     "computed": "-55.49",
+     "difference": "143.16",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 21/06/2017, month 2012-05",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0603-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "22,444.56",
+     "computed": "3,334.56",
+     "difference": "19,110.00",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "19,339.89",
+     "computed": "21,604.85",
+     "difference": "-2,264.96",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "6,123.49",
+     "computed": "13,980.44",
+     "difference": "-7,856.95",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "681.37",
+     "computed": "4,828.49",
+     "difference": "-4,147.12",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "2,788.93",
+     "computed": "4,175.07",
+     "difference": "-1,386.14",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "56.34",
+     "computed": "147.01",
+     "difference": "-90.67",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "11.54",
+     "computed": "85.14",
+     "difference": "-73.60",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 11/01/2015, month 2021-01",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0544-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "6,148.53",
+     "computed": "3.37",
+     "difference": "6,145.16",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "20,778.26",
+     "computed": "5,249.25",
+     "difference": "15,529.01",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "2,870.74",
+     "computed": "13,189.29",
+     "difference": "-10,318.55",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "1,271.10",
+     "computed": "306.06",
+     "difference": "965.04",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "2,867.37",
+     "computed": "4,071.99",
+     "difference": "-1,204.62",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "899.28",
+     "computed": "2,323.65",
+     "difference": "-1,424.37",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "48.72",
+     "computed": "-25.07",
+     "difference": "73.79",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "17.46",
+     "computed": "40.94",
+     "difference": "-23.48",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 08/01/2012, month 2014-03",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_d/0996-m1.pdf",
+   "facts": [
+    {
+     "rule": "total payments less compulsory deductions = net pay",
+     "total": "payslip.net_pay",
+     "printed": "1,782.83",
+     "computed": "19,502.48",
+     "difference": "-17,719.65",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less voluntary deductions = payable",
+     "total": "payslip.net_payable",
+     "printed": "29,373.77",
+     "computed": "903.99",
+     "difference": "28,469.78",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the payments = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "22,490.72",
+     "computed": "14,901.63",
+     "difference": "7,589.09",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the taxable value = their total",
+     "total": "payslip.benefits.total",
+     "printed": "623.23",
+     "computed": "2,467.99",
+     "difference": "-1,844.76",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "2,988.24",
+     "computed": "4,356.78",
+     "difference": "-1,368.54",
+     "agrees": false
+    },
+    {
+     "rule": "voluntary deductions = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "878.84",
+     "computed": "2,095.84",
+     "difference": "-1,217.00",
+     "agrees": false
+    },
+    {
+     "rule": "vacation: old balance + accrued - used = new balance",
+     "total": "payslip.leave.vacation.balance",
+     "printed": "49.64",
+     "computed": "35.85",
+     "difference": "13.79",
+     "agrees": false
+    },
+    {
+     "rule": "sick leave: old balance + accrued - used = new balance",
+     "total": "payslip.leave.sick.balance",
+     "printed": "39.73",
+     "computed": "29.46",
+     "difference": "10.27",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 01/07/1995, month 2021-05",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0126-m1.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "36,215.07",
+     "computed": "1,497.00",
+     "difference": "34,718.07",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,484.77",
+     "computed": "-3,425.81",
+     "difference": "4,910.58",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "3,706.97",
+     "computed": "2,584.36",
+     "difference": "1,122.61",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "1,572.61",
+     "computed": "5,191.74",
+     "difference": "-3,619.13",
+     "agrees": false
+    },
+    {
+     "rule": "current gross: main part = strip at the foot",
+     "total": "payslip.summary.current_gross",
+     "printed": "6,911.17",
+     "computed": "3,069.61",
+     "difference": "3,841.56",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0303-m1.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "19,486.98",
+     "computed": "-2,202.15",
+     "difference": "21,689.13",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "-408.91",
+     "computed": "1,290.57",
+     "difference": "-1,699.48",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "19,271.39",
+     "computed": "1,251.85",
+     "difference": "18,019.54",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "26,133.69",
+     "computed": "18,862.48",
+     "difference": "7,271.21",
+     "agrees": false
+    },
+    {
+     "rule": "amount in the bank: main part = strip at the foot",
+     "total": "payslip.summary.amount_in_bank",
+     "printed": "77,813.61",
+     "computed": "19,486.98",
+     "difference": "58,326.63",
+     "agrees": false
+    },
+    {
+     "rule": "current gross: main part = strip at the foot",
+     "total": "payslip.summary.current_gross",
+     "printed": "18,960.47",
+     "computed": "23,931.54",
+     "difference": "-4,971.07",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0070-m1.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "4,746.06",
+     "computed": "882.58",
+     "difference": "3,863.48",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "1,057.76",
+     "computed": "-3,001.75",
+     "difference": "4,059.51",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "18,623.73",
+     "computed": "1,283.67",
+     "difference": "17,340.06",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "26,049.40",
+     "computed": "19,681.49",
+     "difference": "6,367.91",
+     "agrees": false
+    },
+    {
+     "rule": "amount in the bank: main part = strip at the foot",
+     "total": "payslip.summary.amount_in_bank",
+     "printed": "73,165.52",
+     "computed": "4,746.06",
+     "difference": "68,419.46",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0243-m3.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "40,127.02",
+     "computed": "5,757.34",
+     "difference": "34,369.68",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "156.52",
+     "computed": "2,986.94",
+     "difference": "-2,830.42",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "3,868.36",
+     "computed": "2,748.72",
+     "difference": "1,119.64",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "17,879.29",
+     "computed": "4,024.88",
+     "difference": "13,854.41",
+     "agrees": false
+    },
+    {
+     "rule": "amount in the bank: main part = strip at the foot",
+     "total": "payslip.summary.amount_in_bank",
+     "printed": "7,682.60",
+     "computed": "40,127.02",
+     "difference": "-32,444.42",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0284-m3.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "33,482.46",
+     "computed": "-2,601.73",
+     "difference": "36,084.19",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "-1,549.69",
+     "computed": "-1,968.23",
+     "difference": "418.54",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "9,419.90",
+     "computed": "1,125.76",
+     "difference": "8,294.14",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "27,654.98",
+     "computed": "7,870.21",
+     "difference": "19,784.77",
+     "agrees": false
+    },
+    {
+     "rule": "current gross: main part = strip at the foot",
+     "total": "payslip.summary.current_gross",
+     "printed": "10,381.28",
+     "computed": "25,053.25",
+     "difference": "-14,671.97",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_e/0148-m3.pdf",
+   "facts": [
+    {
+     "rule": "current gross less total deductions = amount in the bank",
+     "total": "payslip.net_payable",
+     "printed": "12,829.27",
+     "computed": "-6,570.15",
+     "difference": "19,399.42",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "-845.05",
+     "computed": "448.66",
+     "difference": "-1,293.71",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for beneficiaries = their total",
+     "total": "payslip.deductions.other_total",
+     "printed": "10,712.59",
+     "computed": "1,375.44",
+     "difference": "9,337.15",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions + beneficiaries = total deductions",
+     "total": "payslip.withheld_total",
+     "printed": "27,586.83",
+     "computed": "9,867.54",
+     "difference": "17,719.29",
+     "agrees": false
+    },
+    {
+     "rule": "amount in the bank: main part = strip at the foot",
+     "total": "payslip.summary.amount_in_bank",
+     "printed": "44,194.05",
+     "computed": "12,829.27",
+     "difference": "31,364.78",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0037-m2-p1.pdf",
+   "facts": [
+    {
+     "rule": "payments less taxes and funds = net pay (summary box)",
+     "total": "payslip.summary.net_pay",
+     "printed": "5,795.12",
+     "computed": "-80,953.99",
+     "difference": "86,749.11",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less obligations = net payable (summary box)",
+     "total": "payslip.net_payable",
+     "printed": "43,777.72",
+     "computed": "-85,526.80",
+     "difference": "129,304.52",
+     "agrees": false
+    },
+    {
+     "rule": "total payments: table = summary box",
+     "total": "payslip.summary.gross_pay",
+     "printed": "94,142.72",
+     "computed": "8,454.45",
+     "difference": "85,688.27",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions: table = summary box",
+     "total": "payslip.summary.taxes",
+     "printed": "98,341.11",
+     "computed": "34,264.75",
+     "difference": "64,076.36",
+     "agrees": false
+    },
+    {
+     "rule": "funds: table = summary box",
+     "total": "payslip.summary.funds",
+     "printed": "76,755.60",
+     "computed": "5,748.65",
+     "difference": "71,006.95",
+     "agrees": false
+    },
+    {
+     "rule": "totals of the sections = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "8,454.45",
+     "computed": "12,132.97",
+     "difference": "-3,678.52",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the benefits charged = their total",
+     "total": "payslip.benefits.total",
+     "printed": "8,352.17",
+     "computed": "796.17",
+     "difference": "7,556.00",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "34,264.75",
+     "computed": "37,616.18",
+     "difference": "-3,351.43",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "6,628.38",
+     "computed": "-702.31",
+     "difference": "7,330.69",
+     "agrees": false
+    },
+    {
+     "rule": "lines of one section of the payments = its total",
+     "total": "payslip.payment.subtotal[3]",
+     "printed": "86.31",
+     "computed": "7,773.27",
+     "difference": "-7,686.96",
+     "agrees": false
+    },
+    {
+     "rule": "lines of one section of the payments = its total",
+     "total": "payslip.payment.subtotal[4]",
+     "printed": "232.18",
+     "computed": "1,992.68",
+     "difference": "-1,760.50",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 19/07/15, month 2021-09",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0037-m2-p2.pdf",
+   "facts": [
+    {
+     "rule": "deductions for obligations = their total",
+     "total": "payslip.obligations.total",
+     "printed": "73.84",
+     "computed": "14,092.29",
+     "difference": "-14,018.45",
+     "agrees": false
+    },
+    {
+     "rule": "tax units of the months = their total",
+     "total": "payslip.tax_units.total",
+     "printed": "100.00",
+     "computed": "125.00",
+     "difference": "-25.00",
+     "agrees": false
+    },
+    {
+     "rule": "the attendance period begins before it ends",
+     "total": "payslip.wage_law_notice.attendance_to",
+     "printed": "14/10/21 to 15/11/21",
+     "agrees": true
+    },
+    {
+     "rule": "the tax assessor's approval begins before it ends",
+     "total": "payslip.tax_approval.until[1]",
+     "printed": "28/04/22 to 13/11/21",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0034-m3-p1.pdf",
+   "facts": [
+    {
+     "rule": "payments less taxes and funds = net pay (summary box)",
+     "total": "payslip.summary.net_pay",
+     "printed": "15,660.56",
+     "computed": "-103,722.15",
+     "difference": "119,382.71",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less obligations = net payable (summary box)",
+     "total": "payslip.net_payable",
+     "printed": "95,614.59",
+     "computed": "-78,118.61",
+     "difference": "173,733.20",
+     "agrees": false
+    },
+    {
+     "rule": "total payments: table = summary box",
+     "total": "payslip.summary.gross_pay",
+     "printed": "41,108.60",
+     "computed": "8,970.71",
+     "difference": "32,137.89",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions: table = summary box",
+     "total": "payslip.summary.taxes",
+     "printed": "78,705.47",
+     "computed": "5,736.73",
+     "difference": "72,968.74",
+     "agrees": false
+    },
+    {
+     "rule": "funds: table = summary box",
+     "total": "payslip.summary.funds",
+     "printed": "66,125.28",
+     "computed": "7,735.71",
+     "difference": "58,389.57",
+     "agrees": false
+    },
+    {
+     "rule": "totals of the sections = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "8,970.71",
+     "computed": "23,756.19",
+     "difference": "-14,785.48",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the benefits charged = their total",
+     "total": "payslip.benefits.total",
+     "printed": "2,464.72",
+     "computed": "286.59",
+     "difference": "2,178.13",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "5,736.73",
+     "computed": "-69,732.41",
+     "difference": "75,469.14",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "5,599.88",
+     "computed": "10,848.17",
+     "difference": "-5,248.29",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for funds = their total",
+     "total": "payslip.funds.employee_total",
+     "printed": "7,735.71",
+     "computed": "11,859.64",
+     "difference": "-4,123.93",
+     "agrees": false
+    },
+    {
+     "rule": "lines of one section of the payments = its total",
+     "total": "payslip.payment.subtotal[3]",
+     "printed": "3,044.14",
+     "computed": "-40.47",
+     "difference": "3,084.61",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 07/03/09, month 2013-10",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0034-m3-p2.pdf",
+   "facts": [
+    {
+     "rule": "deductions for obligations = their total",
+     "total": "payslip.obligations.total",
+     "printed": "2,014.67",
+     "computed": "7,636.77",
+     "difference": "-5,622.10",
+     "agrees": false
+    },
+    {
+     "rule": "tax units of the months = their total",
+     "total": "payslip.tax_units.total",
+     "printed": "200.00",
+     "computed": "125.00",
+     "difference": "75.00",
+     "agrees": false
+    },
+    {
+     "rule": "the attendance period begins before it ends",
+     "total": "payslip.wage_law_notice.attendance_to",
+     "printed": "30/06/23 to 20/02/23",
+     "agrees": false
+    },
+    {
+     "rule": "the tax assessor's approval begins before it ends",
+     "total": "payslip.tax_approval.until[1]",
+     "printed": "14/01/23 to 11/12/22",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0005-m1-p1.pdf",
+   "facts": [
+    {
+     "rule": "payments less taxes and funds = net pay (summary box)",
+     "total": "payslip.summary.net_pay",
+     "printed": "89,945.63",
+     "computed": "7,672.71",
+     "difference": "82,272.92",
+     "agrees": false
+    },
+    {
+     "rule": "net pay less obligations = net payable (summary box)",
+     "total": "payslip.net_payable",
+     "printed": "4,692.33",
+     "computed": "51,543.09",
+     "difference": "-46,850.76",
+     "agrees": false
+    },
+    {
+     "rule": "total payments: table = summary box",
+     "total": "payslip.summary.gross_pay",
+     "printed": "35,384.65",
+     "computed": "5,954.87",
+     "difference": "29,429.78",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions: table = summary box",
+     "total": "payslip.summary.taxes",
+     "printed": "13,704.24",
+     "computed": "5,319.96",
+     "difference": "8,384.28",
+     "agrees": false
+    },
+    {
+     "rule": "funds: table = summary box",
+     "total": "payslip.summary.funds",
+     "printed": "14,007.70",
+     "computed": "5,983.39",
+     "difference": "8,024.31",
+     "agrees": false
+    },
+    {
+     "rule": "totals of the sections = total payments",
+     "total": "payslip.gross_pay",
+     "printed": "5,954.87",
+     "computed": "5,573.84",
+     "difference": "381.03",
+     "agrees": false
+    },
+    {
+     "rule": "lines of the benefits charged = their total",
+     "total": "payslip.benefits.total",
+     "printed": "1,275.25",
+     "computed": "1,804.10",
+     "difference": "-528.85",
+     "agrees": false
+    },
+    {
+     "rule": "compulsory deductions = their total",
+     "total": "payslip.taxes.total",
+     "printed": "5,319.96",
+     "computed": "-10,504.63",
+     "difference": "15,824.59",
+     "agrees": false
+    },
+    {
+     "rule": "employer's contributions = their total",
+     "total": "payslip.funds.employer_total",
+     "printed": "7,587.81",
+     "computed": "6,682.21",
+     "difference": "905.60",
+     "agrees": false
+    },
+    {
+     "rule": "deductions for funds = their total",
+     "total": "payslip.funds.employee_total",
+     "printed": "5,983.39",
+     "computed": "5,270.84",
+     "difference": "712.55",
+     "agrees": false
+    },
+    {
+     "rule": "lines of one section of the payments = its total",
+     "total": "payslip.payment.subtotal[1]",
+     "printed": "5,573.84",
+     "computed": "8,639.20",
+     "difference": "-3,065.36",
+     "agrees": false
+    },
+    {
+     "rule": "employment starts no later than the month paid for",
+     "total": "payslip.employee.start_date",
+     "printed": "start 19/03/19, month 2020-01",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "payslip_g/0005-m1-p2.pdf",
+   "facts": [
+    {
+     "rule": "deductions for obligations = their total",
+     "total": "payslip.obligations.total",
+     "printed": "8,510.64",
+     "computed": "5,820.88",
+     "difference": "2,689.76",
+     "agrees": false
+    },
+    {
+     "rule": "tax units of the months = their total",
+     "total": "payslip.tax_units.total",
+     "printed": "100.00",
+     "computed": "75.00",
+     "difference": "25.00",
+     "agrees": false
+    },
+    {
+     "rule": "the attendance period begins before it ends",
+     "total": "payslip.wage_law_notice.attendance_to",
+     "printed": "20/07/21 to 10/05/22",
+     "agrees": true
+    },
+    {
+     "rule": "the tax assessor's approval begins before it ends",
+     "total": "payslip.tax_approval.until[1]",
+     "printed": "16/08/21 to 19/04/22",
+     "agrees": true
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0250.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0092.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0703.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0447.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0633.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  },
+  {
+   "file": "bank_b/0050.pdf",
+   "facts": [
+    {
+     "rule": "the IBAN's two check digits fit the rest of it",
+     "total": "account_confirmation.iban",
+     "printed": "IL63",
+     "agrees": false
+    }
+   ]
+  }
+ ]
+}

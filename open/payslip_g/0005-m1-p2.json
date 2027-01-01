@@ -1,0 +1,605 @@
+{
+ "format": "specimeta-gov-answers",
+ "version": "1.0",
+ "half": "open",
+ "layout": "payslip_g",
+ "kind": "payslip",
+ "source": "National Digital Agency (Israel), data.gov.il",
+ "source_page": "https://data.gov.il/he/datasets/synthetic/paycheck",
+ "pages": [
+  {
+   "package": "syntheticdata_payrollslip_typeg_package-1_pdf",
+   "file": "0005-m1-p2.pdf",
+   "document": "payslip_g/0005-m1",
+   "page": 2,
+   "tables": {
+    "obligations": {
+     "payslip.obligation.code": "identifier",
+     "payslip.obligation.description": "text",
+     "payslip.obligation.quantity": "decimal",
+     "payslip.obligation.from": "date",
+     "payslip.obligation.period": "decimal",
+     "payslip.obligation.balance": "decimal",
+     "payslip.obligation.cumulative": "decimal",
+     "payslip.obligation.reference": "identifier",
+     "payslip.obligation.amount": "agorot"
+    },
+    "credit_points": {
+     "payslip.credit_points.description": "text",
+     "payslip.credit_points.part": "decimal"
+    },
+    "year_to_date_funds": {
+     "payslip.year_to_date.fund.name": "text",
+     "payslip.year_to_date.fund.base": "agorot",
+     "payslip.year_to_date.fund.contribution": "agorot",
+     "payslip.year_to_date.fund.value": "agorot",
+     "payslip.year_to_date.fund.rate": "percent"
+    },
+    "leave": {
+     "payslip.leave.type": "text",
+     "payslip.leave.annual_quota": "decimal",
+     "payslip.leave.previous_balance": "decimal",
+     "payslip.leave.accrued": "decimal",
+     "payslip.leave.used": "decimal",
+     "payslip.leave.accrued_year": "decimal",
+     "payslip.leave.used_year": "decimal",
+     "payslip.leave.balance": "decimal"
+    },
+    "tax_approvals": {
+     "payslip.tax_approval.from": "date",
+     "payslip.tax_approval.until": "date",
+     "payslip.tax_approval.description": "text"
+    }
+   },
+   "sha256_original": "67ece5bd54ef7d666f871fea7a36f410106a672f81a8a7b0a83cdd6da77a6e26",
+   "fields": [
+    {
+     "field": "payslip.employer.name#2",
+     "name": "payslip.employer.name",
+     "unit": "text",
+     "printed": "יוסף בע\"מ"
+    },
+    {
+     "field": "payslip.period#2",
+     "name": "payslip.period",
+     "unit": "text",
+     "printed": "ינואר"
+    },
+    {
+     "field": "payslip.period_year#2",
+     "name": "payslip.period_year",
+     "unit": "year",
+     "printed": "2020"
+    },
+    {
+     "field": "payslip.obligation.code[1]",
+     "name": "payslip.obligation.code",
+     "unit": "identifier",
+     "printed": "368",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.description[1]",
+     "name": "payslip.obligation.description",
+     "unit": "text",
+     "printed": "השתתפות בקורס",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.quantity[1]",
+     "name": "payslip.obligation.quantity",
+     "unit": "decimal",
+     "printed": "67.24",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.from[1]",
+     "name": "payslip.obligation.from",
+     "unit": "date",
+     "printed": "",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.period[1]",
+     "name": "payslip.obligation.period",
+     "unit": "decimal",
+     "printed": "",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.balance[1]",
+     "name": "payslip.obligation.balance",
+     "unit": "decimal",
+     "printed": "",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.cumulative[1]",
+     "name": "payslip.obligation.cumulative",
+     "unit": "decimal",
+     "printed": "817",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.reference[1]",
+     "name": "payslip.obligation.reference",
+     "unit": "identifier",
+     "printed": "",
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligation.amount[1]",
+     "name": "payslip.obligation.amount",
+     "unit": "agorot",
+     "printed": "5,820.88",
+     "value": 582088,
+     "table": "obligations",
+     "row": 1
+    },
+    {
+     "field": "payslip.obligations.total",
+     "name": "payslip.obligations.total",
+     "unit": "agorot",
+     "printed": "8,510.64",
+     "value": 851064
+    },
+    {
+     "field": "payslip.tax_units.month_01",
+     "name": "payslip.tax_units.month_01",
+     "unit": "count",
+     "printed": ""
+    },
+    {
+     "field": "payslip.tax_units.month_02",
+     "name": "payslip.tax_units.month_02",
+     "unit": "count",
+     "printed": ""
+    },
+    {
+     "field": "payslip.tax_units.month_03",
+     "name": "payslip.tax_units.month_03",
+     "unit": "count",
+     "printed": "25",
+     "value": 25
+    },
+    {
+     "field": "payslip.tax_units.month_04",
+     "name": "payslip.tax_units.month_04",
+     "unit": "count",
+     "printed": "25",
+     "value": 25
+    },
+    {
+     "field": "payslip.tax_units.month_05",
+     "name": "payslip.tax_units.month_05",
+     "unit": "count",
+     "printed": "25",
+     "value": 25
+    },
+    {
+     "field": "payslip.tax_units.month_06",
+     "name": "payslip.tax_units.month_06",
+     "unit": "count",
+     "printed": ""
+    },
+    {
+     "field": "payslip.tax_units.total",
+     "name": "payslip.tax_units.total",
+     "unit": "count",
+     "printed": "100",
+     "value": 100
+    },
+    {
+     "field": "payslip.credit_points.description[1]",
+     "name": "payslip.credit_points.description",
+     "unit": "text",
+     "printed": "הורה לילד",
+     "table": "credit_points",
+     "row": 1
+    },
+    {
+     "field": "payslip.credit_points.part[1]",
+     "name": "payslip.credit_points.part",
+     "unit": "decimal",
+     "printed": "1.75",
+     "table": "credit_points",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.name[1]",
+     "name": "payslip.year_to_date.fund.name",
+     "unit": "text",
+     "printed": "קרן השתלמות",
+     "table": "year_to_date_funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.base[1]",
+     "name": "payslip.year_to_date.fund.base",
+     "unit": "agorot",
+     "printed": "833,631.00",
+     "value": 83363100,
+     "table": "year_to_date_funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.contribution[1]",
+     "name": "payslip.year_to_date.fund.contribution",
+     "unit": "agorot",
+     "printed": "35,266.99",
+     "value": 3526699,
+     "table": "year_to_date_funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.value[1]",
+     "name": "payslip.year_to_date.fund.value",
+     "unit": "agorot",
+     "printed": "19,513.04",
+     "value": 1951304,
+     "table": "year_to_date_funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.rate[1]",
+     "name": "payslip.year_to_date.fund.rate",
+     "unit": "percent",
+     "printed": "11.50",
+     "value": "11.5",
+     "table": "year_to_date_funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.year_to_date.fund.name[2]",
+     "name": "payslip.year_to_date.fund.name",
+     "unit": "text",
+     "printed": "תגמולים לקצבה",
+     "table": "year_to_date_funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.year_to_date.fund.base[2]",
+     "name": "payslip.year_to_date.fund.base",
+     "unit": "agorot",
+     "printed": "848,508.22",
+     "value": 84850822,
+     "table": "year_to_date_funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.year_to_date.fund.contribution[2]",
+     "name": "payslip.year_to_date.fund.contribution",
+     "unit": "agorot",
+     "printed": "27,739.24",
+     "value": 2773924,
+     "table": "year_to_date_funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.year_to_date.fund.value[2]",
+     "name": "payslip.year_to_date.fund.value",
+     "unit": "agorot",
+     "printed": "53,741.09",
+     "value": 5374109,
+     "table": "year_to_date_funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.year_to_date.fund.rate[2]",
+     "name": "payslip.year_to_date.fund.rate",
+     "unit": "percent",
+     "printed": "10.25",
+     "table": "year_to_date_funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.type[1]",
+     "name": "payslip.leave.type",
+     "unit": "text",
+     "printed": "חופשה בשעות",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.annual_quota[1]",
+     "name": "payslip.leave.annual_quota",
+     "unit": "decimal",
+     "printed": "198.85",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.previous_balance[1]",
+     "name": "payslip.leave.previous_balance",
+     "unit": "decimal",
+     "printed": "64.62",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.accrued[1]",
+     "name": "payslip.leave.accrued",
+     "unit": "decimal",
+     "printed": "1.82",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.used[1]",
+     "name": "payslip.leave.used",
+     "unit": "decimal",
+     "printed": "222.40",
+     "value": "222.4",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.accrued_year[1]",
+     "name": "payslip.leave.accrued_year",
+     "unit": "decimal",
+     "printed": "92.73",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.used_year[1]",
+     "name": "payslip.leave.used_year",
+     "unit": "decimal",
+     "printed": "573.23",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.balance[1]",
+     "name": "payslip.leave.balance",
+     "unit": "decimal",
+     "printed": "451.33",
+     "table": "leave",
+     "row": 1
+    },
+    {
+     "field": "payslip.leave.type[2]",
+     "name": "payslip.leave.type",
+     "unit": "text",
+     "printed": "הבראה",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.annual_quota[2]",
+     "name": "payslip.leave.annual_quota",
+     "unit": "decimal",
+     "printed": "6.73",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.previous_balance[2]",
+     "name": "payslip.leave.previous_balance",
+     "unit": "decimal",
+     "printed": "",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.accrued[2]",
+     "name": "payslip.leave.accrued",
+     "unit": "decimal",
+     "printed": "0.96",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.used[2]",
+     "name": "payslip.leave.used",
+     "unit": "decimal",
+     "printed": "0.43",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.accrued_year[2]",
+     "name": "payslip.leave.accrued_year",
+     "unit": "decimal",
+     "printed": "129.93",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.used_year[2]",
+     "name": "payslip.leave.used_year",
+     "unit": "decimal",
+     "printed": "715.07",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.balance[2]",
+     "name": "payslip.leave.balance",
+     "unit": "decimal",
+     "printed": "",
+     "table": "leave",
+     "row": 2
+    },
+    {
+     "field": "payslip.leave.type[3]",
+     "name": "payslip.leave.type",
+     "unit": "text",
+     "printed": "מחלה בשעות",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.annual_quota[3]",
+     "name": "payslip.leave.annual_quota",
+     "unit": "decimal",
+     "printed": "111.97",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.previous_balance[3]",
+     "name": "payslip.leave.previous_balance",
+     "unit": "decimal",
+     "printed": "626.49",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.accrued[3]",
+     "name": "payslip.leave.accrued",
+     "unit": "decimal",
+     "printed": "4.72",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.used[3]",
+     "name": "payslip.leave.used",
+     "unit": "decimal",
+     "printed": "",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.accrued_year[3]",
+     "name": "payslip.leave.accrued_year",
+     "unit": "decimal",
+     "printed": "108.77",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.used_year[3]",
+     "name": "payslip.leave.used_year",
+     "unit": "decimal",
+     "printed": "697.52",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.leave.balance[3]",
+     "name": "payslip.leave.balance",
+     "unit": "decimal",
+     "printed": "102.17",
+     "table": "leave",
+     "row": 3
+    },
+    {
+     "field": "payslip.tax_approval.from[1]",
+     "name": "payslip.tax_approval.from",
+     "unit": "date",
+     "printed": "16/08/21",
+     "value": "2021-08-16",
+     "table": "tax_approvals",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax_approval.until[1]",
+     "name": "payslip.tax_approval.until",
+     "unit": "date",
+     "printed": "19/04/22",
+     "value": "2022-04-19",
+     "table": "tax_approvals",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax_approval.description[1]",
+     "name": "payslip.tax_approval.description",
+     "unit": "text",
+     "printed": "שיעור מס נתון 20% עד ל14110 ש\"ח ושיעור מס 31% מעליו",
+     "table": "tax_approvals",
+     "row": 1
+    },
+    {
+     "field": "payslip.wage_law_notice.attendance_from",
+     "name": "payslip.wage_law_notice.attendance_from",
+     "unit": "date",
+     "printed": "20/07/21",
+     "value": "2021-07-20"
+    },
+    {
+     "field": "payslip.wage_law_notice.attendance_to",
+     "name": "payslip.wage_law_notice.attendance_to",
+     "unit": "date",
+     "printed": "10/05/22",
+     "value": "2022-05-10"
+    },
+    {
+     "field": "payslip.wage_law_notice.scheduled_days",
+     "name": "payslip.wage_law_notice.scheduled_days",
+     "unit": "decimal",
+     "printed": "22"
+    },
+    {
+     "field": "payslip.wage_law_notice.scheduled_hours",
+     "name": "payslip.wage_law_notice.scheduled_hours",
+     "unit": "decimal",
+     "printed": "150.46"
+    },
+    {
+     "field": "payslip.wage_law_notice.days",
+     "name": "payslip.wage_law_notice.days",
+     "unit": "decimal",
+     "printed": "19"
+    },
+    {
+     "field": "payslip.wage_law_notice.hours",
+     "name": "payslip.wage_law_notice.hours",
+     "unit": "decimal",
+     "printed": "116.71"
+    },
+    {
+     "field": "payslip.wage_law_notice.seniority_years",
+     "name": "payslip.wage_law_notice.seniority_years",
+     "unit": "count",
+     "printed": "3",
+     "value": 3
+    },
+    {
+     "field": "payslip.wage_law_notice.seniority_months",
+     "name": "payslip.wage_law_notice.seniority_months",
+     "unit": "count",
+     "printed": "10",
+     "value": 10
+    },
+    {
+     "field": "payslip.wage_law_notice.pension_salary",
+     "name": "payslip.wage_law_notice.pension_salary",
+     "unit": "agorot",
+     "printed": "1,788.21",
+     "value": 178821
+    },
+    {
+     "field": "payslip.wage_law_notice.disability_salary",
+     "name": "payslip.wage_law_notice.disability_salary",
+     "unit": "agorot",
+     "printed": "33,877.90",
+     "value": 3387790
+    },
+    {
+     "field": "payslip.wage_law_notice.study_fund_salary",
+     "name": "payslip.wage_law_notice.study_fund_salary",
+     "unit": "agorot",
+     "printed": "27,381.83",
+     "value": 2738183
+    },
+    {
+     "field": "payslip.wage_law_notice.deductions_total",
+     "name": "payslip.wage_law_notice.deductions_total",
+     "unit": "agorot",
+     "printed": "18,428.92",
+     "value": 1842892
+    }
+   ]
+  }
+ ]
+}

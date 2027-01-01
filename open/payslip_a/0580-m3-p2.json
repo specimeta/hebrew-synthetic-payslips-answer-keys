@@ -1,0 +1,959 @@
+{
+ "format": "specimeta-gov-answers",
+ "version": "1.0",
+ "half": "open",
+ "layout": "payslip_a",
+ "kind": "payslip",
+ "source": "National Digital Agency (Israel), data.gov.il",
+ "source_page": "https://data.gov.il/he/datasets/synthetic/paycheck",
+ "pages": [
+  {
+   "package": "syntheticdata_payrollslip_typea_package-3_pdf",
+   "file": "0580-m3-p2.pdf",
+   "document": "payslip_a/0580-m3",
+   "page": 2,
+   "tables": {
+    "differences": {
+     "payslip.difference.code": "identifier",
+     "payslip.difference.description": "text",
+     "payslip.difference.department": "identifier",
+     "payslip.difference.information": "text",
+     "payslip.difference.amount": "agorot"
+    },
+    "funds": {
+     "payslip.fund.code": "identifier",
+     "payslip.fund.name": "text",
+     "payslip.fund.base": "agorot",
+     "payslip.fund.employee_rate": "percent",
+     "payslip.fund.employee": "agorot",
+     "payslip.fund.employer_rate": "percent",
+     "payslip.fund.employer": "agorot",
+     "payslip.fund.severance_rate": "percent",
+     "payslip.fund.severance": "agorot",
+     "payslip.fund.disability_rate": "percent",
+     "payslip.fund.disability": "agorot",
+     "payslip.fund.employer_total": "agorot"
+    },
+    "taxes": {
+     "payslip.tax.description": "text",
+     "payslip.tax.gross_year": "agorot",
+     "payslip.tax.gross_month": "agorot",
+     "payslip.tax.contribution": "agorot",
+     "payslip.tax.amount": "agorot"
+    }
+   },
+   "sha256_original": "a0d446a1e2b0a40e48a0694c2ed2a6dde938842467de0a7349e023ea7f648f65",
+   "fields": [
+    {
+     "field": "payslip.employee.name#2",
+     "name": "payslip.employee.name",
+     "unit": "text",
+     "printed": "פישמן יובל"
+    },
+    {
+     "field": "payslip.employee.id_number#2",
+     "name": "payslip.employee.id_number",
+     "unit": "id",
+     "printed": "821631785"
+    },
+    {
+     "field": "payslip.employee.department#2",
+     "name": "payslip.employee.department",
+     "unit": "text",
+     "printed": "2717141 הנדסה"
+    },
+    {
+     "field": "payslip.employer.withholding_file#2",
+     "name": "payslip.employer.withholding_file",
+     "unit": "id",
+     "printed": "419948856"
+    },
+    {
+     "field": "payslip.employer.company_number#2",
+     "name": "payslip.employer.company_number",
+     "unit": "identifier",
+     "printed": ""
+    },
+    {
+     "field": "payslip.employer.number#2",
+     "name": "payslip.employer.number",
+     "unit": "identifier",
+     "printed": "58"
+    },
+    {
+     "field": "payslip.employer.name#2",
+     "name": "payslip.employer.name",
+     "unit": "text",
+     "printed": "אלון-אשר"
+    },
+    {
+     "field": "payslip.employer.city#2",
+     "name": "payslip.employer.city",
+     "unit": "address",
+     "printed": "טל-אל"
+    },
+    {
+     "field": "payslip.period#2",
+     "name": "payslip.period",
+     "unit": "text",
+     "printed": "אוגוסט"
+    },
+    {
+     "field": "payslip.period_year#2",
+     "name": "payslip.period_year",
+     "unit": "year",
+     "printed": "2017"
+    },
+    {
+     "field": "payslip.year_to_date.pension_deduction",
+     "name": "payslip.year_to_date.pension_deduction",
+     "unit": "agorot",
+     "printed": "69,808.58",
+     "value": 6980858
+    },
+    {
+     "field": "payslip.year_to_date.gross_pay",
+     "name": "payslip.year_to_date.gross_pay",
+     "unit": "agorot",
+     "printed": "23,744.04",
+     "value": 2374404
+    },
+    {
+     "field": "payslip.year_to_date.section_47.gross",
+     "name": "payslip.year_to_date.section_47.gross",
+     "unit": "agorot",
+     "printed": "48,603.18",
+     "value": 4860318
+    },
+    {
+     "field": "payslip.year_to_date.income_tax",
+     "name": "payslip.year_to_date.income_tax",
+     "unit": "agorot",
+     "printed": "127,837.63",
+     "value": 12783763
+    },
+    {
+     "field": "payslip.year_to_date.national_insurance",
+     "name": "payslip.year_to_date.national_insurance",
+     "unit": "agorot",
+     "printed": "110,857.23",
+     "value": 11085723
+    },
+    {
+     "field": "payslip.year_to_date.health_insurance",
+     "name": "payslip.year_to_date.health_insurance",
+     "unit": "agorot",
+     "printed": "69,908.82",
+     "value": 6990882
+    },
+    {
+     "field": "payslip.year_to_date.insured_pay",
+     "name": "payslip.year_to_date.insured_pay",
+     "unit": "agorot",
+     "printed": "27,771.85",
+     "value": 2777185
+    },
+    {
+     "field": "payslip.year_to_date.exempt_severance",
+     "name": "payslip.year_to_date.exempt_severance",
+     "unit": "agorot",
+     "printed": "36,001.66",
+     "value": 3600166
+    },
+    {
+     "field": "payslip.difference.code[1]",
+     "name": "payslip.difference.code",
+     "unit": "identifier",
+     "printed": "725",
+     "table": "differences",
+     "row": 1
+    },
+    {
+     "field": "payslip.difference.description[1]",
+     "name": "payslip.difference.description",
+     "unit": "text",
+     "printed": "גילום תשלום שנתיים",
+     "table": "differences",
+     "row": 1
+    },
+    {
+     "field": "payslip.difference.department[1]",
+     "name": "payslip.difference.department",
+     "unit": "identifier",
+     "printed": "0",
+     "table": "differences",
+     "row": 1
+    },
+    {
+     "field": "payslip.difference.information[1]",
+     "name": "payslip.difference.information",
+     "unit": "text",
+     "printed": "הפרש",
+     "table": "differences",
+     "row": 1
+    },
+    {
+     "field": "payslip.difference.amount[1]",
+     "name": "payslip.difference.amount",
+     "unit": "agorot",
+     "printed": "-9,216.56",
+     "value": -921656,
+     "table": "differences",
+     "row": 1
+    },
+    {
+     "field": "payslip.differences.total",
+     "name": "payslip.differences.total",
+     "unit": "agorot",
+     "printed": "7,056.31",
+     "value": 705631
+    },
+    {
+     "field": "payslip.fund.code[1]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "2",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.name[1]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "דמי חבר",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.base[1]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.employee_rate[1]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.employee[1]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "281.98",
+     "value": 28198,
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.employer_rate[1]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.employer[1]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.severance_rate[1]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.severance[1]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.disability_rate[1]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.disability[1]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.employer_total[1]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 1
+    },
+    {
+     "field": "payslip.fund.code[2]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "20",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.name[2]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "מס ועד כללי",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.base[2]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.employee_rate[2]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "1.1",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.employee[2]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "58.34",
+     "value": 5834,
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.employer_rate[2]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.employer[2]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.severance_rate[2]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.severance[2]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.disability_rate[2]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.disability[2]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.employer_total[2]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 2
+    },
+    {
+     "field": "payslip.fund.code[3]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "4",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.name[3]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "מגדל פנסיה אגח",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.base[3]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "13211",
+     "value": 1321100,
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.employee_rate[3]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "6.6",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.employee[3]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "89.51",
+     "value": 8951,
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.employer_rate[3]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "1.1",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.employer[3]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.severance_rate[3]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "9.1",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.severance[3]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "918.69",
+     "value": 91869,
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.disability_rate[3]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.disability[3]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.employer_total[3]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "2,537.79",
+     "value": 253779,
+     "table": "funds",
+     "row": 3
+    },
+    {
+     "field": "payslip.fund.code[4]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "98",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.name[4]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "מגדל פנסיה פאס",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.base[4]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "1047",
+     "value": 104700,
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.employee_rate[4]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "4.4",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.employee[4]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "78.47",
+     "value": 7847,
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.employer_rate[4]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "1.7",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.employer[4]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "211.03",
+     "value": 21103,
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.severance_rate[4]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "3.3",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.severance[4]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.disability_rate[4]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.disability[4]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.employer_total[4]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "550.18",
+     "value": 55018,
+     "table": "funds",
+     "row": 4
+    },
+    {
+     "field": "payslip.fund.code[5]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "5",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.name[5]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "מגדל מבטח יותר",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.base[5]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "1867",
+     "value": 186700,
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.employee_rate[5]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "6.2",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.employee[5]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "69.81",
+     "value": 6981,
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.employer_rate[5]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.employer[5]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.severance_rate[5]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.severance[5]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.disability_rate[5]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.disability[5]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.employer_total[5]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "873.38",
+     "value": 87338,
+     "table": "funds",
+     "row": 5
+    },
+    {
+     "field": "payslip.fund.code[6]",
+     "name": "payslip.fund.code",
+     "unit": "identifier",
+     "printed": "15",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.name[6]",
+     "name": "payslip.fund.name",
+     "unit": "text",
+     "printed": "מגדל השתל מניות",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.base[6]",
+     "name": "payslip.fund.base",
+     "unit": "agorot",
+     "printed": "3218",
+     "value": 321800,
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.employee_rate[6]",
+     "name": "payslip.fund.employee_rate",
+     "unit": "percent",
+     "printed": "0.5",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.employee[6]",
+     "name": "payslip.fund.employee",
+     "unit": "agorot",
+     "printed": "82.12",
+     "value": 8212,
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.employer_rate[6]",
+     "name": "payslip.fund.employer_rate",
+     "unit": "percent",
+     "printed": "0.8",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.employer[6]",
+     "name": "payslip.fund.employer",
+     "unit": "agorot",
+     "printed": "570.86",
+     "value": 57086,
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.severance_rate[6]",
+     "name": "payslip.fund.severance_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.severance[6]",
+     "name": "payslip.fund.severance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.disability_rate[6]",
+     "name": "payslip.fund.disability_rate",
+     "unit": "percent",
+     "printed": "",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.disability[6]",
+     "name": "payslip.fund.disability",
+     "unit": "agorot",
+     "printed": "",
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.fund.employer_total[6]",
+     "name": "payslip.fund.employer_total",
+     "unit": "agorot",
+     "printed": "433.97",
+     "value": 43397,
+     "table": "funds",
+     "row": 6
+    },
+    {
+     "field": "payslip.funds.employee_total",
+     "name": "payslip.funds.employee_total",
+     "unit": "agorot",
+     "printed": "4,100.91",
+     "value": 410091
+    },
+    {
+     "field": "payslip.funds.employer_total",
+     "name": "payslip.funds.employer_total",
+     "unit": "agorot",
+     "printed": "4,935.32",
+     "value": 493532
+    },
+    {
+     "field": "payslip.tax.description[1]",
+     "name": "payslip.tax.description",
+     "unit": "text",
+     "printed": "מס הכנסה",
+     "table": "taxes",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax.gross_year[1]",
+     "name": "payslip.tax.gross_year",
+     "unit": "agorot",
+     "printed": "1,937,741",
+     "value": 193774100,
+     "table": "taxes",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax.gross_month[1]",
+     "name": "payslip.tax.gross_month",
+     "unit": "agorot",
+     "printed": "23,296",
+     "value": 2329600,
+     "table": "taxes",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax.contribution[1]",
+     "name": "payslip.tax.contribution",
+     "unit": "agorot",
+     "printed": "",
+     "table": "taxes",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax.amount[1]",
+     "name": "payslip.tax.amount",
+     "unit": "agorot",
+     "printed": "2,967",
+     "value": 296700,
+     "table": "taxes",
+     "row": 1
+    },
+    {
+     "field": "payslip.tax.description[2]",
+     "name": "payslip.tax.description",
+     "unit": "text",
+     "printed": "ביטוח לאומי",
+     "table": "taxes",
+     "row": 2
+    },
+    {
+     "field": "payslip.tax.gross_year[2]",
+     "name": "payslip.tax.gross_year",
+     "unit": "agorot",
+     "printed": "2,228,636",
+     "value": 222863600,
+     "table": "taxes",
+     "row": 2
+    },
+    {
+     "field": "payslip.tax.gross_month[2]",
+     "name": "payslip.tax.gross_month",
+     "unit": "agorot",
+     "printed": "13,300",
+     "value": 1330000,
+     "table": "taxes",
+     "row": 2
+    },
+    {
+     "field": "payslip.tax.contribution[2]",
+     "name": "payslip.tax.contribution",
+     "unit": "agorot",
+     "printed": "199",
+     "value": 19900,
+     "table": "taxes",
+     "row": 2
+    },
+    {
+     "field": "payslip.tax.amount[2]",
+     "name": "payslip.tax.amount",
+     "unit": "agorot",
+     "printed": "7,686",
+     "value": 768600,
+     "table": "taxes",
+     "row": 2
+    },
+    {
+     "field": "payslip.tax.description[3]",
+     "name": "payslip.tax.description",
+     "unit": "text",
+     "printed": "מס בריאות",
+     "table": "taxes",
+     "row": 3
+    },
+    {
+     "field": "payslip.tax.gross_year[3]",
+     "name": "payslip.tax.gross_year",
+     "unit": "agorot",
+     "printed": "681,714",
+     "value": 68171400,
+     "table": "taxes",
+     "row": 3
+    },
+    {
+     "field": "payslip.tax.gross_month[3]",
+     "name": "payslip.tax.gross_month",
+     "unit": "agorot",
+     "printed": "2,053",
+     "value": 205300,
+     "table": "taxes",
+     "row": 3
+    },
+    {
+     "field": "payslip.tax.contribution[3]",
+     "name": "payslip.tax.contribution",
+     "unit": "agorot",
+     "printed": "102",
+     "value": 10200,
+     "table": "taxes",
+     "row": 3
+    },
+    {
+     "field": "payslip.tax.amount[3]",
+     "name": "payslip.tax.amount",
+     "unit": "agorot",
+     "printed": "5,366",
+     "value": 536600,
+     "table": "taxes",
+     "row": 3
+    },
+    {
+     "field": "payslip.taxes.total",
+     "name": "payslip.taxes.total",
+     "unit": "agorot",
+     "printed": "1,149.00",
+     "value": 114900
+    }
+   ]
+  }
+ ]
+}

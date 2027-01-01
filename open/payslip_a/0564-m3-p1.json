@@ -1,0 +1,2606 @@
+{
+ "format": "specimeta-gov-answers",
+ "version": "1.0",
+ "half": "open",
+ "layout": "payslip_a",
+ "kind": "payslip",
+ "source": "National Digital Agency (Israel), data.gov.il",
+ "source_page": "https://data.gov.il/he/datasets/synthetic/paycheck",
+ "pages": [
+  {
+   "package": "syntheticdata_payrollslip_typea_package-3_pdf",
+   "file": "0564-m3-p1.pdf",
+   "document": "payslip_a/0564-m3",
+   "page": 1,
+   "tables": {
+    "payments": {
+     "payslip.payment.section": "text",
+     "payslip.payment.code": "identifier",
+     "payslip.payment.description": "text",
+     "payslip.payment.department": "identifier",
+     "payslip.payment.quantity": "decimal",
+     "payslip.payment.percent": "percent",
+     "payslip.payment.rate": "decimal",
+     "payslip.payment.balance": "agorot",
+     "payslip.payment.information": "text",
+     "payslip.payment.amount": "agorot"
+    },
+    "benefits": {
+     "payslip.benefit.code": "identifier",
+     "payslip.benefit.description": "text",
+     "payslip.benefit.department": "identifier",
+     "payslip.benefit.value": "agorot"
+    },
+    "seniority": {
+     "payslip.seniority.scale": "text",
+     "payslip.seniority.department": "identifier",
+     "payslip.seniority.type": "text",
+     "payslip.seniority.years": "decimal"
+    },
+    "rates": {
+     "payslip.salary_rate.description": "text",
+     "payslip.salary_rate.divisor": "decimal",
+     "payslip.salary_rate.amount": "agorot"
+    }
+   },
+   "sha256_original": "74e62845f82deb956f0e41e2c782c053a159c745096b94a8493afa6c594f5484",
+   "fields": [
+    {
+     "field": "payslip.employer.name",
+     "name": "payslip.employer.name",
+     "unit": "text",
+     "printed": "הרוש-עומר"
+    },
+    {
+     "field": "payslip.employer.street",
+     "name": "payslip.employer.street",
+     "unit": "address",
+     "printed": "ברגמן אליעזר 24"
+    },
+    {
+     "field": "payslip.employer.city",
+     "name": "payslip.employer.city",
+     "unit": "address",
+     "printed": "חשמונאים"
+    },
+    {
+     "field": "payslip.employer.number",
+     "name": "payslip.employer.number",
+     "unit": "identifier",
+     "printed": "42"
+    },
+    {
+     "field": "payslip.employer.withholding_file",
+     "name": "payslip.employer.withholding_file",
+     "unit": "id",
+     "printed": "727188959"
+    },
+    {
+     "field": "payslip.employer.company_number",
+     "name": "payslip.employer.company_number",
+     "unit": "identifier",
+     "printed": ""
+    },
+    {
+     "field": "payslip.employer.national_insurance_file",
+     "name": "payslip.employer.national_insurance_file",
+     "unit": "file11",
+     "printed": "72718895900"
+    },
+    {
+     "field": "payslip.employee.department",
+     "name": "payslip.employee.department",
+     "unit": "text",
+     "printed": "2997654 שירות שותפים"
+    },
+    {
+     "field": "payslip.period",
+     "name": "payslip.period",
+     "unit": "text",
+     "printed": "יוני"
+    },
+    {
+     "field": "payslip.period_year",
+     "name": "payslip.period_year",
+     "unit": "year",
+     "printed": "2014"
+    },
+    {
+     "field": "payslip.number",
+     "name": "payslip.number",
+     "unit": "identifier",
+     "printed": "1683"
+    },
+    {
+     "field": "payslip.employee.name",
+     "name": "payslip.employee.name",
+     "unit": "text",
+     "printed": "גרוס מוסטפא"
+    },
+    {
+     "field": "payslip.employee.street",
+     "name": "payslip.employee.street",
+     "unit": "address",
+     "printed": "מבוא הזיתים 84"
+    },
+    {
+     "field": "payslip.employee.city",
+     "name": "payslip.employee.city",
+     "unit": "address",
+     "printed": "גבעת כ\"ח"
+    },
+    {
+     "field": "payslip.employee.postcode",
+     "name": "payslip.employee.postcode",
+     "unit": "identifier",
+     "printed": "7966622"
+    },
+    {
+     "field": "payslip.employer.return_address",
+     "name": "payslip.employer.return_address",
+     "unit": "address",
+     "printed": "הרוש-עומר , ברגמן אליעזר 24 חשמונאים - יח' 2997654 שירות שותפים"
+    },
+    {
+     "field": "payslip.summary.gross_pay",
+     "name": "payslip.summary.gross_pay",
+     "unit": "agorot",
+     "printed": "14,976.35",
+     "value": 1497635
+    },
+    {
+     "field": "payslip.summary.taxes",
+     "name": "payslip.summary.taxes",
+     "unit": "agorot",
+     "printed": "5,840.78",
+     "value": 584078
+    },
+    {
+     "field": "payslip.summary.other_deductions",
+     "name": "payslip.summary.other_deductions",
+     "unit": "agorot",
+     "printed": ""
+    },
+    {
+     "field": "payslip.net_payable",
+     "name": "payslip.net_payable",
+     "unit": "agorot",
+     "printed": "9,135.57",
+     "value": 913557
+    },
+    {
+     "field": "payslip.position.component",
+     "name": "payslip.position.component",
+     "unit": "text",
+     "printed": "עבודה"
+    },
+    {
+     "field": "payslip.position.department",
+     "name": "payslip.position.department",
+     "unit": "identifier",
+     "printed": "2997654"
+    },
+    {
+     "field": "payslip.employment.scale",
+     "name": "payslip.employment.scale",
+     "unit": "text",
+     "printed": "עו\"ד"
+    },
+    {
+     "field": "payslip.employment.grade",
+     "name": "payslip.employment.grade",
+     "unit": "text",
+     "printed": "מ.א"
+    },
+    {
+     "field": "payslip.employment.level",
+     "name": "payslip.employment.level",
+     "unit": "text",
+     "printed": "ז"
+    },
+    {
+     "field": "payslip.position.actual_hours",
+     "name": "payslip.position.actual_hours",
+     "unit": "decimal",
+     "printed": ""
+    },
+    {
+     "field": "payslip.position.base",
+     "name": "payslip.position.base",
+     "unit": "decimal",
+     "printed": "88"
+    },
+    {
+     "field": "payslip.position.unlabeled",
+     "name": "payslip.position.unlabeled",
+     "unit": "decimal",
+     "printed": "88.0",
+     "value": "88"
+    },
+    {
+     "field": "payslip.position.seniority_army",
+     "name": "payslip.position.seniority_army",
+     "unit": "decimal",
+     "printed": "11.70",
+     "value": "11.7"
+    },
+    {
+     "field": "payslip.position.seniority_recognized",
+     "name": "payslip.position.seniority_recognized",
+     "unit": "decimal",
+     "printed": "61.50",
+     "value": "61.5"
+    },
+    {
+     "field": "payslip.position.seniority_work",
+     "name": "payslip.position.seniority_work",
+     "unit": "decimal",
+     "printed": "130.80",
+     "value": "130.8"
+    },
+    {
+     "field": "payslip.position.supplement_special",
+     "name": "payslip.position.supplement_special",
+     "unit": "decimal",
+     "printed": ""
+    },
+    {
+     "field": "payslip.position.supplement_cost_of_living",
+     "name": "payslip.position.supplement_cost_of_living",
+     "unit": "decimal",
+     "printed": ""
+    },
+    {
+     "field": "payslip.position.supplement_balancing",
+     "name": "payslip.position.supplement_balancing",
+     "unit": "decimal",
+     "printed": ""
+    },
+    {
+     "field": "payslip.position.supplement_percent",
+     "name": "payslip.position.supplement_percent",
+     "unit": "decimal",
+     "printed": "109.80",
+     "value": "109.8"
+    },
+    {
+     "field": "payslip.position.supplement_seniority",
+     "name": "payslip.position.supplement_seniority",
+     "unit": "decimal",
+     "printed": "693"
+    },
+    {
+     "field": "payslip.position.base_pay",
+     "name": "payslip.position.base_pay",
+     "unit": "agorot",
+     "printed": "18,909.21",
+     "value": 1890921
+    },
+    {
+     "field": "payslip.position.pay",
+     "name": "payslip.position.pay",
+     "unit": "agorot",
+     "printed": "35,030.52",
+     "value": 3503052
+    },
+    {
+     "field": "payslip.fixed_salary.total",
+     "name": "payslip.fixed_salary.total",
+     "unit": "agorot",
+     "printed": "29,200.42",
+     "value": 2920042
+    },
+    {
+     "field": "payslip.payment.section[1]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.code[1]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "560",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.description[1]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת באחוזים",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.department[1]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.quantity[1]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.percent[1]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "66.86",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.rate[1]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.balance[1]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.information[1]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "זמני",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.amount[1]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 1
+    },
+    {
+     "field": "payslip.payment.section[2]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.code[2]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "335",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.description[2]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת - 2010",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.department[2]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.quantity[2]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "3.00",
+     "value": "3",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.percent[2]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "84.78",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.rate[2]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.balance[2]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "636.61",
+     "value": 63661,
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.information[2]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.amount[2]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 2
+    },
+    {
+     "field": "payslip.payment.section[3]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.code[3]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "182",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.description[3]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת שקלית - 2012",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.department[3]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.quantity[3]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.percent[3]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "12.31",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.rate[3]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.balance[3]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.information[3]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "קבוע",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.amount[3]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 3
+    },
+    {
+     "field": "payslip.payment.section[4]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.code[4]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "915",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.description[4]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "הסכם שכר - 2016",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.department[4]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.quantity[4]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.percent[4]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.rate[4]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.balance[4]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "5,562.65",
+     "value": 556265,
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.information[4]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.amount[4]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "1,123.43",
+     "value": 112343,
+     "table": "payments",
+     "row": 4
+    },
+    {
+     "field": "payslip.payment.section[5]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.code[5]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "642",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.description[5]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת - 2010",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.department[5]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.quantity[5]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.percent[5]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "10.25",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.rate[5]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.balance[5]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "9,184.93",
+     "value": 918493,
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.information[5]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.amount[5]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 5
+    },
+    {
+     "field": "payslip.payment.section[6]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.code[6]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "201",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.description[6]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת אחוזית - 2000",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.department[6]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.quantity[6]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "1.50",
+     "value": "1.5",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.percent[6]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "72.20",
+     "value": "72.2",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.rate[6]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.balance[6]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "3,496.79",
+     "value": 349679,
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.information[6]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.amount[6]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 6
+    },
+    {
+     "field": "payslip.payment.section[7]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.code[7]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "287",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.description[7]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת - 2009",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.department[7]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.quantity[7]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "4.50",
+     "value": "4.5",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.percent[7]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.rate[7]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.balance[7]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "2,966.73",
+     "value": 296673,
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.information[7]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "זמני",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.amount[7]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 7
+    },
+    {
+     "field": "payslip.payment.section[8]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.code[8]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "559",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.description[8]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת - 2002",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.department[8]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.quantity[8]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "5.80",
+     "value": "5.8",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.percent[8]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "47.62",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.rate[8]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.balance[8]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.information[8]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.amount[8]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 8
+    },
+    {
+     "field": "payslip.payment.section[9]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.code[9]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "61",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.description[9]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת באחוזים",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.department[9]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.quantity[9]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "1.80",
+     "value": "1.8",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.percent[9]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "71.33",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.rate[9]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.balance[9]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.information[9]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.amount[9]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 9
+    },
+    {
+     "field": "payslip.payment.section[10]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תוספות פנסיוניות לבסיס",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.code[10]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "891",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.description[10]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תוספת - 2021",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.department[10]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.quantity[10]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.percent[10]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "36.27",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.rate[10]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.balance[10]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.information[10]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.amount[10]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 10
+    },
+    {
+     "field": "payslip.payment.section[11]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.code[11]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "984",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.description[11]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "תן ביס",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.department[11]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.quantity[11]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.percent[11]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "94.60",
+     "value": "94.6",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.rate[11]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.balance[11]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.information[11]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "קבוע",
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.amount[11]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "1,485.07",
+     "value": 148507,
+     "table": "payments",
+     "row": 11
+    },
+    {
+     "field": "payslip.payment.section[12]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.code[12]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "647",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.description[12]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "בונוס רבעוני",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.department[12]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.quantity[12]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "6.80",
+     "value": "6.8",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.percent[12]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "25.41",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.rate[12]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.balance[12]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.information[12]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.amount[12]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "315.57",
+     "value": 31557,
+     "table": "payments",
+     "row": 12
+    },
+    {
+     "field": "payslip.payment.section[13]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.code[13]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "829",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.description[13]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "ביטוח רכב חובה",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.department[13]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.quantity[13]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "6.10",
+     "value": "6.1",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.percent[13]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.rate[13]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.balance[13]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "8,223.94",
+     "value": 822394,
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.information[13]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "זמני",
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.amount[13]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "405.62",
+     "value": 40562,
+     "table": "payments",
+     "row": 13
+    },
+    {
+     "field": "payslip.payment.section[14]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.code[14]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "423",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.description[14]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "אגרת רישוי-נטו",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.department[14]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.quantity[14]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.percent[14]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "143.19",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.rate[14]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.balance[14]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.information[14]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.amount[14]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "1,616.37",
+     "value": 161637,
+     "table": "payments",
+     "row": 14
+    },
+    {
+     "field": "payslip.payment.section[15]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.code[15]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "448",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.description[15]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "ביגוד שנתי רמה5",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.department[15]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.quantity[15]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.percent[15]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.rate[15]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.balance[15]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.information[15]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.amount[15]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "202.95",
+     "value": 20295,
+     "table": "payments",
+     "row": 15
+    },
+    {
+     "field": "payslip.payment.section[16]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.code[16]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "797",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.description[16]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "נסיעות",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.department[16]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.quantity[16]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.percent[16]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "51.49",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.rate[16]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "55.30",
+     "value": "55.3",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.balance[16]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.information[16]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "קבוע",
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.amount[16]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "2,009.33",
+     "value": 200933,
+     "table": "payments",
+     "row": 16
+    },
+    {
+     "field": "payslip.payment.section[17]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.code[17]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "685",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.description[17]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "בונוס חודשי",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.department[17]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.quantity[17]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "2.00",
+     "value": "2",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.percent[17]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "82.57",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.rate[17]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.balance[17]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.information[17]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "קבוע",
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.amount[17]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "2,222.29",
+     "value": 222229,
+     "table": "payments",
+     "row": 17
+    },
+    {
+     "field": "payslip.payment.section[18]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "החזר הוצאות",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.code[18]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "618",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.description[18]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "ביגוד שנתי רמה8",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.department[18]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.quantity[18]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.percent[18]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.rate[18]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.balance[18]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.information[18]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "זמני",
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.amount[18]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "764.04",
+     "value": 76404,
+     "table": "payments",
+     "row": 18
+    },
+    {
+     "field": "payslip.payment.section[19]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תשלומים נוספים",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.code[19]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "565",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.description[19]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "גילום תשלום שנתיים",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.department[19]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.quantity[19]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.percent[19]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.rate[19]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.balance[19]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.information[19]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.amount[19]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "10,432.88",
+     "value": 1043288,
+     "table": "payments",
+     "row": 19
+    },
+    {
+     "field": "payslip.payment.section[20]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "תשלומים נוספים",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.code[20]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "664",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.description[20]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "החזר חוב",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.department[20]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.quantity[20]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.percent[20]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.rate[20]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.balance[20]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.information[20]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "",
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.amount[20]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "-4,906.65",
+     "value": -490665,
+     "table": "payments",
+     "row": 20
+    },
+    {
+     "field": "payslip.payment.section[21]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "רכיבי עבודה נוספת",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.code[21]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "117",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.description[21]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "שעות נוספות",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.department[21]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.quantity[21]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "5.70",
+     "value": "5.7",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.percent[21]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.rate[21]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.balance[21]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.information[21]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "קבוע",
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.amount[21]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "1,490.50",
+     "value": 149050,
+     "table": "payments",
+     "row": 21
+    },
+    {
+     "field": "payslip.payment.section[22]",
+     "name": "payslip.payment.section",
+     "unit": "text",
+     "printed": "רכיבי עבודה נוספת",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.code[22]",
+     "name": "payslip.payment.code",
+     "unit": "identifier",
+     "printed": "470",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.description[22]",
+     "name": "payslip.payment.description",
+     "unit": "text",
+     "printed": "שעות נוספות",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.department[22]",
+     "name": "payslip.payment.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.quantity[22]",
+     "name": "payslip.payment.quantity",
+     "unit": "decimal",
+     "printed": "9.60",
+     "value": "9.6",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.percent[22]",
+     "name": "payslip.payment.percent",
+     "unit": "percent",
+     "printed": "14.91",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.rate[22]",
+     "name": "payslip.payment.rate",
+     "unit": "decimal",
+     "printed": "",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.balance[22]",
+     "name": "payslip.payment.balance",
+     "unit": "agorot",
+     "printed": "",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.information[22]",
+     "name": "payslip.payment.information",
+     "unit": "text",
+     "printed": "זמני",
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.payment.amount[22]",
+     "name": "payslip.payment.amount",
+     "unit": "agorot",
+     "printed": "2,222.18",
+     "value": 222218,
+     "table": "payments",
+     "row": 22
+    },
+    {
+     "field": "payslip.benefit.code[1]",
+     "name": "payslip.benefit.code",
+     "unit": "identifier",
+     "printed": "103",
+     "table": "benefits",
+     "row": 1
+    },
+    {
+     "field": "payslip.benefit.description[1]",
+     "name": "payslip.benefit.description",
+     "unit": "text",
+     "printed": "הפרשים חייבים במס",
+     "table": "benefits",
+     "row": 1
+    },
+    {
+     "field": "payslip.benefit.department[1]",
+     "name": "payslip.benefit.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "benefits",
+     "row": 1
+    },
+    {
+     "field": "payslip.benefit.value[1]",
+     "name": "payslip.benefit.value",
+     "unit": "agorot",
+     "printed": "7,776.66",
+     "value": 777666,
+     "table": "benefits",
+     "row": 1
+    },
+    {
+     "field": "payslip.benefit.code[2]",
+     "name": "payslip.benefit.code",
+     "unit": "identifier",
+     "printed": "861",
+     "table": "benefits",
+     "row": 2
+    },
+    {
+     "field": "payslip.benefit.description[2]",
+     "name": "payslip.benefit.description",
+     "unit": "text",
+     "printed": "מתנות לחישוב מס",
+     "table": "benefits",
+     "row": 2
+    },
+    {
+     "field": "payslip.benefit.department[2]",
+     "name": "payslip.benefit.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "benefits",
+     "row": 2
+    },
+    {
+     "field": "payslip.benefit.value[2]",
+     "name": "payslip.benefit.value",
+     "unit": "agorot",
+     "printed": "5,329.73",
+     "value": 532973,
+     "table": "benefits",
+     "row": 2
+    },
+    {
+     "field": "payslip.payments.pensionable_total",
+     "name": "payslip.payments.pensionable_total",
+     "unit": "agorot",
+     "printed": "14,887.96",
+     "value": 1488796
+    },
+    {
+     "field": "payslip.payments.expenses_total",
+     "name": "payslip.payments.expenses_total",
+     "unit": "agorot",
+     "printed": "9,310.66",
+     "value": 931066
+    },
+    {
+     "field": "payslip.payments.additional_total",
+     "name": "payslip.payments.additional_total",
+     "unit": "agorot",
+     "printed": "1,062.62",
+     "value": 106262
+    },
+    {
+     "field": "payslip.payments.overtime_total",
+     "name": "payslip.payments.overtime_total",
+     "unit": "agorot",
+     "printed": "6,649.73",
+     "value": 664973
+    },
+    {
+     "field": "payslip.benefits.total",
+     "name": "payslip.benefits.total",
+     "unit": "agorot",
+     "printed": "-3,117.32",
+     "value": -311732
+    },
+    {
+     "field": "payslip.employee.id_number",
+     "name": "payslip.employee.id_number",
+     "unit": "id",
+     "printed": "980337034"
+    },
+    {
+     "field": "payslip.employee.birth_date",
+     "name": "payslip.employee.birth_date",
+     "unit": "date",
+     "printed": "29/09/1984",
+     "value": "1984-09-29"
+    },
+    {
+     "field": "payslip.employee.start_date",
+     "name": "payslip.employee.start_date",
+     "unit": "date",
+     "printed": "14/05/2006",
+     "value": "2006-05-14"
+    },
+    {
+     "field": "payslip.employee.position_since",
+     "name": "payslip.employee.position_since",
+     "unit": "date",
+     "printed": "04/05/2019",
+     "value": "2019-05-04"
+    },
+    {
+     "field": "payslip.pension_gross",
+     "name": "payslip.pension_gross",
+     "unit": "agorot",
+     "printed": "14,887.96",
+     "value": 1488796
+    },
+    {
+     "field": "payslip.employee.income_tax_status",
+     "name": "payslip.employee.income_tax_status",
+     "unit": "text",
+     "printed": "רגיל"
+    },
+    {
+     "field": "payslip.employee.marital_status",
+     "name": "payslip.employee.marital_status",
+     "unit": "text",
+     "printed": "גרוש/ה"
+    },
+    {
+     "field": "payslip.employee.spouse_income",
+     "name": "payslip.employee.spouse_income",
+     "unit": "text",
+     "printed": "כן"
+    },
+    {
+     "field": "payslip.employee.national_insurance_status",
+     "name": "payslip.employee.national_insurance_status",
+     "unit": "text",
+     "printed": "נכות"
+    },
+    {
+     "field": "payslip.employee.workers_organization",
+     "name": "payslip.employee.workers_organization",
+     "unit": "text",
+     "printed": "הסתדרות כללית"
+    },
+    {
+     "field": "payslip.employee.health_fund",
+     "name": "payslip.employee.health_fund",
+     "unit": "text",
+     "printed": "מאוחדת"
+    },
+    {
+     "field": "payslip.employment.primary",
+     "name": "payslip.employment.primary",
+     "unit": "text",
+     "printed": "1 - יחידה"
+    },
+    {
+     "field": "payslip.employee.pay_status",
+     "name": "payslip.employee.pay_status",
+     "unit": "text",
+     "printed": "חודשי"
+    },
+    {
+     "field": "payslip.seniority.scale[1]",
+     "name": "payslip.seniority.scale",
+     "unit": "text",
+     "printed": "מ\"ח",
+     "table": "seniority",
+     "row": 1
+    },
+    {
+     "field": "payslip.seniority.department[1]",
+     "name": "payslip.seniority.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "seniority",
+     "row": 1
+    },
+    {
+     "field": "payslip.seniority.type[1]",
+     "name": "payslip.seniority.type",
+     "unit": "text",
+     "printed": "נמרץ",
+     "table": "seniority",
+     "row": 1
+    },
+    {
+     "field": "payslip.seniority.years[1]",
+     "name": "payslip.seniority.years",
+     "unit": "decimal",
+     "printed": "7.23",
+     "table": "seniority",
+     "row": 1
+    },
+    {
+     "field": "payslip.seniority.scale[2]",
+     "name": "payslip.seniority.scale",
+     "unit": "text",
+     "printed": "עו\"ס",
+     "table": "seniority",
+     "row": 2
+    },
+    {
+     "field": "payslip.seniority.department[2]",
+     "name": "payslip.seniority.department",
+     "unit": "identifier",
+     "printed": "2997654",
+     "table": "seniority",
+     "row": 2
+    },
+    {
+     "field": "payslip.seniority.type[2]",
+     "name": "payslip.seniority.type",
+     "unit": "text",
+     "printed": "חדש",
+     "table": "seniority",
+     "row": 2
+    },
+    {
+     "field": "payslip.seniority.years[2]",
+     "name": "payslip.seniority.years",
+     "unit": "decimal",
+     "printed": "17.05",
+     "table": "seniority",
+     "row": 2
+    },
+    {
+     "field": "payslip.bank.account",
+     "name": "payslip.bank.account",
+     "unit": "account",
+     "printed": "344862"
+    },
+    {
+     "field": "payslip.bank.branch",
+     "name": "payslip.bank.branch",
+     "unit": "identifier",
+     "printed": "818"
+    },
+    {
+     "field": "payslip.bank.code",
+     "name": "payslip.bank.code",
+     "unit": "identifier",
+     "printed": "19"
+    },
+    {
+     "field": "payslip.bank.name",
+     "name": "payslip.bank.name",
+     "unit": "text",
+     "printed": "פועלים"
+    },
+    {
+     "field": "payslip.work_months.01",
+     "name": "payslip.work_months.01",
+     "unit": "tick",
+     "printed": ""
+    },
+    {
+     "field": "payslip.work_months.02",
+     "name": "payslip.work_months.02",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.03",
+     "name": "payslip.work_months.03",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.04",
+     "name": "payslip.work_months.04",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.05",
+     "name": "payslip.work_months.05",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.06",
+     "name": "payslip.work_months.06",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.07",
+     "name": "payslip.work_months.07",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.08",
+     "name": "payslip.work_months.08",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.09",
+     "name": "payslip.work_months.09",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.10",
+     "name": "payslip.work_months.10",
+     "unit": "tick",
+     "printed": "כ"
+    },
+    {
+     "field": "payslip.work_months.11",
+     "name": "payslip.work_months.11",
+     "unit": "tick",
+     "printed": ""
+    },
+    {
+     "field": "payslip.work_months.12",
+     "name": "payslip.work_months.12",
+     "unit": "tick",
+     "printed": ""
+    },
+    {
+     "field": "payslip.work_months.count",
+     "name": "payslip.work_months.count",
+     "unit": "count",
+     "printed": "9",
+     "value": 9
+    },
+    {
+     "field": "payslip.tax_units.total",
+     "name": "payslip.tax_units.total",
+     "unit": "count",
+     "printed": "286",
+     "value": 286
+    },
+    {
+     "field": "payslip.credit_points.total",
+     "name": "payslip.credit_points.total",
+     "unit": "decimal",
+     "printed": "3.25"
+    },
+    {
+     "field": "payslip.marginal_tax_rate",
+     "name": "payslip.marginal_tax_rate",
+     "unit": "percent",
+     "printed": "7"
+    },
+    {
+     "field": "payslip.external_source.months",
+     "name": "payslip.external_source.months",
+     "unit": "count",
+     "printed": "6",
+     "value": 6
+    },
+    {
+     "field": "payslip.external_source.tax_units",
+     "name": "payslip.external_source.tax_units",
+     "unit": "count",
+     "printed": "3",
+     "value": 3
+    },
+    {
+     "field": "payslip.salary_rate.description[1]",
+     "name": "payslip.salary_rate.description",
+     "unit": "text",
+     "printed": "תעריף יום",
+     "table": "rates",
+     "row": 1
+    },
+    {
+     "field": "payslip.salary_rate.divisor[1]",
+     "name": "payslip.salary_rate.divisor",
+     "unit": "decimal",
+     "printed": "33",
+     "table": "rates",
+     "row": 1
+    },
+    {
+     "field": "payslip.salary_rate.amount[1]",
+     "name": "payslip.salary_rate.amount",
+     "unit": "agorot",
+     "printed": "188.29",
+     "value": 18829,
+     "table": "rates",
+     "row": 1
+    },
+    {
+     "field": "payslip.salary_rate.description[2]",
+     "name": "payslip.salary_rate.description",
+     "unit": "text",
+     "printed": "תעריף שעה",
+     "table": "rates",
+     "row": 2
+    },
+    {
+     "field": "payslip.salary_rate.divisor[2]",
+     "name": "payslip.salary_rate.divisor",
+     "unit": "decimal",
+     "printed": "268",
+     "table": "rates",
+     "row": 2
+    },
+    {
+     "field": "payslip.salary_rate.amount[2]",
+     "name": "payslip.salary_rate.amount",
+     "unit": "agorot",
+     "printed": "556.10",
+     "value": 55610,
+     "table": "rates",
+     "row": 2
+    },
+    {
+     "field": "payslip.salary_rate.description[3]",
+     "name": "payslip.salary_rate.description",
+     "unit": "text",
+     "printed": "שעה מורחב",
+     "table": "rates",
+     "row": 3
+    },
+    {
+     "field": "payslip.salary_rate.divisor[3]",
+     "name": "payslip.salary_rate.divisor",
+     "unit": "decimal",
+     "printed": "314",
+     "table": "rates",
+     "row": 3
+    },
+    {
+     "field": "payslip.salary_rate.amount[3]",
+     "name": "payslip.salary_rate.amount",
+     "unit": "agorot",
+     "printed": "293.67",
+     "value": 29367,
+     "table": "rates",
+     "row": 3
+    },
+    {
+     "field": "payslip.salary_rate.description[4]",
+     "name": "payslip.salary_rate.description",
+     "unit": "text",
+     "printed": "יום מורחב",
+     "table": "rates",
+     "row": 4
+    },
+    {
+     "field": "payslip.salary_rate.divisor[4]",
+     "name": "payslip.salary_rate.divisor",
+     "unit": "decimal",
+     "printed": "387",
+     "table": "rates",
+     "row": 4
+    },
+    {
+     "field": "payslip.salary_rate.amount[4]",
+     "name": "payslip.salary_rate.amount",
+     "unit": "agorot",
+     "printed": "183.13",
+     "value": 18313,
+     "table": "rates",
+     "row": 4
+    },
+    {
+     "field": "payslip.year_to_date.regular_gross",
+     "name": "payslip.year_to_date.regular_gross",
+     "unit": "agorot",
+     "printed": "14,630.10",
+     "value": 1463010
+    },
+    {
+     "field": "payslip.year_to_date.differences",
+     "name": "payslip.year_to_date.differences",
+     "unit": "agorot",
+     "printed": "78,289.10",
+     "value": 7828910
+    },
+    {
+     "field": "payslip.year_to_date.taxable_contribution",
+     "name": "payslip.year_to_date.taxable_contribution",
+     "unit": "agorot",
+     "printed": "90,043.16",
+     "value": 9004316
+    },
+    {
+     "field": "payslip.year_to_date.care_fee_exemption",
+     "name": "payslip.year_to_date.care_fee_exemption",
+     "unit": "agorot",
+     "printed": "131,310.83",
+     "value": 13131083
+    },
+    {
+     "field": "payslip.year_to_date.credit_points.value",
+     "name": "payslip.year_to_date.credit_points.value",
+     "unit": "agorot",
+     "printed": "37,283.94",
+     "value": 3728394
+    }
+   ]
+  }
+ ]
+}

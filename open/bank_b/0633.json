@@ -1,0 +1,128 @@
+{
+ "format": "specimeta-gov-answers",
+ "version": "1.0",
+ "half": "open",
+ "layout": "bank_b",
+ "kind": "account_confirmation",
+ "source": "National Digital Agency (Israel), data.gov.il",
+ "source_page": "https://data.gov.il/he/datasets/synthetic/bankconfirmation",
+ "pages": [
+  {
+   "package": "syntheticdata_bankaccountmanagementconfirmation_typeb_package-1_pdf",
+   "file": "pdf/0633.pdf",
+   "document": "bank_b/0633",
+   "page": 1,
+   "tables": {
+    "customers": {
+     "account_confirmation.holder.given_name": "text",
+     "account_confirmation.holder.family_name": "text",
+     "account_confirmation.holder.id_number": "id"
+    }
+   },
+   "sha256_original": "7e3d2ff0ba3b34be689eb6a6e71190607cbe7f27f5f29f7094f6497d575674a8",
+   "fields": [
+    {
+     "field": "account_confirmation.issued_on",
+     "name": "account_confirmation.issued_on",
+     "unit": "date",
+     "printed": "16/01/2024",
+     "value": "2024-01-16"
+    },
+    {
+     "field": "account_confirmation.issued_time",
+     "name": "account_confirmation.issued_time",
+     "unit": "text",
+     "printed": "14:49"
+    },
+    {
+     "field": "account_confirmation.holder.given_name[1]",
+     "name": "account_confirmation.holder.given_name",
+     "unit": "text",
+     "printed": "נויה",
+     "table": "customers",
+     "row": 1
+    },
+    {
+     "field": "account_confirmation.holder.family_name[1]",
+     "name": "account_confirmation.holder.family_name",
+     "unit": "text",
+     "printed": "סויסה",
+     "table": "customers",
+     "row": 1
+    },
+    {
+     "field": "account_confirmation.holder.id_number[1]",
+     "name": "account_confirmation.holder.id_number",
+     "unit": "id",
+     "table": "customers",
+     "row": 1,
+     "printed": "575062740"
+    },
+    {
+     "field": "account_confirmation.opened_on",
+     "name": "account_confirmation.opened_on",
+     "unit": "date",
+     "printed": "26/12/2007",
+     "value": "2007-12-26"
+    },
+    {
+     "field": "account_confirmation.bank.branch",
+     "name": "account_confirmation.bank.branch",
+     "unit": "identifier",
+     "printed": "454"
+    },
+    {
+     "field": "account_confirmation.account",
+     "name": "account_confirmation.account",
+     "unit": "account",
+     "printed": "994847"
+    },
+    {
+     "field": "account_confirmation.account_name",
+     "name": "account_confirmation.account_name",
+     "unit": "text",
+     "printed": "סויסה נויה"
+    },
+    {
+     "field": "account_confirmation.iban",
+     "name": "account_confirmation.iban",
+     "unit": "iban",
+     "printed": "IL63 0204 5400 0000 0994 847"
+    },
+    {
+     "field": "account_confirmation.swift",
+     "name": "account_confirmation.swift",
+     "unit": "identifier",
+     "printed": "MOONBNK"
+    },
+    {
+     "field": "account_confirmation.valid_on",
+     "name": "account_confirmation.valid_on",
+     "unit": "date",
+     "printed": "16/01/2024",
+     "value": "2024-01-16"
+    },
+    {
+     "field": "account_confirmation.issuer.name",
+     "name": "account_confirmation.issuer.name",
+     "unit": "text",
+     "printed": "בנק הירח בע\"מ"
+    },
+    {
+     "field": "account_confirmation.page.number",
+     "name": "account_confirmation.page.number",
+     "unit": "count",
+     "printed": "1",
+     "value": 1
+    },
+    {
+     "field": "account_confirmation.page.count",
+     "name": "account_confirmation.page.count",
+     "unit": "count",
+     "printed": "1",
+     "value": 1
+    }
+   ]
+  }
+ ]
+}
